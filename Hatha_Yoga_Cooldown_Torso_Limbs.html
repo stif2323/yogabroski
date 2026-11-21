@@ -1,0 +1,3446 @@
+<!DOCTYPE html>
+<html lang="it" style="--accent: var(--torso-primary); --accent-strong: var(--torso-strong); --accent-soft: var(--torso-soft); --accent-glow: var(--torso-glow);"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNjg1MTcyNDE0NDU0NDg0NjMzOSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzFjYTk3NDBhNTZiZjlmZGNfaGF0aGFfeW9nYV9jb29sZG93bi5odG1sLTYwIn0sImV4cCI6MTc5NTI2MTIyNCwiaWF0IjoxNzk1MjU3NjI0LCJhbGciOiJSUzI1NiJ9.a-DQg7xG-2RtWKkyVx0MRLNJbj2Y90Fqp_wNAdvmkuvMc5SVnypEH5rU2xtKF5EOUl8lSXcuZU6cbpuJwW2NzWwFWRGylPOL2f34aq4PEtVhutIPUBxRt__vxjpAU31puzl3esDZUliJosi1DaeLhURuKMHgMW_0PhyK9FC-f06POshm8yH3OxiE2yiy_F3zGxWIsesYWakdzlD8DqrOe_5vyy3DgscuCrGDzgVhoprQJGajIVPHj4B8qc18eMRSTH0YTNIu5OixAKUKGyNmk1Id_R1ZHG6KgkUrq73rOdjIHE2u0l1Kbo7bR37GVWc2-MPXMnil3U0MK2roOssbXQ","c_1ca9740a56bf9fdc_hatha_yoga_cooldown.html-60")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#0b0f14">
+  <title>Hatha Yoga Post-Workout — Torso Limbs V2</title>
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & OLED DARK THEME
+       Progettato per leggibilità sul tappetino in palestra e risparmio batteria
+       ========================================================================== */
+    :root {
+      --bg-base: #0b0f14;
+      --bg-card: #131922;
+      --bg-elevated: #1b2330;
+      --bg-interactive: #232e3f;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+
+      /* Accenti Tematici Sequenze */
+      --torso-primary: #34d399;
+      --torso-strong: #10b981;
+      --torso-soft: rgba(52, 211, 153, 0.14);
+      --torso-glow: rgba(52, 211, 153, 0.28);
+
+      --limbs-primary: #fbbf24;
+      --limbs-strong: #f59e0b;
+      --limbs-soft: rgba(251, 191, 36, 0.14);
+      --limbs-glow: rgba(251, 191, 36, 0.28);
+
+      /* Accento Attivo Dinamico (aggiornato via JS in base alla sequenza) */
+      --accent: var(--torso-primary);
+      --accent-strong: var(--torso-strong);
+      --accent-soft: var(--torso-soft);
+      --accent-glow: var(--torso-glow);
+
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.14);
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.45);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Layout Container Mobile-First */
+    .app-shell {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px 16px 40px;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .view {
+      display: none;
+      flex-direction: column;
+      gap: 18px;
+      animation: fadeIn 0.28s ease-out;
+    }
+
+    .view.active {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Header Principale */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 4px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.2), rgba(251, 191, 36, 0.2));
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Pulsanti Generali */
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      transition: transform 0.14s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .btn-ghost:hover {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    /* Banner Info Palestra / Intro */
+    .intro-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .intro-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--torso-primary);
+    }
+
+    .intro-text {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.48;
+    }
+
+    /* Sezione Titoli */
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: -8px;
+    }
+
+    /* Card Selezione Sequenza */
+    .sequence-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .seq-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .seq-card.torso {
+      border-left: 4px solid var(--torso-primary);
+    }
+
+    .seq-card.limbs {
+      border-left: 4px solid var(--limbs-primary);
+    }
+
+    .seq-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .seq-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .seq-card.torso .seq-badge {
+      background: var(--torso-soft);
+      color: var(--torso-primary);
+    }
+
+    .seq-card.limbs .seq-badge {
+      background: var(--limbs-soft);
+      color: var(--limbs-primary);
+    }
+
+    .seq-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .seq-duration {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .seq-target {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .seq-target strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .pose-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pose-chip {
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .seq-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .btn-start {
+      flex: 1;
+      min-height: 52px;
+      border-radius: var(--radius-md);
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #07100d;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .seq-card.torso .btn-start {
+      background: linear-gradient(135deg, var(--torso-primary), var(--torso-strong));
+    }
+
+    .seq-card.limbs .btn-start {
+      background: linear-gradient(135deg, var(--limbs-primary), var(--limbs-strong));
+      color: #140f04;
+    }
+
+    .btn-inspect {
+      min-height: 52px;
+      padding: 0 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-inspect:hover {
+      background: var(--bg-interactive);
+      color: var(--text-primary);
+    }
+
+    /* Pannello Impostazioni Rapide */
+    .settings-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .setting-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .setting-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .setting-hint {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+
+    .segmented-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+      gap: 6px;
+      background: var(--bg-base);
+      padding: 5px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .seg-btn {
+      min-height: 42px;
+      padding: 8px 6px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .seg-btn.active {
+      background: var(--bg-interactive);
+      color: var(--text-primary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--border-strong);
+    }
+
+    /* Anteprima Dettagliata Espandibile */
+    .preview-drawer {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .preview-toggle {
+      width: 100%;
+      padding: 16px 18px;
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      background: var(--bg-card);
+    }
+
+    .preview-content {
+      display: none;
+      padding: 0 18px 18px;
+      flex-direction: column;
+      gap: 14px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .preview-content.open {
+      display: flex;
+    }
+
+    .preview-tabs {
+      display: flex;
+      gap: 8px;
+      padding-top: 14px;
+    }
+
+    .preview-tab {
+      flex: 1;
+      min-height: 42px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .preview-tab.active.torso {
+      background: var(--torso-soft);
+      color: var(--torso-primary);
+      border-color: var(--torso-primary);
+    }
+
+    .preview-tab.active.limbs {
+      background: var(--limbs-soft);
+      color: var(--limbs-primary);
+      border-color: var(--limbs-primary);
+    }
+
+    .preview-pose-item {
+      background: var(--bg-elevated);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .preview-pose-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .preview-pose-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .preview-pose-sanskrit {
+      font-size: 0.8rem;
+      font-style: italic;
+      color: var(--text-secondary);
+    }
+
+    .preview-pose-desc {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .preview-pose-tip {
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.04);
+      padding: 8px 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--torso-primary);
+    }
+
+    /* Storico Sessioni */
+    .history-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       SCHERMATA GUIDA ATTIVA (SESSIONE SUL TAPPETINO)
+       ========================================================================== */
+    .session-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .session-seq-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .session-meta-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wake-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+
+    .wake-badge.active .wake-dot {
+      background: #34d399;
+      box-shadow: 0 0 8px #34d399;
+    }
+
+    .wake-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--text-muted);
+    }
+
+    /* Barra di avanzamento Step */
+    .step-progress-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .step-progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .step-segments {
+      display: flex;
+      gap: 5px;
+      width: 100%;
+    }
+
+    .step-seg {
+      flex: 1;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .step-seg.done {
+      background: var(--accent);
+    }
+
+    .step-seg.current {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+    }
+
+    .step-seg-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.3s linear;
+    }
+
+    /* Card Principale Posizione + Pacer Respiratorio */
+    .stage-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      box-shadow: var(--shadow-card);
+      position: relative;
+    }
+
+    .pose-header-box {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+    }
+
+    .side-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .side-badge.transition {
+      background: rgba(148, 163, 184, 0.16);
+      color: #e2e8f0;
+      border-color: #94a3b8;
+    }
+
+    .active-pose-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .active-pose-sanskrit {
+      font-size: 0.88rem;
+      font-style: italic;
+      color: var(--text-secondary);
+    }
+
+    /* Illustrazione SVG */
+    .svg-stage {
+      width: 100%;
+      max-width: 280px;
+      height: 126px;
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+
+    .svg-stage svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Pacer Respiratorio Animato */
+    .pacer-container {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 0;
+    }
+
+    .pacer-ring-wrapper {
+      position: relative;
+      width: 196px;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pacer-outer-track {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px dashed rgba(255, 255, 255, 0.12);
+    }
+
+    .pacer-halo {
+      position: absolute;
+      width: 184px;
+      height: 184px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 72%);
+      transform: scale(0.58);
+      will-change: transform;
+    }
+
+    .pacer-orb {
+      position: relative;
+      width: 176px;
+      height: 176px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--bg-interactive), var(--bg-base));
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 28px var(--accent-soft), inset 0 0 20px var(--accent-soft);
+      transform: scale(0.58);
+      will-change: transform;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pacer-overlay-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      pointer-events: none;
+      padding: 12px;
+    }
+
+    .breath-phase-label {
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+    }
+
+    .breath-seconds {
+      font-size: 2.4rem;
+      font-weight: 800;
+      line-height: 1.05;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+    }
+
+    .breath-counter-pill {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .single-breath-bar {
+      width: 100%;
+      max-width: 260px;
+      height: 6px;
+      background: var(--bg-base);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .single-breath-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+    }
+
+    /* Box Esecuzione e Consiglio Utile */
+    .guidance-box {
+      width: 100%;
+      background: var(--bg-elevated);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .guidance-exec {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      line-height: 1.48;
+    }
+
+    .guidance-tip {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: var(--text-primary);
+      line-height: 1.42;
+    }
+
+    .guidance-tip strong {
+      color: var(--accent);
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
+    }
+
+    /* Controlli Sessione (Grandi, Thumb-Friendly) */
+    .controls-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr 1fr;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .ctrl-btn {
+      min-height: 54px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 8px;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--bg-elevated);
+      border-color: var(--border-strong);
+    }
+
+    .ctrl-btn.primary {
+      background: var(--accent);
+      color: #07100d;
+      border-color: var(--accent);
+      font-size: 0.96rem;
+    }
+
+    .secondary-controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .ctrl-sub-btn {
+      min-height: 46px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 12px;
+    }
+
+    .ctrl-sub-btn:hover {
+      color: var(--text-primary);
+      background: var(--bg-elevated);
+    }
+
+    .ctrl-sub-btn.active-toggle {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* ==========================================================================
+       SCHERMATA COMPLETAMENTO
+       ========================================================================== */
+    .complete-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xl);
+      padding: 28px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .complete-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .complete-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .complete-sub {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      max-width: 420px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      width: 100%;
+      margin: 4px 0;
+    }
+
+    .stat-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stat-val {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .stat-lbl {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    /* Toast & Modal Custom (Zero alert/confirm nativi) */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: var(--bg-interactive);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      z-index: 100;
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 12, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 90;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      width: 100%;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      text-align: center;
+    }
+
+    .modal-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .modal-desc {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .btn-modal-cancel {
+      min-height: 46px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elevated);
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .btn-modal-confirm {
+      min-height: 46px;
+      border-radius: var(--radius-sm);
+      background: var(--danger-soft);
+      border: 1px solid var(--danger);
+      font-weight: 700;
+      color: var(--danger);
+    }
+
+    @media (min-width: 600px) {
+      .app-shell {
+        padding-top: 24px;
+      }
+      .pacer-ring-wrapper {
+        width: 216px;
+        height: 216px;
+      }
+      .pacer-orb {
+        width: 194px;
+        height: 194px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ======================================================================
+         VISTA 1: HOME & SELEZIONE SEQUENZA
+         ====================================================================== -->
+    <main id="view-home" class="view active">
+      <header class="top-bar">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="5" r="2.2"></circle>
+              <path d="M5 19c2.5-3 4.5-4 7-4s4.5 1 7 4"></path>
+              <path d="M8 12l4-2 4 2"></path>
+              <path d="M12 10v5"></path>
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">Hatha Yoga Cooldown</h1>
+            <p class="brand-sub">Scheda TORSO LIMBS V2</p>
+          </div>
+        </div>
+        <button id="btn-download-html" class="btn-ghost" title="Salva una copia offline dell'app">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Scarica App (.html)</span>
+        </button>
+      </header>
+
+      <section class="intro-card">
+        <div class="intro-header">
+          <span class="pill"><span class="pill-dot"></span> Defaticamento Post-Pesi</span>
+          <span class="pill" id="home-breath-summary">7 respiri · 4s / 6s</span>
+        </div>
+        <p class="intro-text">
+          Scegli la sequenza della tua seduta odierna. La guida vocale e i campanelli armonici scandiranno respiro e cambi lato così potrai restare sul tappetino senza guardare lo schermo.
+        </p>
+      </section>
+
+      <div class="section-label">Scegli la giornata di oggi</div>
+
+      <section class="sequence-grid">
+        <!-- Card Sequenza 1: Torso -->
+        <article class="seq-card torso">
+          <div class="seq-card-top">
+            <div>
+              <span class="seq-badge">Giorno 1 (Torso A) &amp; Giorno 3 (Torso B)</span>
+              <h2 class="seq-title">Sequenza 1 — Giorni Torso</h2>
+            </div>
+            <div class="seq-duration" id="dur-torso">~6 min</div>
+          </div>
+          <p class="seq-target">
+            <strong>Target:</strong> Dorsali, trapezio, romboidi e colonna (post <em>Pull Up, T-Bar Row, Bench Press, Reverse Fly</em>).
+          </p>
+          <div class="pose-chips">
+            <span class="pose-chip">1. Gatto-Mucca lento</span>
+            <span class="pose-chip">2. Infilare l'ago (Dx/Sx)</span>
+            <span class="pose-chip">3. Bambino laterale (Dx/Sx)</span>
+          </div>
+          <div class="seq-actions">
+            <button class="btn-start" onclick="startSequence('torso')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <span>Avvia Sequenza Torso</span>
+            </button>
+            <button class="btn-inspect" onclick="openPreviewFor('torso')" title="Leggi posizioni">
+              Dettagli
+            </button>
+          </div>
+        </article>
+
+        <!-- Card Sequenza 2: Limbs -->
+        <article class="seq-card limbs">
+          <div class="seq-card-top">
+            <div>
+              <span class="seq-badge">Giorno 2 (Limbs A) &amp; Giorno 4 (Limbs B)</span>
+              <h2 class="seq-title">Sequenza 2 — Giorni Limbs</h2>
+            </div>
+            <div class="seq-duration" id="dur-limbs">~6 min</div>
+          </div>
+          <p class="seq-target">
+            <strong>Target:</strong> Zona lombare, adduttori, flessori anca, petto e braccia (post <em>Deadlift, Leg Press, Hip Adduction, Dragon Flag, Dip</em>).
+          </p>
+          <div class="pose-chips">
+            <span class="pose-chip">1. Farfalla supina</span>
+            <span class="pose-chip">2. Torsione supina (Dx/Sx)</span>
+            <span class="pose-chip">3. Apertura pettorale prona (Dx/Sx)</span>
+          </div>
+          <div class="seq-actions">
+            <button class="btn-start" onclick="startSequence('limbs')">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <span>Avvia Sequenza Limbs</span>
+            </button>
+            <button class="btn-inspect" onclick="openPreviewFor('limbs')" title="Leggi posizioni">
+              Dettagli
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Pannello Impostazioni Rapide -->
+      <div class="section-label">Personalizza Timer &amp; Audio</div>
+      <section class="settings-card">
+        <div class="setting-row">
+          <div class="setting-header">
+            <span>Respiri per posizione / lato</span>
+            <span class="setting-hint">Consigliato: 6–8 respiri</span>
+          </div>
+          <div class="segmented-group" id="cfg-breaths">
+            <button class="seg-btn" data-val="5">5 respiri</button>
+            <button class="seg-btn" data-val="6">6 respiri</button>
+            <button class="seg-btn active" data-val="7">7 respiri</button>
+            <button class="seg-btn" data-val="8">8 respiri</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-header">
+            <span>Ritmo respirazione (Inspira / Espira)</span>
+            <span class="setting-hint">Espirazione lunga = recupero</span>
+          </div>
+          <div class="segmented-group" id="cfg-rhythm">
+            <button class="seg-btn" data-val="4-4">4s / 4s<br><small style="opacity:.7">Base</small></button>
+            <button class="seg-btn active" data-val="4-6">4s / 6s<br><small style="opacity:.7">Ideale</small></button>
+            <button class="seg-btn" data-val="5-7">5s / 7s<br><small style="opacity:.7">Profondo</small></button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-header">
+            <span>Preparazione e Cambio Lato</span>
+            <span class="setting-hint">Tempo per posizionarti</span>
+          </div>
+          <div class="segmented-group" id="cfg-transition">
+            <button class="seg-btn" data-val="5">5 sec</button>
+            <button class="seg-btn active" data-val="8">8 sec</button>
+            <button class="seg-btn" data-val="12">12 sec</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-header">
+            <span>Modalità Audio sul Tappetino</span>
+            <span class="setting-hint">Sintesi vocale + campanelli</span>
+          </div>
+          <div class="segmented-group" id="cfg-audio">
+            <button class="seg-btn active" data-val="voice_tones">Voce + Toni</button>
+            <button class="seg-btn" data-val="tones">Solo Toni</button>
+            <button class="seg-btn" data-val="silent">Silenzioso</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Drawer Esplora Posizioni -->
+      <section class="preview-drawer" id="preview-drawer">
+        <button class="preview-toggle" id="btn-toggle-preview" aria-expanded="false">
+          <span>Esplora tutte le posizioni e consigli</span>
+          <svg id="preview-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="transform: rotate(0deg);">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="preview-content" id="preview-content">
+          <div class="preview-tabs">
+            <button class="preview-tab active torso" id="tab-prev-torso" onclick="renderPreviewList('torso')">Sequenza Torso</button>
+            <button class="preview-tab limbs" id="tab-prev-limbs" onclick="renderPreviewList('limbs')">Sequenza Limbs</button>
+          </div>
+          <div id="preview-list" style="display:flex; flex-direction:column; gap:10px;">
+          <div class="preview-pose-item">
+            <div class="preview-pose-head">
+              <div>
+                <span class="preview-pose-name">1. Gatto-Mucca lento</span>
+                <span class="preview-pose-sanskrit"> (Marjaryasana-Bitilasana)</span>
+              </div>
+              <span class="pill" style="font-size:0.7rem;">Simmetrica</span>
+            </div>
+            <p class="preview-pose-desc">A quattro zampe con mani sotto le spalle e ginocchia sotto le anche. Inspira inarcando la schiena e guardando avanti; espira arrotondando la colonna verso l'alto e portando il mento al petto.</p>
+            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
+              <strong>Consiglio:</strong> Muoviti con estrema lentezza, coordinando ogni millimetro di movimento al respiro per lubrificare le vertebre dopo la compressione dei carichi.
+            </div>
+          </div>
+        
+          <div class="preview-pose-item">
+            <div class="preview-pose-head">
+              <div>
+                <span class="preview-pose-name">2. Infilare l'ago</span>
+                <span class="preview-pose-sanskrit"> (Parsva Balasana)</span>
+              </div>
+              <span class="pill" style="font-size:0.7rem;">Bilaterale (Dx + Sx)</span>
+            </div>
+            <p class="preview-pose-desc">A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia destra a terra, mantenendo il bacino alto.</p>
+            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
+              <strong>Consiglio:</strong> Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.
+            </div>
+          </div>
+        
+          <div class="preview-pose-item">
+            <div class="preview-pose-head">
+              <div>
+                <span class="preview-pose-name">3. Bambino laterale</span>
+                <span class="preview-pose-sanskrit"> (Balasana con flessione)</span>
+              </div>
+              <span class="pill" style="font-size:0.7rem;">Bilaterale (Dx + Sx)</span>
+            </div>
+            <p class="preview-pose-desc">Seduto sui talloni con busto a terra e braccia tese in avanti, cammina con le mani verso destra finché senti tirare il fianco sinistro.</p>
+            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
+              <strong>Consiglio:</strong> Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- Storico Sessioni -->
+      <div class="history-bar" id="history-bar">
+        <span id="history-text"><strong>1</strong> sessione · Ultima: Sequenza Torso (21 nov, 11:42)</span>
+        <span style="color: var(--text-muted); font-size: 0.76rem;">Salvato sul dispositivo</span>
+      </div>
+    </main>
+
+    <!-- ======================================================================
+         VISTA 2: GUIDA ATTIVA PASSO-PASSO
+         ====================================================================== -->
+    <section id="view-session" class="view" aria-live="polite">
+      <header class="session-header">
+        <div>
+          <div class="session-seq-label" id="sess-seq-title">Sequenza 1 — Giorni Torso</div>
+          <div style="font-size: 0.78rem; color: var(--text-secondary);" id="sess-remaining-total">Tempo restante: ~1:07</div>
+        </div>
+        <div class="session-meta-pills">
+          <span class="wake-badge" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
+            <span class="wake-dot"></span>
+            <span id="wake-text">Schermo Standard</span>
+          </span>
+          <button class="btn-ghost" style="padding: 8px 12px; min-height: 38px;" onclick="requestExitSession()">Esci</button>
+        </div>
+      </header>
+
+      <!-- Barra Avanzamento Globale -->
+      <div class="step-progress-wrap">
+        <div class="step-progress-top">
+          <span id="step-counter-label">Step 5 di 5</span>
+          <span id="step-pose-short">Bambino laterale</span>
+        </div>
+        <div class="step-segments" id="step-segments"><div class="step-seg done" data-step-idx="0"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="1"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="3"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="4"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg current" data-step-idx="6"><div class="step-seg-fill" style="width: 0%;"></div></div></div>
+      </div>
+
+      <!-- Stage Centrale -->
+      <div class="stage-card">
+        <div class="pose-header-box">
+          <span class="side-badge" id="active-side-badge">LATO SINISTRO</span>
+          <h2 class="active-pose-title" id="active-pose-name">Bambino laterale</h2>
+          <p class="active-pose-sanskrit" id="active-pose-sanskrit">Balasana con flessione</p>
+        </div>
+
+        <!-- Illustrazione Vettoriale SVG della Posizione -->
+        <div class="svg-stage" id="active-svg-container" aria-hidden="true">
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="130" cy="94" rx="22" ry="13" stroke="#94a3b8" stroke-width="3.5"></ellipse>
+          <path d="M130 82 Q122 55 92 38" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"></path>
+          <!-- Fianco destro allungato -->
+          <path d="M146 86 Q144 46 104 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"></path>
+          <!-- Braccia tese verso sinistra -->
+          <path d="M102 42 L64 22" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"></path>
+          <path d="M86 46 L52 34" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"></path>
+          <circle cx="84" cy="33" r="8" stroke="#e2e8f0" stroke-width="2.5"></circle>
+          <text x="184" y="42" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">ALLUNGA</text>
+          <text x="184" y="54" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">FIANCO DX</text>
+        </svg></div>
+
+        <!-- Pacer Respiratorio Animato -->
+        <div class="pacer-container">
+          <div class="pacer-ring-wrapper">
+            <div class="pacer-outer-track"></div>
+            <div class="pacer-halo" id="pacer-halo" style="transform: scale(1.0596);"></div>
+            <div class="pacer-orb" id="pacer-orb" style="transform: scale(0.9996);"></div>
+            <div class="pacer-overlay-text">
+              <span class="breath-phase-label" id="breath-phase-text">INSPIRA DAL NASO</span>
+              <span class="breath-seconds" id="breath-seconds-text">1</span>
+            </div>
+          </div>
+
+          <div class="single-breath-bar">
+            <div class="single-breath-fill" id="single-breath-fill" style="width: 98.1%;"></div>
+          </div>
+
+          <div class="breath-counter-pill" id="breath-counter-pill">Respiro 1 di 7</div>
+        </div>
+
+        <!-- Istruzioni e Consiglio Utile -->
+        <div class="guidance-box">
+          <p class="guidance-exec" id="active-pose-exec">Ripassa dal centro e cammina con entrambe le mani verso sinistra per allungare profondamente il fianco destro.</p>
+          <div class="guidance-tip">
+            <strong>Consiglio utile</strong>
+            <span id="active-pose-tip">Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controlli Principali -->
+      <div class="controls-grid">
+        <button class="ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+          <span>Indietro</span>
+        </button>
+
+        <button class="ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
+          <svg id="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+          <span id="label-pause-resume">Pausa</span>
+        </button>
+
+        <button class="ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+          <span>Avanti</span>
+        </button>
+      </div>
+
+      <!-- Controlli Rapidi Extra -->
+      <div class="secondary-controls">
+        <button class="ctrl-sub-btn" id="btn-add-breath" onclick="addExtraBreath()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          <span>+1 Respiro su questo lato</span>
+        </button>
+
+        <button class="ctrl-sub-btn active-toggle" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+          <span id="label-voice-breath">Voce Respiro: ON</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VISTA 3: COMPLETAMENTO SESSIONE
+         ====================================================================== -->
+    <section id="view-complete" class="view">
+      <div class="complete-card">
+        <div class="complete-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h2 class="complete-title">Defaticamento Completato</h2>
+        <p class="complete-sub" id="complete-summary-text">Hai completato Sequenza 1 — Giorni Torso. Il sistema nervoso è ora in modalità recupero.</p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-val" id="stat-total-time">01:20</span>
+            <span class="stat-lbl">Durata Sessione</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val" id="stat-total-breaths">2</span>
+            <span class="stat-lbl">Respiri Lenti</span>
+          </div>
+        </div>
+
+        <button class="btn-start" style="width: 100%; background: var(--accent); color: #07100d;" onclick="returnHome()">
+          Torna alla Schermata Principale
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Modal Conferma Uscita Sessione -->
+  <div class="modal-backdrop" id="exit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-exit-title">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modal-exit-title">Terminare la sessione?</h3>
+      <p class="modal-desc">La guida respiratoria verrà interrotta e tornerai alla selezione delle sequenze.</p>
+      <div class="modal-actions">
+        <button class="btn-modal-cancel" onclick="closeExitModal()">Continua</button>
+        <button class="btn-modal-confirm" onclick="confirmExitSession()">Termina</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifiche Non Invasive -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    /* ==========================================================================
+       1. DATABASE SEQUENZE E ILLUSTRAZIONI VETTORIALI SVG
+       ========================================================================== */
+    const POSE_SVGS = {
+      'cat-cow': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#273244" stroke-width="2" stroke-linecap="round"/>
+          <!-- Gambe/Cosce a terra -->
+          <path d="M68 100 L68 62" stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M40 100 L68 100" stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Braccia -->
+          <path d="M168 100 L168 62" stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Colonna Mucca (Inspira - curva verso il basso) -->
+          <path d="M68 62 Q118 82 168 62" stroke="#64748b" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
+          <!-- Colonna Gatto (Espira - arco verso l'alto evidenziato) -->
+          <path d="M68 62 Q118 32 168 62" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <!-- Testa -->
+          <circle cx="186" cy="58" r="10" stroke="#e2e8f0" stroke-width="3"/>
+          <!-- Frecce respiro colonna -->
+          <path d="M118 24 L118 14 M114 18 L118 14 L122 18" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M118 82 L118 92 M114 88 L118 92 L122 88" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`,
+
+      'thread-needle-right': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#273244" stroke-width="2" stroke-linecap="round"/>
+          <!-- Bacino alto & Ginocchia -->
+          <path d="M45 100 L72 100 L72 56" stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Busto inclinato verso spalla a terra -->
+          <path d="M72 56 L146 94" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Braccio sinistro di supporto piegato -->
+          <path d="M140 84 L156 64 L164 100" stroke="#64748b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Braccio destro infilato sotto (evidenziato) -->
+          <path d="M146 94 L196 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="146" cy="94" r="9" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+          <!-- Tempia destra a terra -->
+          <circle cx="164" cy="91" r="9" stroke="#e2e8f0" stroke-width="3"/>
+          <text x="120" y="24" fill="var(--accent)" font-size="11" font-weight="700" text-anchor="middle">SPALLA DESTRA A TERRA</text>
+        </svg>`,
+
+      'thread-needle-left': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#273244" stroke-width="2" stroke-linecap="round"/>
+          <path d="M195 100 L168 100 L168 56" stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M168 56 L94 94" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <path d="M100 84 L84 64 L76 100" stroke="#64748b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Braccio sinistro infilato sotto (evidenziato) -->
+          <path d="M94 94 L44 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="94" cy="94" r="9" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+          <circle cx="76" cy="91" r="9" stroke="#e2e8f0" stroke-width="3"/>
+          <text x="120" y="24" fill="var(--accent)" font-size="11" font-weight="700" text-anchor="middle">SPALLA SINISTRA A TERRA</text>
+        </svg>`,
+
+      'side-child-right': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Vista dall'alto: glutei sui talloni in basso, mani camminano a destra -->
+          <ellipse cx="110" cy="94" rx="22" ry="13" stroke="#94a3b8" stroke-width="3.5"/>
+          <!-- Colonna flessa verso destra -->
+          <path d="M110 82 Q118 55 148 38" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Fianco sinistro allungato (arco evidenziato) -->
+          <path d="M94 86 Q96 46 136 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+          <!-- Braccia tese verso destra -->
+          <path d="M138 42 L176 22" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M154 46 L188 34" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="156" cy="33" r="8" stroke="#e2e8f0" stroke-width="2.5"/>
+          <text x="56" y="42" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">ALLUNGA</text>
+          <text x="56" y="54" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">FIANCO SX</text>
+        </svg>`,
+
+      'side-child-left': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="130" cy="94" rx="22" ry="13" stroke="#94a3b8" stroke-width="3.5"/>
+          <path d="M130 82 Q122 55 92 38" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Fianco destro allungato -->
+          <path d="M146 86 Q144 46 104 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+          <!-- Braccia tese verso sinistra -->
+          <path d="M102 42 L64 22" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M86 46 L52 34" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="84" cy="33" r="8" stroke="#e2e8f0" stroke-width="2.5"/>
+          <text x="184" y="42" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">ALLUNGA</text>
+          <text x="184" y="54" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">FIANCO DX</text>
+        </svg>`,
+
+      'supine-butterfly': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Vista dall'alto supina -->
+          <circle cx="52" cy="60" r="10" stroke="#e2e8f0" stroke-width="3"/>
+          <!-- Busto -->
+          <line x1="64" y1="60" x2="122" y2="60" stroke="#e2e8f0" stroke-width="5.5" stroke-linecap="round"/>
+          <!-- Braccia rilassate lungo i fianchi -->
+          <path d="M76 54 L112 36" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M76 66 L112 84" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- Gambe a rombo (Farfalla) evidenziate -->
+          <path d="M122 56 L154 26 L186 58" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M122 64 L154 94 L186 62" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Frecce apertura ginocchia -->
+          <path d="M154 36 L154 16 M150 20 L154 16 L158 20" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M154 84 L154 104 M150 100 L154 104 L158 100" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>`,
+
+      'supine-twist-right': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Spalle a terra -->
+          <circle cx="54" cy="60" r="10" stroke="#e2e8f0" stroke-width="3"/>
+          <line x1="66" y1="60" x2="128" y2="60" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Braccio destro aperto a croce -->
+          <line x1="80" y1="60" x2="80" y2="20" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <!-- Gamba sinistra distesa -->
+          <line x1="128" y1="58" x2="198" y2="58" stroke="#64748b" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Ginocchio destro ruotato verso sinistra (in basso nel disegno) -->
+          <path d="M128 62 L152 92 L182 88" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M142 72 Q155 82 146 96" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="155" y="28" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">SPALLE A TERRA</text>
+        </svg>`,
+
+      'supine-twist-left': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="54" cy="60" r="10" stroke="#e2e8f0" stroke-width="3"/>
+          <line x1="66" y1="60" x2="128" y2="60" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Braccio sinistro aperto a croce -->
+          <line x1="80" y1="60" x2="80" y2="100" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <!-- Gamba destra distesa -->
+          <line x1="128" y1="62" x2="198" y2="62" stroke="#64748b" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Ginocchio sinistro ruotato verso destra (in alto nel disegno) -->
+          <path d="M128 58 L152 28 L182 32" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M142 48 Q155 38 146 24" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="155" y="102" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">SPALLE A TERRA</text>
+        </svg>`,
+
+      'broken-wing-right': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Vista dall'alto prona con braccio destro aperto a 90° -->
+          <circle cx="120" cy="24" r="9" stroke="#e2e8f0" stroke-width="3"/>
+          <!-- Colonna / Busto ruotato leggermente -->
+          <line x1="120" y1="35" x2="120" y2="82" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <!-- Gambe -->
+          <line x1="115" y1="82" x2="112" y2="110" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <line x1="125" y1="82" x2="132" y2="108" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <!-- Braccio destro steso a 90° (evidenziato) -->
+          <line x1="120" y1="42" x2="54" y2="42" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="104" cy="42" r="11" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+          <!-- Mano sinistra di spinta dolce -->
+          <path d="M120 44 L138 52 L144 40" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="64" y="24" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">PETTO &amp; BRACCIO DX</text>
+        </svg>`,
+
+      'broken-wing-left': `
+        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="120" cy="24" r="9" stroke="#e2e8f0" stroke-width="3"/>
+          <line x1="120" y1="35" x2="120" y2="82" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+          <line x1="115" y1="82" x2="108" y2="108" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <line x1="125" y1="82" x2="128" y2="110" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+          <!-- Braccio sinistro steso a 90° (evidenziato) -->
+          <line x1="120" y1="42" x2="186" y2="42" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="136" cy="42" r="11" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+          <!-- Mano destra di spinta dolce -->
+          <path d="M120 44 L102 52 L96 40" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="176" y="24" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">PETTO &amp; BRACCIO SX</text>
+        </svg>`
+    };
+
+    const SEQUENCES = {
+      torso: {
+        id: 'torso',
+        title: 'Sequenza 1 — Giorni Torso',
+        shortTitle: 'Sequenza Torso',
+        subtitle: 'Giorno 1 (Torso A) & Giorno 3 (Torso B)',
+        theme: 'torso',
+        poses: [
+          {
+            name: 'Gatto-Mucca lento',
+            sanskrit: 'Marjaryasana-Bitilasana',
+            bilateral: false,
+            sides: [
+              {
+                badge: 'SIMMETRICA',
+                svg: 'cat-cow',
+                exec: 'A quattro zampe con mani sotto le spalle e ginocchia sotto le anche. Inspira inarcando la schiena e guardando avanti; espira arrotondando la colonna verso l\'alto e portando il mento al petto.',
+                tip: 'Muoviti con estrema lentezza, coordinando ogni millimetro di movimento al respiro per lubrificare le vertebre dopo la compressione dei carichi.',
+                voiceIntro: 'Posizione uno: Gatto-Mucca lento. A quattro zampe, inspira inarcando la schiena ed espira arrotondando la colonna.'
+              }
+            ]
+          },
+          {
+            name: 'Infilare l\'ago',
+            sanskrit: 'Parsva Balasana',
+            bilateral: true,
+            transitionVoice: 'Cambio lato per Infilare l\'ago. Torna lentamente a quattro zampe e preparati sul lato sinistro.',
+            sides: [
+              {
+                badge: 'LATO DESTRO',
+                svg: 'thread-needle-right',
+                exec: 'A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia destra a terra, mantenendo il bacino alto.',
+                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.',
+                voiceIntro: 'Infilare l\'ago, lato destro. Fai scivolare il braccio destro sotto il sinistro e appoggia spalla e tempia destra a terra.'
+              },
+              {
+                badge: 'LATO SINISTRO',
+                svg: 'thread-needle-left',
+                exec: 'Torna a quattro zampe e fai scivolare il braccio sinistro sotto il destro appoggiando spalla e tempia sinistra a terra, mantenendo il bacino alto.',
+                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.',
+                voiceIntro: 'Infilare l\'ago, lato sinistro. Appoggia spalla e tempia sinistra a terra e rilassa le spalle.'
+              }
+            ]
+          },
+          {
+            name: 'Bambino laterale',
+            sanskrit: 'Balasana con flessione',
+            bilateral: true,
+            transitionVoice: 'Cambio lato per il Bambino laterale. Ripassa dal centro e sposta le mani verso sinistra.',
+            sides: [
+              {
+                badge: 'LATO DESTRO',
+                svg: 'side-child-right',
+                exec: 'Seduto sui talloni con busto a terra e braccia tese in avanti, cammina con le mani verso destra finché senti tirare il fianco sinistro.',
+                tip: 'Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.',
+                voiceIntro: 'Bambino laterale, lato destro. Seduto sui talloni, cammina con le mani verso destra per allungare il fianco sinistro.'
+              },
+              {
+                badge: 'LATO SINISTRO',
+                svg: 'side-child-left',
+                exec: 'Ripassa dal centro e cammina con entrambe le mani verso sinistra per allungare profondamente il fianco destro.',
+                tip: 'Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.',
+                voiceIntro: 'Bambino laterale, lato sinistro. Mantieni i glutei sui talloni e respira nel fianco destro.'
+              }
+            ]
+          }
+        ]
+      },
+
+      limbs: {
+        id: 'limbs',
+        title: 'Sequenza 2 — Giorni Limbs',
+        shortTitle: 'Sequenza Limbs',
+        subtitle: 'Giorno 2 (Limbs A) & Giorno 4 (Limbs B)',
+        theme: 'limbs',
+        poses: [
+          {
+            name: 'Farfalla supina',
+            sanskrit: 'Supta Baddha Konasana',
+            bilateral: false,
+            sides: [
+              {
+                badge: 'SIMMETRICA',
+                svg: 'supine-butterfly',
+                exec: 'Sdraiato sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l\'esterno, rilassando le braccia lungo i fianchi con i palmi rivolti verso l\'alto.',
+                tip: 'Se l\'interno coscia tira troppo dopo Hip Adduction, posiziona due asciugamani arrotolati sotto le cosce per sostenere le gambe.',
+                voiceIntro: 'Posizione uno: Farfalla supina. Sdraiati sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l\'esterno.'
+              }
+            ]
+          },
+          {
+            name: 'Torsione supina',
+            sanskrit: 'Supta Matsyendrasana',
+            bilateral: true,
+            transitionVoice: 'Cambio lato per la Torsione supina. Riporta il bacino al centro e preparati con il ginocchio sinistro.',
+            sides: [
+              {
+                badge: 'LATO DESTRO',
+                svg: 'supine-twist-right',
+                exec: 'Supino, porta il ginocchio destro al petto e guidalo lentamente verso sinistra con la mano opposta, aprendo il braccio destro a croce e guardando verso destra.',
+                tip: 'Dai priorità a mantenere entrambe le spalle a contatto con il tappetino piuttosto che far toccare il ginocchio a terra.',
+                voiceIntro: 'Torsione supina, ginocchio destro. Porta il ginocchio destro verso sinistra mantenendo entrambe le spalle ben appoggiate a terra.'
+              },
+              {
+                badge: 'LATO SINISTRO',
+                svg: 'supine-twist-left',
+                exec: 'Torna al centro, porta il ginocchio sinistro al petto e guidalo verso destra con la mano destra, aprendo il braccio sinistro a croce e guardando verso sinistra.',
+                tip: 'Dai priorità a mantenere entrambe le spalle a contatto con il tappetino piuttosto che far toccare il ginocchio a terra.',
+                voiceIntro: 'Torsione supina, ginocchio sinistro. Guida il ginocchio sinistro verso destra e rilassa la zona lombare.'
+              }
+            ]
+          },
+          {
+            name: 'Apertura pettorale prona',
+            sanskrit: 'Broken Wing',
+            bilateral: true,
+            transitionVoice: 'Cambio lato per l\'Apertura pettorale. Torna a pancia in giù e stendi il braccio sinistro di lato.',
+            sides: [
+              {
+                badge: 'LATO DESTRO',
+                svg: 'broken-wing-right',
+                exec: 'A pancia in giù, stendi il braccio destro di lato a 90° all\'altezza della spalla (palmo a terra) e usa la mano sinistra vicino al petto per ruotare leggermente il busto sul fianco destro, appoggiando la tempia destra.',
+                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite, senza mai arrivare a formicolii alla mano.',
+                voiceIntro: 'Apertura pettorale prona, lato destro. A pancia in giù, stendi il braccio destro di lato e ruota delicatamente sul fianco destro.'
+              },
+              {
+                badge: 'LATO SINISTRO',
+                svg: 'broken-wing-left',
+                exec: 'Torna a pancia in giù, stendi il braccio sinistro di lato a 90° all\'altezza della spalla e usa la mano destra vicino al petto per ruotare dolcemente il busto sul fianco sinistro.',
+                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite, senza mai arrivare a formicolii alla mano.',
+                voiceIntro: 'Apertura pettorale prona, lato sinistro. Stendi il braccio sinistro di lato e respira profondamente nel petto.'
+              }
+            ]
+          }
+        ]
+      }
+    };
+
+    /* ==========================================================================
+       2. IMPOSTAZIONI E PERSISTENZA LOCALSTORAGE
+       ========================================================================== */
+    const STORAGE_KEY = 'hatha_torso_limbs_v2_prefs';
+    const HISTORY_KEY = 'hatha_torso_limbs_v2_history';
+
+    const DEFAULT_PREFS = {
+      breaths: 7,
+      inhaleSec: 4,
+      exhaleSec: 6,
+      transitionSec: 8,
+      audioMode: 'voice_tones', // 'voice_tones' | 'tones' | 'silent'
+      voiceBreathCues: true
+    };
+
+    let prefs = loadPrefs();
+
+    function loadPrefs() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { ...DEFAULT_PREFS };
+        return { ...DEFAULT_PREFS, ...JSON.parse(raw) };
+      } catch (e) {
+        return { ...DEFAULT_PREFS };
+      }
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
+      } catch (e) {
+        // Ignora errori storage in modalità privata
+      }
+      updateHomeSummaryAndDurations();
+    }
+
+    function loadHistory() {
+      try {
+        const raw = localStorage.getItem(HISTORY_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function recordCompletedSession(seqTitle, durationSec, totalBreaths) {
+      try {
+        const list = loadHistory();
+        list.unshift({
+          seqTitle,
+          durationSec,
+          totalBreaths,
+          date: new Date().toLocaleDateString('it-IT', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
+        });
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, 15)));
+      } catch (e) {
+        // Ignora
+      }
+      renderHistoryBar();
+    }
+
+    /* ==========================================================================
+       3. MOTORE AUDIO (WEB AUDIO API) & SINTESI VOCALE (WEB SPEECH API)
+       ========================================================================== */
+    const SoundEngine = {
+      ctx: null,
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) {
+            this.ctx = new AudioCtx();
+          }
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume().catch(() => {});
+        }
+      },
+      playBell(freq, duration = 1.4, delay = 0, gainPeak = 0.14) {
+        if (prefs.audioMode === 'silent') return;
+        this.init();
+        if (!this.ctx) return;
+
+        const now = this.ctx.currentTime + delay;
+        const osc = this.ctx.createOscillator();
+        const harmonic = this.ctx.createOscillator();
+        const gainNode = this.ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        harmonic.type = 'sine';
+        harmonic.frequency.setValueAtTime(freq * 2, now);
+
+        const harmGain = this.ctx.createGain();
+        harmGain.gain.setValueAtTime(0.18, now);
+
+        gainNode.gain.setValueAtTime(0.0001, now);
+        gainNode.gain.linearRampToValueAtTime(gainPeak, now + 0.06);
+        gainNode.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(gainNode);
+        harmonic.connect(harmGain);
+        harmGain.connect(gainNode);
+        gainNode.connect(this.ctx.destination);
+
+        osc.start(now);
+        harmonic.start(now);
+        osc.stop(now + duration + 0.05);
+        harmonic.stop(now + duration + 0.05);
+      },
+      playInhale() {
+        // Intervallo ascendente dolce (E4 -> A4)
+        this.playBell(329.63, 1.3, 0, 0.12);
+        this.playBell(440.00, 1.5, 0.18, 0.10);
+      },
+      playExhale() {
+        // Intervallo discendente rilassante (G4 -> D4)
+        this.playBell(392.00, 1.3, 0, 0.11);
+        this.playBell(293.66, 1.7, 0.22, 0.10);
+      },
+      playTransition() {
+        // Doppio campanello cambio lato
+        this.playBell(440.00, 1.4, 0, 0.14);
+        this.playBell(554.37, 1.6, 0.24, 0.13);
+      },
+      playComplete() {
+        // Accordo finale distensivo
+        this.playBell(261.63, 2.2, 0, 0.12);
+        this.playBell(329.63, 2.2, 0.16, 0.11);
+        this.playBell(392.00, 2.4, 0.32, 0.11);
+        this.playBell(493.88, 2.8, 0.48, 0.10);
+      }
+    };
+
+    const VoiceEngine = {
+      itVoice: null,
+      init() {
+        if (!('speechSynthesis' in window)) return;
+        const pickVoice = () => {
+          const voices = window.speechSynthesis.getVoices();
+          this.itVoice =
+            voices.find(v => v.lang.toLowerCase().includes('it-it') && (v.name.includes('Google') || v.name.includes('Alice') || v.name.includes('Federica') || v.name.includes('Luca'))) ||
+            voices.find(v => v.lang.toLowerCase().startsWith('it')) ||
+            null;
+        };
+        pickVoice();
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+          window.speechSynthesis.onvoiceschanged = pickVoice;
+        }
+      },
+      speak(text, isBreathCue = false) {
+        if (prefs.audioMode !== 'voice_tones') return;
+        if (isBreathCue && !prefs.voiceBreathCues) return;
+        if (!('speechSynthesis' in window)) return;
+
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'it-IT';
+          if (this.itVoice) utter.voice = this.itVoice;
+          utter.rate = isBreathCue ? 0.98 : 0.93;
+          utter.pitch = 0.98;
+          utter.volume = 1.0;
+          window.speechSynthesis.speak(utter);
+        } catch (e) {
+          // Fallback silenzioso se bloccato dal browser
+        }
+      },
+      stop() {
+        if ('speechSynthesis' in window) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
+      }
+    };
+
+    /* ==========================================================================
+       4. SCREEN WAKE LOCK API (IMPEDISCE SPEGNIMENTO SCHERMO)
+       ========================================================================== */
+    let wakeLockSentinel = null;
+
+    async function requestWakeLock() {
+      const badge = document.getElementById('wake-badge');
+      const text = document.getElementById('wake-text');
+      if (!('wakeLock' in navigator)) {
+        badge.classList.remove('active');
+        text.textContent = 'Auto-blocco OS';
+        return;
+      }
+      try {
+        wakeLockSentinel = await navigator.wakeLock.request('screen');
+        badge.classList.add('active');
+        text.textContent = 'Schermo Attivo';
+        wakeLockSentinel.addEventListener('release', () => {
+          badge.classList.remove('active');
+        });
+      } catch (err) {
+        badge.classList.remove('active');
+        text.textContent = 'Schermo Standard';
+      }
+    }
+
+    function releaseWakeLock() {
+      if (wakeLockSentinel) {
+        wakeLockSentinel.release().catch(() => {});
+        wakeLockSentinel = null;
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && session.active && !session.paused) {
+        requestWakeLock();
+      }
+    });
+
+    /* ==========================================================================
+       5. MOTORE DI ESECUZIONE SEQUENZA & PACER RESPIRATORIO
+       ========================================================================== */
+    let session = {
+      active: false,
+      paused: false,
+      seqKey: 'torso',
+      steps: [],        // Array piatto di step (Pose/Lato e Transizioni)
+      stepIndex: 0,
+      targetBreaths: 7,
+      currentBreath: 1,
+      subPhase: 'PREP', // 'PREP' | 'INHALE' | 'EXHALE' | 'TRANSITION'
+      phaseElapsed: 0,
+      phaseDuration: 8,
+      lastFrameTime: 0,
+      rafId: null,
+      totalElapsedSec: 0,
+      completedBreathsCount: 0,
+      lastAnnouncedSecond: -1
+    };
+
+    function buildFlatSteps(seqKey) {
+      const seq = SEQUENCES[seqKey];
+      const flat = [];
+
+      seq.poses.forEach((pose, pIdx) => {
+        pose.sides.forEach((side, sIdx) => {
+          // Se è il secondo lato di una posizione bilaterale, inserisci prima la transizione cambio lato
+          if (sIdx > 0) {
+            flat.push({
+              type: 'TRANSITION',
+              poseName: pose.name,
+              sanskrit: pose.sanskrit,
+              badge: 'CAMBIO LATO',
+              nextBadge: side.badge,
+              svg: side.svg,
+              exec: `Passa dolcemente al ${side.badge.toLowerCase()}. ${side.exec}`,
+              tip: side.tip,
+              voiceTransition: pose.transitionVoice,
+              poseNumber: pIdx + 1,
+              totalPoses: seq.poses.length
+            });
+          }
+
+          flat.push({
+            type: 'POSE',
+            poseName: pose.name,
+            sanskrit: pose.sanskrit,
+            badge: side.badge,
+            svg: side.svg,
+            exec: side.exec,
+            tip: side.tip,
+            voiceIntro: side.voiceIntro,
+            poseNumber: pIdx + 1,
+            totalPoses: seq.poses.length
+          });
+        });
+      });
+
+      return flat;
+    }
+
+    function applyThemeAccent(theme) {
+      const root = document.documentElement;
+      if (theme === 'limbs') {
+        root.style.setProperty('--accent', 'var(--limbs-primary)');
+        root.style.setProperty('--accent-strong', 'var(--limbs-strong)');
+        root.style.setProperty('--accent-soft', 'var(--limbs-soft)');
+        root.style.setProperty('--accent-glow', 'var(--limbs-glow)');
+      } else {
+        root.style.setProperty('--accent', 'var(--torso-primary)');
+        root.style.setProperty('--accent-strong', 'var(--torso-strong)');
+        root.style.setProperty('--accent-soft', 'var(--torso-soft)');
+        root.style.setProperty('--accent-glow', 'var(--torso-glow)');
+      }
+    }
+
+    function startSequence(seqKey) {
+      SoundEngine.init();
+      VoiceEngine.init();
+
+      const seq = SEQUENCES[seqKey];
+      applyThemeAccent(seq.theme);
+
+      session.active = true;
+      session.paused = false;
+      session.seqKey = seqKey;
+      session.steps = buildFlatSteps(seqKey);
+      session.stepIndex = 0;
+      session.totalElapsedSec = 0;
+      session.completedBreathsCount = 0;
+
+      document.getElementById('sess-seq-title').textContent = seq.title;
+      updatePauseButtonUI();
+      updateBreathVoiceButtonUI();
+
+      switchView('view-session');
+      requestWakeLock();
+      renderStepSegments();
+      enterStep(0, true);
+
+      session.lastFrameTime = performance.now();
+      if (session.rafId) cancelAnimationFrame(session.rafId);
+      session.rafId = requestAnimationFrame(tickSession);
+    }
+
+    function enterStep(index, isInitialPrep = false) {
+      if (index >= session.steps.length) {
+        finishSession();
+        return;
+      }
+
+      session.stepIndex = index;
+      const step = session.steps[index];
+      session.targetBreaths = prefs.breaths;
+      session.currentBreath = 1;
+      session.lastAnnouncedSecond = -1;
+
+      // Aggiorna UI Posizione
+      const poseStepsOnly = session.steps.filter(s => s.type === 'POSE');
+      const currentPoseOrder = session.steps.slice(0, index + 1).filter(s => s.type === 'POSE').length || 1;
+      document.getElementById('step-counter-label').textContent = `Step ${currentPoseOrder} di ${poseStepsOnly.length}`;
+      document.getElementById('step-pose-short').textContent = step.poseName;
+
+      const badgeEl = document.getElementById('active-side-badge');
+      badgeEl.textContent = step.badge;
+      badgeEl.classList.toggle('transition', step.type === 'TRANSITION');
+
+      document.getElementById('active-pose-name').textContent = step.poseName;
+      document.getElementById('active-pose-sanskrit').textContent = step.sanskrit;
+      document.getElementById('active-svg-container').innerHTML = POSE_SVGS[step.svg] || '';
+      document.getElementById('active-pose-exec').textContent = step.exec;
+      document.getElementById('active-pose-tip').textContent = step.tip;
+
+      updateStepSegmentsUI();
+
+      if (step.type === 'TRANSITION') {
+        session.subPhase = 'TRANSITION';
+        session.phaseElapsed = 0;
+        session.phaseDuration = prefs.transitionSec;
+        document.getElementById('breath-phase-text').textContent = 'CAMBIO LATO';
+        document.getElementById('breath-counter-pill').textContent = `Prossimo: ${step.nextBadge}`;
+        setOrbScale(0.62);
+        SoundEngine.playTransition();
+        VoiceEngine.speak(step.voiceTransition, false);
+      } else if (isInitialPrep) {
+        session.subPhase = 'PREP';
+        session.phaseElapsed = 0;
+        session.phaseDuration = prefs.transitionSec;
+        document.getElementById('breath-phase-text').textContent = 'PREPARATI';
+        document.getElementById('breath-counter-pill').textContent = 'Prendi posizione sul tappetino';
+        setOrbScale(0.62);
+        SoundEngine.playTransition();
+        VoiceEngine.speak(step.voiceIntro, false);
+      } else {
+        // Ingresso diretto nella posizione
+        VoiceEngine.speak(step.voiceIntro, false);
+        startInhalePhase(false);
+      }
+    }
+
+    function startInhalePhase(speakBreath = true) {
+      session.subPhase = 'INHALE';
+      session.phaseElapsed = 0;
+      session.phaseDuration = prefs.inhaleSec;
+      session.lastAnnouncedSecond = -1;
+
+      document.getElementById('breath-phase-text').textContent = 'INSPIRA DAL NASO';
+      document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
+
+      SoundEngine.playInhale();
+      if (speakBreath) {
+        VoiceEngine.speak('Inspira', true);
+      }
+    }
+
+    function startExhalePhase() {
+      session.subPhase = 'EXHALE';
+      session.phaseElapsed = 0;
+      session.phaseDuration = prefs.exhaleSec;
+      session.lastAnnouncedSecond = -1;
+
+      document.getElementById('breath-phase-text').textContent = 'ESPIRA LENTAMENTE';
+      SoundEngine.playExhale();
+      VoiceEngine.speak('Espira', true);
+    }
+
+    function tickSession(now) {
+      if (!session.active) return;
+
+      const dt = (now - session.lastFrameTime) / 1000;
+      session.lastFrameTime = now;
+
+      if (!session.paused) {
+        session.phaseElapsed += dt;
+        session.totalElapsedSec += dt;
+
+        const remaining = Math.max(0, session.phaseDuration - session.phaseElapsed);
+        const displaySec = Math.ceil(remaining);
+        document.getElementById('breath-seconds-text').textContent = displaySec;
+
+        const progress = Math.min(1, session.phaseElapsed / session.phaseDuration);
+        document.getElementById('single-breath-fill').style.width = `${(progress * 100).toFixed(1)}%`;
+
+        // Animazione fluida dell'orbita respiratoria
+        if (session.subPhase === 'INHALE') {
+          // Ease-in-out expansion da 0.58 a 1.0
+          const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
+          setOrbScale(0.58 + 0.42 * eased);
+        } else if (session.subPhase === 'EXHALE') {
+          // Ease-in-out contraction da 1.0 a 0.58
+          const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
+          setOrbScale(1.0 - 0.42 * eased);
+        } else {
+          // Pulse lieve durante prep/transizione
+          const pulse = 0.62 + 0.04 * Math.sin(session.phaseElapsed * 3);
+          setOrbScale(pulse);
+        }
+
+        updateRemainingTotalUI();
+
+        // Avanzamento fasi
+        if (session.phaseElapsed >= session.phaseDuration) {
+          handlePhaseCompletion();
+        }
+      }
+
+      session.rafId = requestAnimationFrame(tickSession);
+    }
+
+    function handlePhaseCompletion() {
+      if (session.subPhase === 'PREP') {
+        startInhalePhase(true);
+      } else if (session.subPhase === 'TRANSITION') {
+        enterStep(session.stepIndex + 1, false);
+      } else if (session.subPhase === 'INHALE') {
+        startExhalePhase();
+      } else if (session.subPhase === 'EXHALE') {
+        session.completedBreathsCount++;
+        if (session.currentBreath < session.targetBreaths) {
+          session.currentBreath++;
+          startInhalePhase(true);
+        } else {
+          // Posizione/Lato completato -> passa allo step successivo
+          enterStep(session.stepIndex + 1, false);
+        }
+      }
+    }
+
+    function setOrbScale(scale) {
+      const s = scale.toFixed(4);
+      document.getElementById('pacer-orb').style.transform = `scale(${s})`;
+      document.getElementById('pacer-halo').style.transform = `scale(${(scale * 1.06).toFixed(4)})`;
+    }
+
+    function renderStepSegments() {
+      const container = document.getElementById('step-segments');
+      container.innerHTML = '';
+      session.steps.forEach((st, i) => {
+        if (st.type === 'TRANSITION') return;
+        const seg = document.createElement('div');
+        seg.className = 'step-seg';
+        seg.dataset.stepIdx = i;
+        seg.innerHTML = '<div class="step-seg-fill"></div>';
+        container.appendChild(seg);
+      });
+    }
+
+    function updateStepSegmentsUI() {
+      const segs = document.querySelectorAll('#step-segments .step-seg');
+      segs.forEach(seg => {
+        const idx = Number(seg.dataset.stepIdx);
+        seg.classList.remove('done', 'current');
+        const fill = seg.querySelector('.step-seg-fill');
+        if (idx < session.stepIndex) {
+          seg.classList.add('done');
+          fill.style.width = '100%';
+        } else if (idx === session.stepIndex) {
+          seg.classList.add('current');
+          const pct = ((session.currentBreath - 1) / session.targetBreaths) * 100;
+          fill.style.width = `${pct}%`;
+        } else {
+          fill.style.width = '0%';
+        }
+      });
+    }
+
+    function updateRemainingTotalUI() {
+      const singleBreathDur = prefs.inhaleSec + prefs.exhaleSec;
+      let rem = 0;
+
+      // Tempo restante nello step attuale
+      const curStep = session.steps[session.stepIndex];
+      if (curStep) {
+        if (session.subPhase === 'PREP' || session.subPhase === 'TRANSITION') {
+          rem += Math.max(0, session.phaseDuration - session.phaseElapsed);
+          if (session.subPhase === 'PREP') {
+            rem += session.targetBreaths * singleBreathDur;
+          }
+        } else if (session.subPhase === 'INHALE') {
+          rem += Math.max(0, session.phaseDuration - session.phaseElapsed) + prefs.exhaleSec;
+          rem += Math.max(0, session.targetBreaths - session.currentBreath) * singleBreathDur;
+        } else if (session.subPhase === 'EXHALE') {
+          rem += Math.max(0, session.phaseDuration - session.phaseElapsed);
+          rem += Math.max(0, session.targetBreaths - session.currentBreath) * singleBreathDur;
+        }
+      }
+
+      // Step futuri
+      for (let i = session.stepIndex + 1; i < session.steps.length; i++) {
+        const st = session.steps[i];
+        if (st.type === 'TRANSITION') {
+          rem += prefs.transitionSec;
+        } else {
+          rem += prefs.breaths * singleBreathDur;
+        }
+      }
+
+      const mins = Math.floor(rem / 60);
+      const secs = Math.ceil(rem % 60);
+      const formatted = `${mins}:${secs === 60 ? '00' : String(secs).padStart(2, '0')}`;
+      document.getElementById('sess-remaining-total').textContent = `Tempo restante: ~${formatted}`;
+      updateStepSegmentsUI();
+    }
+
+    /* ==========================================================================
+       6. CONTROLLI INTERATTIVI DURANTE LA SESSIONE
+       ========================================================================== */
+    function togglePause() {
+      session.paused = !session.paused;
+      if (session.paused) {
+        VoiceEngine.stop();
+        showToast('Sessione in pausa');
+      } else {
+        session.lastFrameTime = performance.now();
+        requestWakeLock();
+        showToast('Ripresa');
+      }
+      updatePauseButtonUI();
+    }
+
+    function updatePauseButtonUI() {
+      const label = document.getElementById('label-pause-resume');
+      const icon = document.getElementById('icon-pause');
+      if (session.paused) {
+        label.textContent = 'Riprendi';
+        icon.innerHTML = '<polygon points="6 4 20 12 6 20 6 4"/>';
+      } else {
+        label.textContent = 'Pausa';
+        icon.innerHTML = '<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>';
+      }
+    }
+
+    function prevStep() {
+      VoiceEngine.stop();
+      if (session.stepIndex > 0) {
+        // Se lo step precedente è una transizione, salta direttamente alla posa prima o alla transizione
+        enterStep(session.stepIndex - 1, false);
+      } else {
+        enterStep(0, true);
+      }
+    }
+
+    function nextStep() {
+      VoiceEngine.stop();
+      enterStep(session.stepIndex + 1, false);
+    }
+
+    function addExtraBreath() {
+      const curStep = session.steps[session.stepIndex];
+      if (!curStep || curStep.type !== 'POSE') {
+        showToast('Disponibile durante la posizione');
+        return;
+      }
+      if (session.targetBreaths >= 14) {
+        showToast('Massimo 14 respiri raggiunto');
+        return;
+      }
+      session.targetBreaths++;
+      document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
+      showToast(`+1 respiro aggiunto (${session.targetBreaths} totali)`);
+    }
+
+    function toggleBreathVoiceCue() {
+      prefs.voiceBreathCues = !prefs.voiceBreathCues;
+      savePrefs();
+      updateBreathVoiceButtonUI();
+      showToast(prefs.voiceBreathCues ? 'Guida vocale "Inspira/Espira" attivata' : 'Solo campanelli sul respiro (voce sui cambi posa)');
+    }
+
+    function updateBreathVoiceButtonUI() {
+      const btn = document.getElementById('btn-toggle-voice-breath');
+      const lbl = document.getElementById('label-voice-breath');
+      if (prefs.audioMode !== 'voice_tones') {
+        btn.classList.remove('active-toggle');
+        lbl.textContent = 'Voce Disattivata';
+        return;
+      }
+      if (prefs.voiceBreathCues) {
+        btn.classList.add('active-toggle');
+        lbl.textContent = 'Voce Respiro: ON';
+      } else {
+        btn.classList.remove('active-toggle');
+        lbl.textContent = 'Voce Respiro: OFF';
+      }
+    }
+
+    function requestExitSession() {
+      if (!session.paused) togglePause();
+      document.getElementById('exit-modal').classList.add('open');
+    }
+
+    function closeExitModal() {
+      document.getElementById('exit-modal').classList.remove('open');
+    }
+
+    function confirmExitSession() {
+      closeExitModal();
+      stopSessionCleanup();
+      switchView('view-home');
+    }
+
+    function finishSession() {
+      const totalSec = Math.round(session.totalElapsedSec);
+      const breathsDone = session.completedBreathsCount;
+      const seq = SEQUENCES[session.seqKey];
+
+      stopSessionCleanup();
+      SoundEngine.playComplete();
+      VoiceEngine.speak('Sessione completata. Ottimo lavoro di recupero.', false);
+
+      const mins = Math.floor(totalSec / 60);
+      const secs = totalSec % 60;
+      document.getElementById('stat-total-time').textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      document.getElementById('stat-total-breaths').textContent = breathsDone;
+      document.getElementById('complete-summary-text').textContent =
+        `Hai completato ${seq.title}. Il sistema nervoso è ora in modalità recupero.`;
+
+      recordCompletedSession(seq.shortTitle, totalSec, breathsDone);
+      switchView('view-complete');
+    }
+
+    function stopSessionCleanup() {
+      session.active = false;
+      session.paused = false;
+      if (session.rafId) {
+        cancelAnimationFrame(session.rafId);
+        session.rafId = null;
+      }
+      VoiceEngine.stop();
+      releaseWakeLock();
+    }
+
+    function returnHome() {
+      switchView('view-home');
+    }
+
+    function switchView(viewId) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.getElementById(viewId).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ==========================================================================
+       7. UI HOME, IMPOSTAZIONI, ANTEPRIMA & DOWNLOAD HTML SINGOLO
+       ========================================================================== */
+    function initSettingsUI() {
+      // Respiri
+      setupSegmentedControl('cfg-breaths', String(prefs.breaths), val => {
+        prefs.breaths = Number(val);
+        savePrefs();
+      });
+
+      // Ritmo
+      const rhythmKey = `${prefs.inhaleSec}-${prefs.exhaleSec}`;
+      setupSegmentedControl('cfg-rhythm', rhythmKey, val => {
+        const [inh, exh] = val.split('-').map(Number);
+        prefs.inhaleSec = inh;
+        prefs.exhaleSec = exh;
+        savePrefs();
+      });
+
+      // Transizione
+      setupSegmentedControl('cfg-transition', String(prefs.transitionSec), val => {
+        prefs.transitionSec = Number(val);
+        savePrefs();
+      });
+
+      // Audio
+      setupSegmentedControl('cfg-audio', prefs.audioMode, val => {
+        prefs.audioMode = val;
+        savePrefs();
+        if (val !== 'silent') SoundEngine.playInhale();
+      });
+
+      updateHomeSummaryAndDurations();
+      renderPreviewList('torso');
+      renderHistoryBar();
+    }
+
+    function setupSegmentedControl(containerId, activeVal, onChange) {
+      const group = document.getElementById(containerId);
+      const buttons = group.querySelectorAll('.seg-btn');
+      buttons.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.val === activeVal);
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          onChange(btn.dataset.val);
+        });
+      });
+    }
+
+    function updateHomeSummaryAndDurations() {
+      document.getElementById('home-breath-summary').textContent =
+        `${prefs.breaths} respiri · ${prefs.inhaleSec}s / ${prefs.exhaleSec}s`;
+
+      // Calcolo durata stimata: 5 lati/pose * (breaths * (inhale+exhale)) + 3 prep/transizioni * transitionSec
+      const singleBreath = prefs.inhaleSec + prefs.exhaleSec;
+      const totalSec = 5 * (prefs.breaths * singleBreath) + 3 * prefs.transitionSec;
+      const mins = Math.round(totalSec / 60);
+      const label = `~${mins} min`;
+
+      document.getElementById('dur-torso').textContent = label;
+      document.getElementById('dur-limbs').textContent = label;
+    }
+
+    // Drawer Anteprima Posizioni
+    document.getElementById('btn-toggle-preview').addEventListener('click', () => {
+      const content = document.getElementById('preview-content');
+      const btn = document.getElementById('btn-toggle-preview');
+      const chev = document.getElementById('preview-chevron');
+      const isOpen = content.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      chev.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+
+    function openPreviewFor(seqKey) {
+      const content = document.getElementById('preview-content');
+      const btn = document.getElementById('btn-toggle-preview');
+      const chev = document.getElementById('preview-chevron');
+      content.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+      chev.style.transform = 'rotate(180deg)';
+      renderPreviewList(seqKey);
+      document.getElementById('preview-drawer').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function renderPreviewList(seqKey) {
+      document.getElementById('tab-prev-torso').classList.toggle('active', seqKey === 'torso');
+      document.getElementById('tab-prev-limbs').classList.toggle('active', seqKey === 'limbs');
+
+      const seq = SEQUENCES[seqKey];
+      const list = document.getElementById('preview-list');
+      const accentColor = seqKey === 'limbs' ? 'var(--limbs-primary)' : 'var(--torso-primary)';
+
+      list.innerHTML = seq.poses.map((p, idx) => {
+        const sideInfo = p.bilateral ? 'Bilaterale (Dx + Sx)' : 'Simmetrica';
+        const firstSide = p.sides[0];
+        return `
+          <div class="preview-pose-item">
+            <div class="preview-pose-head">
+              <div>
+                <span class="preview-pose-name">${idx + 1}. ${p.name}</span>
+                <span class="preview-pose-sanskrit"> (${p.sanskrit})</span>
+              </div>
+              <span class="pill" style="font-size:0.7rem;">${sideInfo}</span>
+            </div>
+            <p class="preview-pose-desc">${firstSide.exec}</p>
+            <div class="preview-pose-tip" style="border-left-color: ${accentColor};">
+              <strong>Consiglio:</strong> ${firstSide.tip}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderHistoryBar() {
+      const history = loadHistory();
+      const el = document.getElementById('history-text');
+      if (!history.length) {
+        el.textContent = 'Pronto per il tuo primo defaticamento';
+      } else {
+        const last = history[0];
+        el.innerHTML = `<strong>${history.length}</strong> ${history.length === 1 ? 'sessione' : 'sessioni'} · Ultima: ${last.seqTitle} (${last.date})`;
+      }
+    }
+
+    // Esportazione File HTML Singolo
+    document.getElementById('btn-download-html').addEventListener('click', () => {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Hatha_Yoga_Cooldown_Torso_Limbs.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('File HTML scaricato sul dispositivo');
+      } catch (e) {
+        showToast('Impossibile avviare il download diretto');
+      }
+    });
+
+    // Sistema Toast Non Invasivo
+    let toastTimeout = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2400);
+    }
+
+    // Inizializzazione al caricamento
+    window.addEventListener('DOMContentLoaded', () => {
+      initSettingsUI();
+      VoiceEngine.init();
+    });
+  </script>
+
+</body></html>
