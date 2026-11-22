@@ -1,861 +1,66 @@
 <!DOCTYPE html>
-<html lang="it" style="--accent: var(--torso-primary); --accent-strong: var(--torso-strong); --accent-soft: var(--torso-soft); --accent-glow: var(--torso-glow);"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
-        window.__firebase_config = firebaseConfig;
-        window.__initial_auth_token = initialAuthToken;
-        window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNjg1MTcyNDE0NDU0NDg0NjMzOSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzFjYTk3NDBhNTZiZjlmZGNfaGF0aGFfeW9nYV9jb29sZG93bi5odG1sLTYwIn0sImV4cCI6MTc5NTI2MTIyNCwiaWF0IjoxNzk1MjU3NjI0LCJhbGciOiJSUzI1NiJ9.a-DQg7xG-2RtWKkyVx0MRLNJbj2Y90Fqp_wNAdvmkuvMc5SVnypEH5rU2xtKF5EOUl8lSXcuZU6cbpuJwW2NzWwFWRGylPOL2f34aq4PEtVhutIPUBxRt__vxjpAU31puzl3esDZUliJosi1DaeLhURuKMHgMW_0PhyK9FC-f06POshm8yH3OxiE2yiy_F3zGxWIsesYWakdzlD8DqrOe_5vyy3DgscuCrGDzgVhoprQJGajIVPHj4B8qc18eMRSTH0YTNIu5OixAKUKGyNmk1Id_R1ZHG6KgkUrq73rOdjIHE2u0l1Kbo7bR37GVWc2-MPXMnil3U0MK2roOssbXQ","c_1ca9740a56bf9fdc_hatha_yoga_cooldown.html-60")</script><script data-bard-client-injected="true">
-  document.addEventListener('input', (event) => {
-    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
-      const clonedDoc = document.cloneNode(true);
-      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
-      injectedScripts.forEach(el => el.remove());
-      window.parent.postMessage({
-        type: 'inlineEdit',
-        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
-      }, '*');
-    }
-  });
-</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
-function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
-r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
-
- MIT License
-
- Copyright (c) 2017-2023 W.Y.
-
- Permission is hereby granted, free of charge, to any person obtaining a copy
- of this software and associated documentation files (the "Software"), to deal
- in the Software without restriction, including without limitation the rights
- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
-
- The above copyright notice and this permission notice shall be included in
- all copies or substantial portions of the Software.
-
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
- SOFTWARE.
-
-*/
-function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
-function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
-function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
-function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
-var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
-function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
-function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
-function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
-function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
-return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
-function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
-function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
-c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
-function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
-function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
-function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
-function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
-function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
-function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
-d.lastIndex;b.push(e[0])}return b}
-function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
-{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
-function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
-function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
-function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
-f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
-function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
-h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
-marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
-function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
-function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
-document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
-})();</script><script data-bard-client-injected="true">(function() {
-  // Ensure this script is executed only once
-  if (window.firebaseAuthBridgeScriptLoaded) {
-    return;
-  }
-  window.firebaseAuthBridgeScriptLoaded = true;
-
-  let nextTokenPromiseId = 0;
-
-  // Stores { resolve, reject } for ongoing token requests
-  const pendingTokenPromises = {};
-
-  // Listen for messages from the Host Application
-  window.addEventListener('message', function(event) {
-
-    const messageData = event.data;
-
-  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
-      const { success, token, error, promiseId } = messageData ?? {};
-      if (pendingTokenPromises[promiseId]) {
-        if (success) {
-          pendingTokenPromises[promiseId].resolve(token);
-        } else {
-          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
-        }
-        delete pendingTokenPromises[promiseId];
-      }
-    }
-  });
-
-  // Expose a function for the Generated App to request a new Firebase token
-  window.requestNewFirebaseToken = function() {
-    const currentPromiseId = nextTokenPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingTokenPromises[currentPromiseId] = { resolve, reject };
-    });
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage({
-        type: 'REQUEST_NEW_FIREBASE_TOKEN',
-        promiseId: currentPromiseId
-      }, '*');
-    } else {
-      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
-      delete pendingTokenPromises[currentPromiseId];
-    }
-    return promise;
-  };
-})();</script><script data-bard-client-injected="true">
-let realOriginalGetUserMedia = null;
-if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
-}
-
-(function() {
-  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
-    try {
-      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
-        get: function() {
-          return undefined; // Or throw an error
-        },
-        configurable: false
-      });
-    } catch (error) {
-      console.error("Error defining prototype getter:", error);
-    }
-  }
-})();
-
-(function() {
-  const pendingMediaResolvers = {};
-  let nextMediaPromiseId = 0;
-
-  function requestMediaPermissions(constraints) {
-    const mediaPromiseId = nextMediaPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingMediaResolvers[mediaPromiseId] = (granted) => {
-        delete pendingMediaResolvers[mediaPromiseId];
-        resolve(granted);
-      };
-    });
-
-    window.parent.postMessage({
-      type: 'requestMediaPermission',
-      constraints: constraints,
-      promiseId: mediaPromiseId,
-    }, '*');
-
-    return promise;
-  }
-
-  let originalGetUserMedia = realOriginalGetUserMedia;
-
-  function interceptGetUserMedia() {
-    if (navigator.mediaDevices) {
-      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
-        value: function(constraints) {
-          return requestMediaPermissions(constraints).then((granted) => {
-            if (granted) {
-              if (originalGetUserMedia) {
-                return originalGetUserMedia(constraints);
-              } else {
-                throw new Error("Original getUserMedia not available.");
-              }
-            } else {
-              throw new DOMException('Permission denied', 'NotAllowedError');
-            }
-          });
-        },
-        writable: false,
-        configurable: false
-      });
-    }
-  }
-
-  interceptGetUserMedia();
-
-  const observer = new MutationObserver(function(mutationsList, observer) {
-    for (const mutation of mutationsList) {
-      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'childList' && mutation.addedNodes) {
-        mutation.addedNodes.forEach(node => {
-          if (node === navigator.mediaDevices) {
-            interceptGetUserMedia();
-          }
-        });
-      }
-    }
-  });
-
-  function interceptSpeechRecognition() {
-    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
-      return;
-    }
-
-    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-
-    const SpeechRecognitionWrapper = function(...args) {
-      const recognizer = new OriginalSpeechRecognition(...args);
-      const originalStart = recognizer.start.bind(recognizer);
-
-      recognizer.start = function() {
-        requestMediaPermissions({ audio: true }).then(granted => {
-          if (granted) {
-            originalStart();
-          } else {
-            const errorEvent = new SpeechRecognitionErrorEvent('error');
-            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
-            recognizer.dispatchEvent(errorEvent);
-          }
-        });
-      };
-
-      return recognizer;
-    };
-
-    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
-    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
-
-    if (window.SpeechRecognition) {
-      window.SpeechRecognition = SpeechRecognitionWrapper;
-    }
-    if (window.webkitSpeechRecognition) {
-      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
-    }
-  }
-
-  interceptSpeechRecognition();
-
-  window.addEventListener('message', function(event) {
-    if (event.data) {
-      if (event.data.type === 'resolveMediaPermission') {
-        const { promiseId, granted } = event.data;
-        if (pendingMediaResolvers[promiseId]) {
-          pendingMediaResolvers[promiseId](granted);
-        }
-      }
-    }
-  });
-
-})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
-function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
-
- Copyright The Closure Library Authors.
- SPDX-License-Identifier: Apache-2.0
-*/
-function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
-let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
-null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
-G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
-16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
-(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
-(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
-url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
-</script><script data-bard-client-injected="true">((function(modelInformation) {
-  const originalFetch = window.fetch;
-  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
-  let googleLlmBaseApiUrls = [
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
-  ];
-  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-    );
-  });
-  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-
-  const pendingFetchResolvers = {};
-  let nextPromiseId = 0;
-
-  function handleStringInput(input, optionsArgument) {
-    const actualUrl = input;
-    const fetchCallArgs = [actualUrl, optionsArgument];
-    const effectiveOptions = optionsArgument || {};
-    const bodyForApiKeyCheck = effectiveOptions.body;
-    const bodyForPostMessage = effectiveOptions.body;
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  function handleRequestInput(input, optionsArgument) {
-    const actualUrl = input.url;
-    const fetchCallArgs = [input, optionsArgument];
-    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (optionsArgument) {
-      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
-      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
-      if ('body' in optionsArgument) {
-        bodyForApiKeyCheck = optionsArgument.body;
-        bodyForPostMessage = optionsArgument.body;
-      } else {
-        bodyForApiKeyCheck = undefined;
-        bodyForPostMessage = input.body;
-      }
-    } else {
-      bodyForApiKeyCheck = undefined;
-      bodyForPostMessage = input.body;
-    }
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  window.fetch = function(input, optionsArgument) {
-    let actualUrl;
-    let fetchCallArgs;
-    let effectiveOptions = {};
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (typeof input === 'string') {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
-    } else if (input instanceof Request) {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
-    } else {
-      return originalFetch.apply(window, [input, optionsArgument]);
-    }
-
-    effectiveOptions.method = effectiveOptions.method || 'GET';
-    if (!effectiveOptions.headers) {
-      effectiveOptions.headers = new Headers();
-    }
-
-
-    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
-      let apiKeyIsNull = true;
-
-      const regex = new RegExp("models/([^:]+)");
-      const modelNameMatch = actualUrl.match(regex);
-      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
-
-
-      try {
-        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
-        const apiKeyParam = urlObject.searchParams.get('key');
-        if (apiKeyParam) {
-          apiKeyIsNull = false;
-        }
-      } catch (e) {
-        // Continue checks even if URL parsing fails
-      }
-
-      if (apiKeyIsNull && effectiveOptions.headers) {
-        const h = new Headers(effectiveOptions.headers);
-        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
-        if (apiKeyHeaderValue) {
-          apiKeyIsNull = false;
-          return originalFetch.apply(window, fetchCallArgs);
-        }
-      }
-
-      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
-        try {
-          const bodyData = JSON.parse(bodyForApiKeyCheck);
-          if (bodyData && bodyData.apiKey) {
-            apiKeyIsNull = false;
-            return originalFetch.apply(window, fetchCallArgs);
-          }
-        } catch (e) {
-          // Ignore JSON parsing errors
-        }
-      }
-
-      if(apiKeyIsNull) {
-        const promiseId = nextPromiseId++;
-        const promise = new Promise((resolve) => {
-          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
-            delete pendingFetchResolvers[promiseId];
-            resolve(resolvedResponse);
-          };
-        });
-
-        let serializedBodyForPostMessage;
-        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
-            serializedBodyForPostMessage = bodyForPostMessage;
-        } else if (bodyForPostMessage instanceof ReadableStream) {
-            serializedBodyForPostMessage = null;
-        } else {
-            try {
-                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
-            } catch (e) {
-                serializedBodyForPostMessage = null;
-            }
-        }
-
-        const messageOptions = {
-            method: effectiveOptions.method,
-            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
-            body: serializedBodyForPostMessage
-        };
-
-        window.parent.postMessage({
-          type: 'requestFetch',
-          url: actualUrl,
-          modelName: modelName,
-          options: messageOptions,
-          promiseId: promiseId,
-        }, '*');
-
-        return promise;
-      }
-      return originalFetch.apply(window, fetchCallArgs);
-    }
-    return originalFetch.apply(window, fetchCallArgs);
-  };
-
-  window.addEventListener('message', function(event) {
-    if (event.data && event.data.type === 'resolveFetch') {
-      const { promiseId, response } = event.data;
-      if (pendingFetchResolvers[promiseId]) {
-        try {
-          const reconstructedResponse = new Response(response.body, {
-            status: response.status,
-            statusText: response.statusText,
-            headers: new Headers(response.headers),
-          });
-          pendingFetchResolvers[promiseId](reconstructedResponse);
-        } catch (error) {
-          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
-        }
-      }
-    }
-  });
-
-}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
-  const OVERLAY_SELECTOR =
-    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
-
-  function isVisibleOverlay(element) {
-    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
-      return false;
-    }
-    if (window.getComputedStyle(element).visibility === 'hidden') {
-      return false;
-    }
-    for (let cur = element; cur; cur = cur.parentElement) {
-      if (window.getComputedStyle(cur).display === 'none') {
-        return false;
-      }
-    }
-    return true;
-  }
-
-  function hasOpenOverlay() {
-    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
-    for (let i = 0; i < candidates.length; i++) {
-      if (isVisibleOverlay(candidates[i])) {
-        return true;
-      }
-    }
-    try {
-      if (document.querySelector('[popover]:popover-open')) {
-        return true;
-      }
-    } catch (e) {
-      // Ignore engines that do not support :popover-open.
-    }
-    return false;
-  }
-
-  function isNonEmptySearchInput(target) {
-    return (
-      Boolean(target) &&
-      target.tagName === 'INPUT' &&
-      typeof target.type === 'string' &&
-      target.type.toLowerCase() === 'search' &&
-      typeof target.value === 'string' &&
-      target.value.length > 0
-    );
-  }
-
-  function shouldIgnoreEscape(event) {
-    return (
-      event.key !== 'Escape' ||
-      event.altKey ||
-      event.ctrlKey ||
-      event.metaKey ||
-      event.shiftKey ||
-      event.isComposing ||
-      event.repeat ||
-      event.keyCode === 229 ||
-      isNonEmptySearchInput(event.target)
-    );
-  }
-
-  let shouldIgnoreCaptureState = false;
-
-  window.addEventListener(
-    'keydown',
-    function(event) {
-      if (event.key === 'Escape') {
-        shouldIgnoreCaptureState =
-          hasOpenOverlay() || isNonEmptySearchInput(event.target);
-      }
-    },
-    {capture: true},
-  );
-
-  window.addEventListener('keydown', function(event) {
-    if (
-      shouldIgnoreEscape(event) ||
-      event.defaultPrevented ||
-      shouldIgnoreCaptureState
-    ) {
-      return;
-    }
-    const wasBlockedOnCapture = shouldIgnoreCaptureState;
-    queueMicrotask(function() {
-      if (event.defaultPrevented || wasBlockedOnCapture) {
-        return;
-      }
-      if (window.parent && window.parent !== window) {
-        window.parent.postMessage({'type': 'escapeKey'}, '*');
-      }
-    });
-  });
-})();</script><script data-bard-client-injected="true">(function() {
-  function normalizeSlug(str) {
-    try {
-      return str
-        .trim()
-        .toLowerCase()
-        .replace(/[^p{L}p{N}s_-]/gu, '')
-        .replace(/s+/g, '-');
-    } catch (e) {
-      return str
-        .trim()
-        .toLowerCase()
-        .replace(/[^a-z0-9s_-]/g, '')
-        .replace(/s+/g, '-');
-    }
-  }
-
-  function findTargetElement(hash) {
-    if (!hash || hash === '#') {
-      return null;
-    }
-    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
-    let decodedId = rawId;
-    try {
-      decodedId = decodeURIComponent(rawId);
-    } catch (e) {
-      // Ignore URI malformed errors.
-    }
-
-    // 1. Direct ID match (raw and decoded).
-    let target = document.getElementById(rawId) || document.getElementById(decodedId);
-    if (target) {
-      return target;
-    }
-
-    // 2. Name attribute match (<a name="...">).
-    try {
-      if (typeof CSS !== 'undefined' && CSS.escape) {
-        target =
-          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
-          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
-      } else {
-        const namedElements = document.getElementsByName(rawId);
-        if (namedElements && namedElements.length > 0) {
-          return namedElements[0];
-        }
-      }
-    } catch (e) {
-      // Ignore querySelector syntax errors.
-    }
-    if (target) {
-      return target;
-    }
-
-    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
-    const targetSlug = normalizeSlug(decodedId);
-    if (targetSlug) {
-      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
-        if (normalizeSlug(heading.textContent || '') === targetSlug) {
-          return heading;
-        }
-      }
-    }
-
-    return null;
-  }
-
-  document.addEventListener('click', function(event) {
-    const target = event.target;
-    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
-    if (!anchor) {
-      return;
-    }
-
-    const href = anchor.getAttribute('href');
-    if (
-      !href ||
-      href.trim().toLowerCase().startsWith('javascript:') ||
-      anchor.hasAttribute('download')
-    ) {
-      return;
-    }
-
-    // Check if the link is an in-page hash / anchor link.
-    if (href.startsWith('#')) {
-      event.preventDefault();
-      const targetElement = findTargetElement(href);
-      if (targetElement) {
-        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
-      }
-      return;
-    }
-
-    // Check if the URL has the same origin/pathname but with a hash.
-    try {
-      const url = new URL(anchor.href, window.location.href);
-      if (
-        url.hash &&
-        url.origin === window.location.origin &&
-        url.pathname === window.location.pathname
-      ) {
-        event.preventDefault();
-        const targetElement = findTargetElement(url.hash);
-        if (targetElement) {
-          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
-        }
-        return;
-      }
-    } catch (e) {
-      // Fall through if URL parsing fails.
-    }
-
-    // For all external or full navigation links, prevent iframe-level navigation
-    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
-    // safely in a new tab/window.
-    if (anchor.target !== '_blank') {
-      event.preventDefault();
-      window.open(anchor.href, '_blank', 'noopener,noreferrer');
-    }
-  }, {capture: true});
-})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
-</script><script data-bard-client-injected="true">(function() {
-  const originalConsoleLog = console.log;
-  const originalConsoleError = console.error;
-
-    /**
-   * Normalizes an error event or a promise rejection reason into a structured error object.
-   * @param {*} errorEventOrReason The error object or reason.
-   * @return {object} Structured error data { message, name, stack }.
-   */
-  function getErrorObject(errorEventOrReason) {
-    if (errorEventOrReason instanceof Error) {
-      return {
-        message: errorEventOrReason.message,
-        name: errorEventOrReason.name,
-        stack: errorEventOrReason.stack,
-      };
-    }
-    // Fallback for non-Error objects.
-    try {
-      return {
-        message: JSON.stringify(errorEventOrReason),
-        name: 'UnknownErrorType',
-        stack: null,
-      };
-    } catch (e) {
-      return {
-        message: String(errorEventOrReason),
-        name: 'UnknownErrorTypeNonStringifiable',
-        stack: null,
-      };
-    }
-  }
-
-  /**
-   * Converts an array of arguments (from log/error) into a single string.
-   * Handles Error objects specially to include their message and stack.
-   * @param {Array<*>} args - Arguments passed to console methods.
-   * @return {string} A string representation of the arguments.
-   */
-  function stringifyArgs(args) {
-    return args
-      .map((arg) => {
-        if (arg instanceof Error) {
-          const {message, stack} = arg;
-          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
-        }
-        if (typeof arg === 'object' && arg !== null) {
-          try {
-            return JSON.stringify(arg);
-          } catch (error) {
-            return '[Circular Object]';
-          }
-        } else {
-          return String(arg);
-        }
-      })
-      .join(' ');
-  }
-
-  console.log = function(...args) {
-    const logString = stringifyArgs(args);
-    window.parent.postMessage({ type: 'log', message: logString }, '*');
-    originalConsoleLog.apply(console, args);
-  };
-
-  console.error = function(...args) {
-    let errorData;
-    if (args.length > 0 && args[0] instanceof Error) {
-      const err = args[0];
-      // If the first arg is an Error, capture its details.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        ...getErrorObject(err),
-        rawArgsString: stringifyArgs(args.slice(1)),
-        timestamp: new Date().toISOString(),
-      };
-    } else {
-      // If not an Error object, treat all args as a general error message.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        message: stringifyArgs(args),
-        name: 'ConsoleLoggedError',
-        stack: null,
-        timestamp: new Date().toISOString(),
-      };
-    }
-    window.parent.postMessage(errorData, '*');
-    originalConsoleError.apply(console, args);
-  };
-
-  // Listen for global unhandled synchronous errors.
-  window.addEventListener('error', function(event) {
-    const errorDetails = event.error ? getErrorObject(event.error) : {
-      message: event.message,
-      name: 'GlobalError',
-      stack: null,
-      filename: event.filename,
-      lineno: event.lineno,
-      colno: event.colno,
-    };
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'global',
-      ...errorDetails,
-      message: errorDetails.message || event.message,
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-  // Listen for unhandled promise rejections (asynchronous errors).
-  window.addEventListener('unhandledrejection', function(event) {
-    const errorDetails = getErrorObject(event.reason);
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'unhandledrejection',
-      ...errorDetails,
-      message: errorDetails.message || 'Unhandled Promise Rejection',
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-})();</script>
+<html lang="it">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="theme-color" content="#0b0f14">
-  <title>Hatha Yoga Post-Workout — Torso Limbs V2</title>
+  <meta name="theme-color" content="#111413">
+  <title>Hatha Recovery • Torso Limbs V2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     /* ==========================================================================
-       DESIGN TOKENS & OLED DARK THEME
-       Progettato per leggibilità sul tappetino in palestra e risparmio batteria
+       MATERIAL DESIGN 3 (MATERIAL YOU) — DARK THEME & AAA CONTRAST TOKENS
        ========================================================================== */
     :root {
-      --bg-base: #0b0f14;
-      --bg-card: #131922;
-      --bg-elevated: #1b2330;
-      --bg-interactive: #232e3f;
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.16);
+      /* Surfaces */
+      --md-sys-color-surface: #111413;
+      --md-sys-color-surface-container: #1C211F;
+      --md-sys-color-surface-container-high: #252B28;
+      --md-sys-color-surface-container-highest: #2F3633;
+      --md-sys-color-outline-variant: #38413D;
+      --md-sys-color-outline: #89938E;
 
-      --text-primary: #f1f5f9;
-      --text-secondary: #94a3b8;
-      --text-muted: #64748b;
+      /* Text (AAA High Contrast) */
+      --md-sys-color-on-surface: #E4E7E4;
+      --md-sys-color-on-surface-variant: #C2CCC6;
 
-      /* Accenti Tematici Sequenze */
-      --torso-primary: #34d399;
-      --torso-strong: #10b981;
-      --torso-soft: rgba(52, 211, 153, 0.14);
-      --torso-glow: rgba(52, 211, 153, 0.28);
+      /* Primary — Verde Salvia / Menta Luminoso (Torso & Controlli Principali) */
+      --md-sys-color-primary: #7CD6B3;
+      --md-sys-color-on-primary: #003828;
+      --md-sys-color-primary-container: #1B4E3C;
+      --md-sys-color-on-primary-container: #B7F3D8;
+      --primary-glow: rgba(124, 214, 179, 0.24);
 
-      --limbs-primary: #fbbf24;
-      --limbs-strong: #f59e0b;
-      --limbs-soft: rgba(251, 191, 36, 0.14);
-      --limbs-glow: rgba(251, 191, 36, 0.28);
+      /* Secondary — Ambra / Sabbia Calda (Limbs & Accenti Caldi) */
+      --md-sys-color-secondary: #E6C285;
+      --md-sys-color-on-secondary: #412D00;
+      --md-sys-color-secondary-container: #5C410C;
+      --md-sys-color-on-secondary-container: #FFDEA6;
+      --secondary-glow: rgba(230, 194, 133, 0.24);
 
-      /* Accento Attivo Dinamico (aggiornato via JS in base alla sequenza) */
-      --accent: var(--torso-primary);
-      --accent-strong: var(--torso-strong);
-      --accent-soft: var(--torso-soft);
-      --accent-glow: var(--torso-glow);
+      /* Dynamic Active Accent (aggiornato da JS per Torso o Limbs) */
+      --accent: var(--md-sys-color-primary);
+      --on-accent: var(--md-sys-color-on-primary);
+      --accent-container: var(--md-sys-color-primary-container);
+      --on-accent-container: var(--md-sys-color-on-primary-container);
+      --accent-glow: var(--primary-glow);
 
-      --danger: #f87171;
-      --danger-soft: rgba(248, 113, 113, 0.14);
+      /* Error / Danger */
+      --md-sys-color-error: #FFB4AB;
+      --md-sys-color-error-container: #690005;
+      --md-sys-color-on-error-container: #FFDAD6;
 
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 22px;
-      --radius-xl: 28px;
+      /* Shape & Typography Tokens */
+      --radius-card: 24px;
+      --radius-inner: 16px;
+      --radius-pill: 9999px;
 
-      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.45);
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      --elevation-1: 0 2px 8px rgba(0, 0, 0, 0.28);
+      --elevation-2: 0 8px 24px rgba(0, 0, 0, 0.36);
     }
 
     * {
@@ -867,20 +72,21 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     html, body {
       min-height: 100%;
-      background-color: var(--bg-base);
-      color: var(--text-primary);
+      background-color: var(--md-sys-color-surface);
+      color: var(--md-sys-color-on-surface);
       font-family: var(--font-sans);
-      line-height: 1.5;
+      font-size: 16px;
+      line-height: 1.55;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Layout Container Mobile-First */
+    /* Contenitore Principale Responsive Mobile-First */
     .app-shell {
       width: 100%;
       max-width: 680px;
       margin: 0 auto;
-      padding: 16px 16px 40px;
+      padding: 14px 16px 44px;
       min-height: 100dvh;
       display: flex;
       flex-direction: column;
@@ -889,704 +95,704 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     .view {
       display: none;
       flex-direction: column;
-      gap: 18px;
-      animation: fadeIn 0.28s ease-out;
+      gap: 20px;
+      animation: m3FadeSlide 0.26s cubic-bezier(0.2, 0, 0, 1);
     }
 
     .view.active {
       display: flex;
     }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
+    @keyframes m3FadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Header Principale */
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 4px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, rgba(52, 211, 153, 0.2), rgba(251, 191, 36, 0.2));
-      border: 1px solid var(--border-strong);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .brand-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-    }
-
-    .brand-sub {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-
-    /* Pulsanti Generali */
+    /* ==========================================================================
+       MATERIAL RIPPLE & INTERACTIVE CONTROLS
+       ========================================================================== */
     button {
       font-family: inherit;
       cursor: pointer;
       border: none;
       background: none;
       color: inherit;
-      transition: transform 0.14s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.14s cubic-bezier(0.2, 0, 0, 1),
+                  background-color 0.2s ease,
+                  border-color 0.2s ease,
+                  box-shadow 0.2s ease;
     }
 
     button:active {
-      transform: scale(0.97);
+      transform: scale(0.98);
     }
 
-    .btn-ghost {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 14px;
-      min-height: 44px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    .btn-ghost:hover {
-      background: var(--bg-elevated);
-      color: var(--text-primary);
-      border-color: var(--border-strong);
-    }
-
-    /* Banner Info Palestra / Intro */
-    .intro-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .intro-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      background: var(--bg-elevated);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .pill-dot {
-      width: 7px;
-      height: 7px;
+    .m3-ripple {
+      position: absolute;
       border-radius: 50%;
-      background: var(--torso-primary);
+      transform: scale(0);
+      background: rgba(255, 255, 255, 0.22);
+      animation: m3RippleAnim 0.55s cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
     }
 
-    .intro-text {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      line-height: 1.48;
+    @keyframes m3RippleAnim {
+      to {
+        transform: scale(3.2);
+        opacity: 0;
+      }
     }
 
-    /* Sezione Titoli */
-    .section-label {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
-      margin-bottom: -8px;
-    }
-
-    /* Card Selezione Sequenza */
-    .sequence-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    .seq-card {
-      position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 18px;
+    /* ==========================================================================
+       TOP APP BAR MATERIAL 3
+       ========================================================================== */
+    .top-app-bar {
       display: flex;
-      flex-direction: column;
-      gap: 14px;
-      box-shadow: var(--shadow-card);
-      overflow: hidden;
-    }
-
-    .seq-card.torso {
-      border-left: 4px solid var(--torso-primary);
-    }
-
-    .seq-card.limbs {
-      border-left: 4px solid var(--limbs-primary);
-    }
-
-    .seq-card-top {
-      display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-start;
+      gap: 10px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+
+    .app-bar-leading {
+      display: flex;
+      align-items: center;
       gap: 12px;
     }
 
-    .seq-badge {
-      display: inline-block;
-      font-size: 0.72rem;
+    .app-bar-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .app-bar-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--md-sys-color-on-surface);
+      letter-spacing: -0.01em;
+    }
+
+    .app-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .btn-icon-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .btn-icon-pill:hover {
+      background: var(--md-sys-color-surface-container-highest);
+    }
+
+    .btn-tonal-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 42px;
+      padding: 0 16px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+      border: 1px solid rgba(124, 214, 179, 0.25);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .btn-tonal-pill:hover {
+      filter: brightness(1.08);
+    }
+
+    /* ==========================================================================
+       HERO HEADER & MATERIAL FILTER CHIPS (HOME)
+       ========================================================================== */
+    .hero-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 4px 2px;
+    }
+
+    .hero-title {
+      font-size: 1.65rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--md-sys-color-on-surface);
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--md-sys-color-on-surface-variant);
+      line-height: 1.5;
+    }
+
+    .chip-bar-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .chip-bar-label {
+      font-size: 0.82rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 6px;
+      color: var(--md-sys-color-on-surface-variant);
     }
 
-    .seq-card.torso .seq-badge {
-      background: var(--torso-soft);
-      color: var(--torso-primary);
-    }
-
-    .seq-card.limbs .seq-badge {
-      background: var(--limbs-soft);
-      color: var(--limbs-primary);
-    }
-
-    .seq-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.25;
-    }
-
-    .seq-duration {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      padding: 6px 11px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      white-space: nowrap;
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .seq-target {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-    }
-
-    .seq-target strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    .pose-chips {
+    .filter-chips-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .pose-chip {
-      font-size: 0.78rem;
-      padding: 5px 10px;
-      border-radius: 8px;
-      background: var(--bg-elevated);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .seq-actions {
-      display: flex;
       gap: 10px;
-      margin-top: 2px;
     }
 
-    .btn-start {
-      flex: 1;
-      min-height: 52px;
-      border-radius: var(--radius-md);
+    .m3-filter-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface-variant);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .m3-filter-chip:hover {
+      background: var(--md-sys-color-surface-container-high);
+      color: var(--md-sys-color-on-surface);
+    }
+
+    .m3-filter-chip.selected {
+      background: var(--md-sys-color-primary-container);
+      border-color: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary-container);
+      font-weight: 700;
+    }
+
+    .m3-filter-chip .chip-check {
+      display: none;
+    }
+
+    .m3-filter-chip.selected .chip-check {
+      display: inline-flex;
+    }
+
+    /* ==========================================================================
+       MATERIAL 3 SEQUENCE CARDS (TORSO & LIMBS)
+       ========================================================================== */
+    .sequence-cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .m3-seq-card {
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-card);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: var(--elevation-1);
+    }
+
+    .m3-seq-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .m3-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .m3-seq-card.torso .m3-badge {
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+    }
+
+    .m3-seq-card.limbs .m3-badge {
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+
+    .m3-duration-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface);
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .m3-seq-title {
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: var(--md-sys-color-on-surface);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .m3-seq-desc {
+      font-size: 0.98rem;
+      color: var(--md-sys-color-on-surface-variant);
+      line-height: 1.55;
+      margin-top: 4px;
+    }
+
+    /* Lista Numerata Posizioni ad Altissima Leggibilità */
+    .pose-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-inner);
+      padding: 14px;
+    }
+
+    .pose-check-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 4px;
+      border-bottom: 1px solid rgba(56, 65, 61, 0.55);
+    }
+
+    .pose-check-item:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .pose-check-item:first-child {
+      padding-top: 2px;
+    }
+
+    .pose-check-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pose-num-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .m3-seq-card.torso .pose-num-circle {
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+    }
+
+    .m3-seq-card.limbs .pose-num-circle {
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+
+    .pose-check-name {
       font-size: 1rem;
       font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      color: #07100d;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      color: var(--md-sys-color-on-surface);
     }
 
-    .seq-card.torso .btn-start {
-      background: linear-gradient(135deg, var(--torso-primary), var(--torso-strong));
-    }
-
-    .seq-card.limbs .btn-start {
-      background: linear-gradient(135deg, var(--limbs-primary), var(--limbs-strong));
-      color: #140f04;
-    }
-
-    .btn-inspect {
-      min-height: 52px;
-      padding: 0 14px;
-      border-radius: var(--radius-md);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-      font-size: 0.85rem;
+    .pose-side-tag {
+      font-size: 0.82rem;
       font-weight: 600;
+      color: var(--md-sys-color-on-surface-variant);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+    }
+
+    .btn-m3-cta {
+      width: 100%;
+      min-height: 54px;
+      padding: 12px 24px;
+      border-radius: var(--radius-pill);
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 10px;
+      box-shadow: var(--elevation-1);
     }
 
-    .btn-inspect:hover {
-      background: var(--bg-interactive);
-      color: var(--text-primary);
+    .m3-seq-card.torso .btn-m3-cta {
+      background: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary);
     }
 
-    /* Pannello Impostazioni Rapide */
-    .settings-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 18px;
+    .m3-seq-card.limbs .btn-m3-cta {
+      background: var(--md-sys-color-secondary);
+      color: var(--md-sys-color-on-secondary);
+    }
+
+    /* ==========================================================================
+       CARD COMPATTA INFERIORE: CADENZA RESPIRATORIA & AUDIO
+       ========================================================================== */
+    .m3-compact-card {
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-card);
+      padding: 20px;
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
 
-    .setting-row {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .setting-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-
-    .setting-hint {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      font-weight: 400;
-    }
-
-    .segmented-group {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
-      gap: 6px;
-      background: var(--bg-base);
-      padding: 5px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .seg-btn {
-      min-height: 42px;
-      padding: 8px 6px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      text-align: center;
-      line-height: 1.2;
-    }
-
-    .seg-btn.active {
-      background: var(--bg-interactive);
-      color: var(--text-primary);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-      border: 1px solid var(--border-strong);
-    }
-
-    /* Anteprima Dettagliata Espandibile */
-    .preview-drawer {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-    }
-
-    .preview-toggle {
-      width: 100%;
-      padding: 16px 18px;
-      min-height: 54px;
+    .cadence-banner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      background: var(--bg-card);
-    }
-
-    .preview-content {
-      display: none;
-      padding: 0 18px 18px;
-      flex-direction: column;
-      gap: 14px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .preview-content.open {
-      display: flex;
-    }
-
-    .preview-tabs {
-      display: flex;
-      gap: 8px;
-      padding-top: 14px;
-    }
-
-    .preview-tab {
-      flex: 1;
-      min-height: 42px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-      font-weight: 700;
-      background: var(--bg-elevated);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .preview-tab.active.torso {
-      background: var(--torso-soft);
-      color: var(--torso-primary);
-      border-color: var(--torso-primary);
-    }
-
-    .preview-tab.active.limbs {
-      background: var(--limbs-soft);
-      color: var(--limbs-primary);
-      border-color: var(--limbs-primary);
-    }
-
-    .preview-pose-item {
-      background: var(--bg-elevated);
-      border-radius: var(--radius-md);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      border: 1px solid var(--border-subtle);
-    }
-
-    .preview-pose-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
+      gap: 12px;
       flex-wrap: wrap;
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-inner);
+      padding: 14px 16px;
     }
 
-    .preview-pose-name {
+    .cadence-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--md-sys-color-on-surface-variant);
+      margin-bottom: 2px;
+    }
+
+    .cadence-rule {
       font-size: 1rem;
       font-weight: 700;
-      color: var(--text-primary);
+      color: var(--md-sys-color-on-surface);
     }
 
-    .preview-pose-sanskrit {
-      font-size: 0.8rem;
-      font-style: italic;
-      color: var(--text-secondary);
+    .cadence-rule span {
+      color: var(--md-sys-color-primary);
     }
 
-    .preview-pose-desc {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
+    .m3-segmented-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
     }
 
-    .preview-pose-tip {
-      font-size: 0.82rem;
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.04);
+    .m3-seg-pill {
+      min-height: 46px;
       padding: 8px 10px;
-      border-radius: 8px;
-      border-left: 3px solid var(--torso-primary);
-    }
-
-    /* Storico Sessioni */
-    .history-bar {
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface-variant);
+      font-size: 0.88rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 12px 16px;
-      font-size: 0.84rem;
-      color: var(--text-secondary);
+      justify-content: center;
+      text-align: center;
+    }
+
+    .m3-seg-pill.selected {
+      background: var(--md-sys-color-primary-container);
+      border-color: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary-container);
+      font-weight: 700;
+    }
+
+    .history-footnote {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--md-sys-color-on-surface-variant);
+      padding-top: 2px;
     }
 
     /* ==========================================================================
-       SCHERMATA GUIDA ATTIVA (SESSIONE SUL TAPPETINO)
+       SCHERMATA PLAYER GUIDATO IN PALESTRA
        ========================================================================== */
-    .session-header {
+    .player-top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
-    .session-seq-label {
-      font-size: 0.82rem;
-      font-weight: 700;
+    .player-seq-tag {
+      font-size: 0.86rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--accent);
     }
 
-    .session-meta-pills {
+    .player-rem-time {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.9rem;
+      color: var(--md-sys-color-on-surface-variant);
+      margin-top: 2px;
+    }
+
+    .player-top-actions {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
     }
 
-    .wake-badge {
+    .wake-chip {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 5px 9px;
-      border-radius: 999px;
-      font-size: 0.72rem;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      font-size: 0.78rem;
       font-weight: 600;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-    }
-
-    .wake-badge.active .wake-dot {
-      background: #34d399;
-      box-shadow: 0 0 8px #34d399;
+      color: var(--md-sys-color-on-surface-variant);
     }
 
     .wake-dot {
-      width: 6px;
-      height: 6px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background: var(--text-muted);
+      background: var(--md-sys-color-outline);
     }
 
-    /* Barra di avanzamento Step */
-    .step-progress-wrap {
+    .wake-chip.active .wake-dot {
+      background: var(--md-sys-color-primary);
+      box-shadow: 0 0 8px var(--md-sys-color-primary);
+    }
+
+    /* Stepper Lineare Segmentato */
+    .stepper-wrap {
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
 
-    .step-progress-top {
+    .stepper-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--md-sys-color-on-surface-variant);
     }
 
-    .step-segments {
+    .stepper-track {
       display: flex;
-      gap: 5px;
+      gap: 6px;
       width: 100%;
     }
 
-    .step-seg {
+    .stepper-seg {
       flex: 1;
-      height: 6px;
-      border-radius: 999px;
-      background: var(--bg-elevated);
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container-high);
       overflow: hidden;
-      position: relative;
     }
 
-    .step-seg.done {
+    .stepper-seg.done {
       background: var(--accent);
     }
 
-    .step-seg.current {
-      background: var(--accent-soft);
+    .stepper-seg.current {
+      background: var(--accent-container);
       border: 1px solid var(--accent);
     }
 
-    .step-seg-fill {
+    .stepper-seg-fill {
       height: 100%;
       width: 0%;
       background: var(--accent);
-      transition: width 0.3s linear;
+      transition: width 0.25s linear;
     }
 
-    /* Card Principale Posizione + Pacer Respiratorio */
-    .stage-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-xl);
-      padding: 18px;
+    /* Card Principale Player */
+    .player-stage-card {
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-card);
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 14px;
-      box-shadow: var(--shadow-card);
-      position: relative;
+      gap: 18px;
+      box-shadow: var(--elevation-2);
     }
 
-    .pose-header-box {
-      width: 100%;
+    .pose-head-center {
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      gap: 4px;
+      gap: 6px;
     }
 
-    .side-badge {
+    .active-side-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.76rem;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      background: var(--accent-soft);
-      color: var(--accent);
+      background: var(--accent-container);
+      color: var(--on-accent-container);
       border: 1px solid var(--accent);
-      margin-bottom: 4px;
     }
 
-    .side-badge.transition {
-      background: rgba(148, 163, 184, 0.16);
-      color: #e2e8f0;
-      border-color: #94a3b8;
+    .active-side-pill.is-transition {
+      background: var(--md-sys-color-surface-container-highest);
+      color: var(--md-sys-color-on-surface);
+      border-color: var(--md-sys-color-outline);
     }
 
-    .active-pose-title {
-      font-size: 1.45rem;
+    .player-pose-name {
+      font-size: 1.55rem;
       font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
+      color: var(--md-sys-color-on-surface);
       line-height: 1.2;
+      letter-spacing: -0.02em;
     }
 
-    .active-pose-sanskrit {
-      font-size: 0.88rem;
+    .player-pose-sanskrit {
+      font-size: 0.95rem;
       font-style: italic;
-      color: var(--text-secondary);
+      color: var(--md-sys-color-on-surface-variant);
     }
 
-    /* Illustrazione SVG */
-    .svg-stage {
+    /* Illustrazione Vettoriale SVG */
+    .svg-posture-box {
       width: 100%;
-      max-width: 280px;
-      height: 126px;
-      background: var(--bg-base);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
+      max-width: 300px;
+      height: 132px;
+      background: var(--md-sys-color-surface);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-inner);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 6px;
+      padding: 8px;
     }
 
-    .svg-stage svg {
+    .svg-posture-box svg {
       width: 100%;
       height: 100%;
     }
 
     /* Pacer Respiratorio Animato */
-    .pacer-container {
+    .pacer-zone {
       width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
-      padding: 6px 0;
+      gap: 14px;
     }
 
-    .pacer-ring-wrapper {
+    .pacer-circle-box {
       position: relative;
-      width: 196px;
-      height: 196px;
+      width: 206px;
+      height: 206px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .pacer-outer-track {
+    .pacer-guide-ring {
       position: absolute;
       inset: 0;
       border-radius: 50%;
-      border: 2px dashed rgba(255, 255, 255, 0.12);
+      border: 2px dashed var(--md-sys-color-outline-variant);
     }
 
-    .pacer-halo {
+    .pacer-ambient-halo {
       position: absolute;
-      width: 184px;
-      height: 184px;
+      width: 196px;
+      height: 196px;
       border-radius: 50%;
       background: radial-gradient(circle, var(--accent-glow) 0%, transparent 72%);
       transform: scale(0.58);
       will-change: transform;
     }
 
-    .pacer-orb {
+    .pacer-core-orb {
       position: relative;
-      width: 176px;
-      height: 176px;
+      width: 186px;
+      height: 186px;
       border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, var(--bg-interactive), var(--bg-base));
+      background: radial-gradient(circle at 35% 30%, var(--md-sys-color-surface-container-highest), var(--md-sys-color-surface));
       border: 3px solid var(--accent);
-      box-shadow: 0 0 28px var(--accent-soft), inset 0 0 20px var(--accent-soft);
+      box-shadow: 0 0 28px var(--accent-glow);
       transform: scale(0.58);
       will-change: transform;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .pacer-overlay-text {
+    .pacer-readout {
       position: absolute;
       inset: 0;
       display: flex;
@@ -1598,259 +804,259 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       padding: 12px;
     }
 
-    .breath-phase-label {
-      font-size: 0.82rem;
+    .pacer-phase-label {
+      font-size: 0.85rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent);
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    .pacer-countdown {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 2.6rem;
+      font-weight: 800;
+      line-height: 1.05;
+      color: var(--md-sys-color-on-surface);
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
     }
 
-    .breath-seconds {
-      font-size: 2.4rem;
-      font-weight: 800;
-      line-height: 1.05;
-      color: var(--text-primary);
-      font-variant-numeric: tabular-nums;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
-    }
-
-    .breath-counter-pill {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-strong);
-      padding: 6px 14px;
-      border-radius: 999px;
-    }
-
-    .single-breath-bar {
+    .breath-bar-track {
       width: 100%;
       max-width: 260px;
       height: 6px;
-      background: var(--bg-base);
-      border-radius: 999px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface);
+      border: 1px solid var(--md-sys-color-outline-variant);
       overflow: hidden;
-      border: 1px solid var(--border-subtle);
     }
 
-    .single-breath-fill {
+    .breath-bar-fill {
       height: 100%;
       width: 0%;
       background: var(--accent);
     }
 
-    /* Box Esecuzione e Consiglio Utile */
-    .guidance-box {
-      width: 100%;
-      background: var(--bg-elevated);
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
+    .breath-status-row {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
-      border: 1px solid var(--border-subtle);
-    }
-
-    .guidance-exec {
-      font-size: 0.94rem;
-      color: var(--text-primary);
-      line-height: 1.48;
-    }
-
-    .guidance-tip {
-      background: var(--accent-soft);
-      border-left: 3px solid var(--accent);
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 0.85rem;
-      color: var(--text-primary);
-      line-height: 1.42;
-    }
-
-    .guidance-tip strong {
-      color: var(--accent);
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 2px;
-    }
-
-    /* Controlli Sessione (Grandi, Thumb-Friendly) */
-    .controls-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.5fr 1fr;
-      gap: 10px;
-      width: 100%;
-    }
-
-    .ctrl-btn {
-      min-height: 54px;
-      border-radius: var(--radius-md);
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-primary);
-      font-size: 0.88rem;
-      font-weight: 700;
-      display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 3px;
-      padding: 8px;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
-    .ctrl-btn:hover {
-      background: var(--bg-elevated);
-      border-color: var(--border-strong);
+    .breath-count-pill {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--md-sys-color-on-surface);
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
     }
 
-    .ctrl-btn.primary {
-      background: var(--accent);
-      color: #07100d;
-      border-color: var(--accent);
-      font-size: 0.96rem;
+    .btn-skip-wait {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--accent-container);
+      color: var(--on-accent-container);
+      border: 1px solid var(--accent);
+      font-size: 0.88rem;
+      font-weight: 700;
     }
 
-    .secondary-controls {
+    .btn-skip-wait.visible {
+      display: inline-flex;
+    }
+
+    /* Due Riquadri Separati: Esecuzione e Consiglio Posturale */
+    .posture-cards-pair {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .instruction-box {
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-inner);
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .instruction-box.tip-variant {
+      background: rgba(28, 33, 31, 0.9);
+      border-left: 4px solid var(--accent);
+    }
+
+    .instruction-box-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+    }
+
+    .instruction-box-text {
+      font-size: 0.98rem;
+      color: var(--md-sys-color-on-surface);
+      line-height: 1.55;
+    }
+
+    .instruction-box.tip-variant .instruction-box-text {
+      color: var(--md-sys-color-on-surface-variant);
+    }
+
+    /* Barra Controlli Inferiore Ergonomica */
+    .player-controls-bar {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr 1.45fr 1fr;
       gap: 10px;
       width: 100%;
     }
 
-    .ctrl-sub-btn {
-      min-height: 46px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-      font-size: 0.82rem;
-      font-weight: 600;
+    .m3-ctrl-btn {
+      min-height: 56px;
+      padding: 8px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface);
+      font-size: 0.92rem;
+      font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 8px 12px;
     }
 
-    .ctrl-sub-btn:hover {
-      color: var(--text-primary);
-      background: var(--bg-elevated);
+    .m3-ctrl-btn:hover {
+      background: var(--md-sys-color-surface-container-high);
     }
 
-    .ctrl-sub-btn.active-toggle {
-      color: var(--accent);
+    .m3-ctrl-btn.primary {
+      background: var(--accent);
+      color: var(--on-accent);
       border-color: var(--accent);
-      background: var(--accent-soft);
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .player-secondary-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .m3-sub-pill {
+      min-height: 48px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      color: var(--md-sys-color-on-surface-variant);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .m3-sub-pill.active-state {
+      background: var(--accent-container);
+      border-color: var(--accent);
+      color: var(--on-accent-container);
     }
 
     /* ==========================================================================
-       SCHERMATA COMPLETAMENTO
+       SCHERMATA COMPLETAMENTO SESSIONE
        ========================================================================== */
-    .complete-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-xl);
-      padding: 28px 20px;
+    .complete-m3-card {
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-card);
+      padding: 30px 22px;
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 16px;
-      box-shadow: var(--shadow-card);
+      gap: 18px;
+      box-shadow: var(--elevation-2);
     }
 
-    .complete-icon {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
-      background: var(--accent-soft);
+    .complete-badge-circle {
+      width: 72px;
+      height: 72px;
+      border-radius: var(--radius-pill);
+      background: var(--accent-container);
+      color: var(--on-accent-container);
       border: 2px solid var(--accent);
-      color: var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .complete-title {
-      font-size: 1.5rem;
+    .complete-heading {
+      font-size: 1.55rem;
       font-weight: 800;
-      color: var(--text-primary);
+      color: var(--md-sys-color-on-surface);
     }
 
-    .complete-sub {
-      font-size: 0.94rem;
-      color: var(--text-secondary);
-      max-width: 420px;
+    .complete-body {
+      font-size: 1rem;
+      color: var(--md-sys-color-on-surface-variant);
+      max-width: 440px;
     }
 
-    .stats-row {
+    .complete-stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
       width: 100%;
-      margin: 4px 0;
     }
 
-    .stat-box {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 14px;
+    .complete-stat-tile {
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-inner);
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 4px;
     }
 
-    .stat-val {
-      font-size: 1.4rem;
+    .complete-stat-number {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--accent);
     }
 
-    .stat-lbl {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
+    .complete-stat-label {
+      font-size: 0.85rem;
       font-weight: 600;
+      color: var(--md-sys-color-on-surface-variant);
     }
 
-    /* Toast & Modal Custom (Zero alert/confirm nativi) */
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      left: 50%;
-      transform: translateX(-50%) translateY(90px);
-      background: var(--bg-interactive);
-      color: var(--text-primary);
-      border: 1px solid var(--border-strong);
-      padding: 11px 18px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-      opacity: 0;
-      pointer-events: none;
-      transition: transform 0.25s ease, opacity 0.25s ease;
-      z-index: 100;
-      white-space: nowrap;
-      max-width: 92vw;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    .modal-backdrop {
+    /* ==========================================================================
+       DIALOG & SNACKBAR MATERIAL 3
+       ========================================================================== */
+    .m3-dialog-scrim {
       position: fixed;
       inset: 0;
-      background: rgba(5, 8, 12, 0.82);
+      background: rgba(10, 12, 11, 0.82);
       backdrop-filter: blur(4px);
       display: none;
       align-items: center;
@@ -1859,69 +1065,97 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       z-index: 90;
     }
 
-    .modal-backdrop.open {
+    .m3-dialog-scrim.open {
       display: flex;
     }
 
-    .modal-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-lg);
-      padding: 22px;
+    .m3-dialog-surface {
+      background: var(--md-sys-color-surface-container-high);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      border-radius: var(--radius-card);
+      padding: 24px;
       width: 100%;
       max-width: 380px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
       text-align: center;
     }
 
-    .modal-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--text-primary);
+    .m3-dialog-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--md-sys-color-on-surface);
     }
 
-    .modal-desc {
-      font-size: 0.88rem;
-      color: var(--text-secondary);
+    .m3-dialog-text {
+      font-size: 0.95rem;
+      color: var(--md-sys-color-on-surface-variant);
     }
 
-    .modal-actions {
+    .m3-dialog-actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
       margin-top: 4px;
     }
 
-    .btn-modal-cancel {
-      min-height: 46px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-elevated);
+    .btn-dialog-tonal {
+      min-height: 48px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
       font-weight: 700;
-      color: var(--text-primary);
+      color: var(--md-sys-color-on-surface);
     }
 
-    .btn-modal-confirm {
-      min-height: 46px;
-      border-radius: var(--radius-sm);
-      background: var(--danger-soft);
-      border: 1px solid var(--danger);
+    .btn-dialog-danger {
+      min-height: 48px;
+      border-radius: var(--radius-pill);
+      background: var(--md-sys-color-error-container);
+      color: var(--md-sys-color-on-error-container);
       font-weight: 700;
-      color: var(--danger);
+    }
+
+    .m3-snackbar {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: var(--md-sys-color-surface-container-highest);
+      color: var(--md-sys-color-on-surface);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: var(--elevation-2);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.24s cubic-bezier(0.2, 0, 0, 1), opacity 0.24s ease;
+      z-index: 100;
+      max-width: 92vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .m3-snackbar.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
 
     @media (min-width: 600px) {
       .app-shell {
-        padding-top: 24px;
+        padding-top: 22px;
       }
-      .pacer-ring-wrapper {
-        width: 216px;
-        height: 216px;
+      .pacer-circle-box {
+        width: 224px;
+        height: 224px;
       }
-      .pacer-orb {
-        width: 194px;
-        height: 194px;
+      .pacer-core-orb {
+        width: 202px;
+        height: 202px;
       }
     }
   </style>
@@ -1929,379 +1163,340 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 <body>
   <div class="app-shell">
     <!-- ======================================================================
-         VISTA 1: HOME & SELEZIONE SEQUENZA
+         VISTA 1: PAGINA INIZIALE (HOME ULTRA-LEGGIBILE MATERIAL DESIGN 3)
          ====================================================================== -->
     <main id="view-home" class="view active">
-      <header class="top-bar">
-        <div class="brand">
-          <div class="brand-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="5" r="2.2"></circle>
-              <path d="M5 19c2.5-3 4.5-4 7-4s4.5 1 7 4"></path>
-              <path d="M8 12l4-2 4 2"></path>
-              <path d="M12 10v5"></path>
+      <!-- Top App Bar Material -->
+      <header class="top-app-bar">
+        <div class="app-bar-leading">
+          <div class="app-bar-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="5" r="2.2"/>
+              <path d="M5 19c2.5-3 4.5-4 7-4s4.5 1 7 4"/>
+              <path d="M8 12l4-2 4 2"/>
+              <path d="M12 10v5"/>
             </svg>
           </div>
-          <div>
-            <h1 class="brand-title">Hatha Yoga Cooldown</h1>
-            <p class="brand-sub">Scheda TORSO LIMBS V2</p>
-          </div>
+          <span class="app-bar-title">Hatha Recovery • Torso Limbs V2</span>
         </div>
-        <button id="btn-download-html" class="btn-ghost" title="Salva una copia offline dell'app">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          <span>Scarica App (.html)</span>
-        </button>
+
+        <div class="app-bar-actions">
+          <button id="btn-top-audio-toggle" class="btn-icon-pill" title="Attiva o disattiva guida audio">
+            <svg id="top-audio-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+            <span id="top-audio-label">Audio ON</span>
+          </button>
+
+          <button id="btn-download-html" class="btn-tonal-pill" title="Salva l'app sul telefono per uso offline">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Scarica App (.html)</span>
+          </button>
+        </div>
       </header>
 
-      <section class="intro-card">
-        <div class="intro-header">
-          <span class="pill"><span class="pill-dot"></span> Defaticamento Post-Pesi</span>
-          <span class="pill" id="home-breath-summary">7 respiri · 4s / 6s</span>
+      <!-- Intestazione Semplice & Material Filter Chips -->
+      <section class="hero-section">
+        <div>
+          <h1 class="hero-title">Defaticamento Post-Pesi</h1>
+          <p class="hero-subtitle">Scegli la seduta di oggi e appoggia lo smartphone sul tappetino: la guida ti accompagnerà passo dopo passo.</p>
         </div>
-        <p class="intro-text">
-          Scegli la sequenza della tua seduta odierna. La guida vocale e i campanelli armonici scandiranno respiro e cambi lato così potrai restare sul tappetino senza guardare lo schermo.
-        </p>
+
+        <div class="chip-bar-wrap">
+          <span class="chip-bar-label">Respiri per posizione / lato</span>
+          <div class="filter-chips-row" id="chip-group-breaths" role="radiogroup" aria-label="Respiri per posizione">
+            <button class="m3-filter-chip" data-val="6" role="radio" aria-checked="false">
+              <span class="chip-check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>6 respiri (Rapido)</span>
+            </button>
+            <button class="m3-filter-chip selected" data-val="7" role="radio" aria-checked="true">
+              <span class="chip-check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>7 respiri (Consigliato)</span>
+            </button>
+            <button class="m3-filter-chip" data-val="8" role="radio" aria-checked="false">
+              <span class="chip-check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>8 respiri (Profondo)</span>
+            </button>
+          </div>
+        </div>
       </section>
 
-      <div class="section-label">Scegli la giornata di oggi</div>
+      <!-- Due Grandi Card Material Ben Spaziate -->
+      <section class="sequence-cards-stack">
+        <!-- CARD 1: GIORNI TORSO -->
+        <article class="m3-seq-card torso">
+          <div class="m3-seq-card-header">
+            <span class="m3-badge">TORSO A • TORSO B</span>
+            <span class="m3-duration-pill" id="dur-torso">~6 min 30s</span>
+          </div>
 
-      <section class="sequence-grid">
-        <!-- Card Sequenza 1: Torso -->
-        <article class="seq-card torso">
-          <div class="seq-card-top">
-            <div>
-              <span class="seq-badge">Giorno 1 (Torso A) &amp; Giorno 3 (Torso B)</span>
-              <h2 class="seq-title">Sequenza 1 — Giorni Torso</h2>
-            </div>
-            <div class="seq-duration" id="dur-torso">~6 min</div>
+          <div>
+            <h2 class="m3-seq-title">Giorni Torso (Giorno 1 &amp; 3)</h2>
+            <p class="m3-seq-desc">
+              Decomprime dorsali, trapezio e colonna dopo <em>Pull Up</em>, <em>T-Bar Row</em> e <em>Bench Press</em>.
+            </p>
           </div>
-          <p class="seq-target">
-            <strong>Target:</strong> Dorsali, trapezio, romboidi e colonna (post <em>Pull Up, T-Bar Row, Bench Press, Reverse Fly</em>).
-          </p>
-          <div class="pose-chips">
-            <span class="pose-chip">1. Gatto-Mucca lento</span>
-            <span class="pose-chip">2. Infilare l'ago (Dx/Sx)</span>
-            <span class="pose-chip">3. Bambino laterale (Dx/Sx)</span>
-          </div>
-          <div class="seq-actions">
-            <button class="btn-start" onclick="startSequence('torso')">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
-              <span>Avvia Sequenza Torso</span>
-            </button>
-            <button class="btn-inspect" onclick="openPreviewFor('torso')" title="Leggi posizioni">
-              Dettagli
-            </button>
-          </div>
+
+          <ol class="pose-checklist">
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">1</span>
+                <span class="pose-check-name">Gatto-Mucca lento</span>
+              </div>
+              <span class="pose-side-tag">Simmetrica</span>
+            </li>
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">2</span>
+                <span class="pose-check-name">Infilare l'ago</span>
+              </div>
+              <span class="pose-side-tag">Destra &amp; Sinistra</span>
+            </li>
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">3</span>
+                <span class="pose-check-name">Bambino laterale</span>
+              </div>
+              <span class="pose-side-tag">Destra &amp; Sinistra</span>
+            </li>
+          </ol>
+
+          <button class="btn-m3-cta" onclick="startSequence('torso')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Inizia Sequenza Torso</span>
+          </button>
         </article>
 
-        <!-- Card Sequenza 2: Limbs -->
-        <article class="seq-card limbs">
-          <div class="seq-card-top">
-            <div>
-              <span class="seq-badge">Giorno 2 (Limbs A) &amp; Giorno 4 (Limbs B)</span>
-              <h2 class="seq-title">Sequenza 2 — Giorni Limbs</h2>
-            </div>
-            <div class="seq-duration" id="dur-limbs">~6 min</div>
+        <!-- CARD 2: GIORNI LIMBS -->
+        <article class="m3-seq-card limbs">
+          <div class="m3-seq-card-header">
+            <span class="m3-badge">LIMBS A • LIMBS B</span>
+            <span class="m3-duration-pill" id="dur-limbs">~6 min 30s</span>
           </div>
-          <p class="seq-target">
-            <strong>Target:</strong> Zona lombare, adduttori, flessori anca, petto e braccia (post <em>Deadlift, Leg Press, Hip Adduction, Dragon Flag, Dip</em>).
-          </p>
-          <div class="pose-chips">
-            <span class="pose-chip">1. Farfalla supina</span>
-            <span class="pose-chip">2. Torsione supina (Dx/Sx)</span>
-            <span class="pose-chip">3. Apertura pettorale prona (Dx/Sx)</span>
+
+          <div>
+            <h2 class="m3-seq-title">Giorni Limbs (Giorno 2 &amp; 4)</h2>
+            <p class="m3-seq-desc">
+              Scarica zona lombare e bacino dopo <em>Deadlift</em>, <em>Leg Press</em> e <em>Dragon Flag</em>, aprendo petto e braccia.
+            </p>
           </div>
-          <div class="seq-actions">
-            <button class="btn-start" onclick="startSequence('limbs')">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
-              <span>Avvia Sequenza Limbs</span>
-            </button>
-            <button class="btn-inspect" onclick="openPreviewFor('limbs')" title="Leggi posizioni">
-              Dettagli
-            </button>
-          </div>
+
+          <ol class="pose-checklist">
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">1</span>
+                <span class="pose-check-name">Farfalla supina</span>
+              </div>
+              <span class="pose-side-tag">Simmetrica</span>
+            </li>
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">2</span>
+                <span class="pose-check-name">Torsione supina</span>
+              </div>
+              <span class="pose-side-tag">Destra &amp; Sinistra</span>
+            </li>
+            <li class="pose-check-item">
+              <div class="pose-check-left">
+                <span class="pose-num-circle">3</span>
+                <span class="pose-check-name">Apertura pettorale prona</span>
+              </div>
+              <span class="pose-side-tag">Destra &amp; Sinistra</span>
+            </li>
+          </ol>
+
+          <button class="btn-m3-cta" onclick="startSequence('limbs')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Inizia Sequenza Limbs</span>
+          </button>
         </article>
       </section>
 
-      <!-- Pannello Impostazioni Rapide -->
-      <div class="section-label">Personalizza Timer &amp; Audio</div>
-      <section class="settings-card">
-        <div class="setting-row">
-          <div class="setting-header">
-            <span>Respiri per posizione / lato</span>
-            <span class="setting-hint">Consigliato: 6–8 respiri</span>
+      <!-- Card Compatta Inferiore: Cadenza Respiratoria & Audio -->
+      <section class="m3-compact-card">
+        <div class="cadence-banner">
+          <div>
+            <div class="cadence-title">Cadenza Respiratoria &amp; Audio</div>
+            <div class="cadence-rule"><span>4s</span> Inspira dal naso • <span>6s</span> Espira lentamente</div>
           </div>
-          <div class="segmented-group" id="cfg-breaths">
-            <button class="seg-btn" data-val="5">5 respiri</button>
-            <button class="seg-btn" data-val="6">6 respiri</button>
-            <button class="seg-btn active" data-val="7">7 respiri</button>
-            <button class="seg-btn" data-val="8">8 respiri</button>
-          </div>
+          <span class="pose-side-tag">Transizioni 8s</span>
         </div>
 
-        <div class="setting-row">
-          <div class="setting-header">
-            <span>Ritmo respirazione (Inspira / Espira)</span>
-            <span class="setting-hint">Espirazione lunga = recupero</span>
-          </div>
-          <div class="segmented-group" id="cfg-rhythm">
-            <button class="seg-btn" data-val="4-4">4s / 4s<br><small style="opacity:.7">Base</small></button>
-            <button class="seg-btn active" data-val="4-6">4s / 6s<br><small style="opacity:.7">Ideale</small></button>
-            <button class="seg-btn" data-val="5-7">5s / 7s<br><small style="opacity:.7">Profondo</small></button>
-          </div>
-        </div>
-
-        <div class="setting-row">
-          <div class="setting-header">
-            <span>Preparazione e Cambio Lato</span>
-            <span class="setting-hint">Tempo per posizionarti</span>
-          </div>
-          <div class="segmented-group" id="cfg-transition">
-            <button class="seg-btn" data-val="5">5 sec</button>
-            <button class="seg-btn active" data-val="8">8 sec</button>
-            <button class="seg-btn" data-val="12">12 sec</button>
-          </div>
-        </div>
-
-        <div class="setting-row">
-          <div class="setting-header">
-            <span>Modalità Audio sul Tappetino</span>
-            <span class="setting-hint">Sintesi vocale + campanelli</span>
-          </div>
-          <div class="segmented-group" id="cfg-audio">
-            <button class="seg-btn active" data-val="voice_tones">Voce + Toni</button>
-            <button class="seg-btn" data-val="tones">Solo Toni</button>
-            <button class="seg-btn" data-val="silent">Silenzioso</button>
-          </div>
+        <div class="m3-segmented-row" id="cfg-audio" role="radiogroup" aria-label="Modalità Audio">
+          <button class="m3-seg-pill selected" data-val="voice_tones" role="radio" aria-checked="true">Voce + Suoni</button>
+          <button class="m3-seg-pill" data-val="tones" role="radio" aria-checked="false">Solo Campanelli</button>
+          <button class="m3-seg-pill" data-val="silent" role="radio" aria-checked="false">Silenzioso</button>
         </div>
       </section>
 
-      <!-- Drawer Esplora Posizioni -->
-      <section class="preview-drawer" id="preview-drawer">
-        <button class="preview-toggle" id="btn-toggle-preview" aria-expanded="false">
-          <span>Esplora tutte le posizioni e consigli</span>
-          <svg id="preview-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="transform: rotate(0deg);">
-            <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-        </button>
-        <div class="preview-content" id="preview-content">
-          <div class="preview-tabs">
-            <button class="preview-tab active torso" id="tab-prev-torso" onclick="renderPreviewList('torso')">Sequenza Torso</button>
-            <button class="preview-tab limbs" id="tab-prev-limbs" onclick="renderPreviewList('limbs')">Sequenza Limbs</button>
-          </div>
-          <div id="preview-list" style="display:flex; flex-direction:column; gap:10px;">
-          <div class="preview-pose-item">
-            <div class="preview-pose-head">
-              <div>
-                <span class="preview-pose-name">1. Gatto-Mucca lento</span>
-                <span class="preview-pose-sanskrit"> (Marjaryasana-Bitilasana)</span>
-              </div>
-              <span class="pill" style="font-size:0.7rem;">Simmetrica</span>
-            </div>
-            <p class="preview-pose-desc">A quattro zampe con mani sotto le spalle e ginocchia sotto le anche. Inspira inarcando la schiena e guardando avanti; espira arrotondando la colonna verso l'alto e portando il mento al petto.</p>
-            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
-              <strong>Consiglio:</strong> Muoviti con estrema lentezza, coordinando ogni millimetro di movimento al respiro per lubrificare le vertebre dopo la compressione dei carichi.
-            </div>
-          </div>
-        
-          <div class="preview-pose-item">
-            <div class="preview-pose-head">
-              <div>
-                <span class="preview-pose-name">2. Infilare l'ago</span>
-                <span class="preview-pose-sanskrit"> (Parsva Balasana)</span>
-              </div>
-              <span class="pill" style="font-size:0.7rem;">Bilaterale (Dx + Sx)</span>
-            </div>
-            <p class="preview-pose-desc">A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia destra a terra, mantenendo il bacino alto.</p>
-            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
-              <strong>Consiglio:</strong> Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.
-            </div>
-          </div>
-        
-          <div class="preview-pose-item">
-            <div class="preview-pose-head">
-              <div>
-                <span class="preview-pose-name">3. Bambino laterale</span>
-                <span class="preview-pose-sanskrit"> (Balasana con flessione)</span>
-              </div>
-              <span class="pill" style="font-size:0.7rem;">Bilaterale (Dx + Sx)</span>
-            </div>
-            <p class="preview-pose-desc">Seduto sui talloni con busto a terra e braccia tese in avanti, cammina con le mani verso destra finché senti tirare il fianco sinistro.</p>
-            <div class="preview-pose-tip" style="border-left-color: var(--torso-primary);">
-              <strong>Consiglio:</strong> Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.
-            </div>
-          </div>
-        </div>
-        </div>
-      </section>
-
-      <!-- Storico Sessioni -->
-      <div class="history-bar" id="history-bar">
-        <span id="history-text"><strong>1</strong> sessione · Ultima: Sequenza Torso (21 nov, 11:42)</span>
-        <span style="color: var(--text-muted); font-size: 0.76rem;">Salvato sul dispositivo</span>
+      <div class="history-footnote" id="history-text">
+        Pronto per il tuo primo defaticamento sul tappetino
       </div>
     </main>
 
     <!-- ======================================================================
-         VISTA 2: GUIDA ATTIVA PASSO-PASSO
+         VISTA 2: PLAYER GUIDATO IN PALESTRA
          ====================================================================== -->
     <section id="view-session" class="view" aria-live="polite">
-      <header class="session-header">
+      <header class="player-top-bar">
         <div>
-          <div class="session-seq-label" id="sess-seq-title">Sequenza 1 — Giorni Torso</div>
-          <div style="font-size: 0.78rem; color: var(--text-secondary);" id="sess-remaining-total">Tempo restante: ~1:07</div>
+          <div class="player-seq-tag" id="sess-seq-title">Giorni Torso</div>
+          <div class="player-rem-time" id="sess-remaining-total">Tempo restante: ~06:30</div>
         </div>
-        <div class="session-meta-pills">
-          <span class="wake-badge" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
+        <div class="player-top-actions">
+          <span class="wake-chip" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
             <span class="wake-dot"></span>
-            <span id="wake-text">Schermo Standard</span>
+            <span id="wake-text">Schermo Attivo</span>
           </span>
-          <button class="btn-ghost" style="padding: 8px 12px; min-height: 38px;" onclick="requestExitSession()">Esci</button>
+          <button class="btn-icon-pill" style="min-height: 40px;" onclick="requestExitSession()">Esci</button>
         </div>
       </header>
 
-      <!-- Barra Avanzamento Globale -->
-      <div class="step-progress-wrap">
-        <div class="step-progress-top">
-          <span id="step-counter-label">Step 5 di 5</span>
-          <span id="step-pose-short">Bambino laterale</span>
+      <!-- Stepper Lineare Segmentato -->
+      <div class="stepper-wrap">
+        <div class="stepper-meta">
+          <span id="step-counter-label">Passaggio 1 di 5</span>
+          <span id="step-pose-short">Gatto-Mucca lento</span>
         </div>
-        <div class="step-segments" id="step-segments"><div class="step-seg done" data-step-idx="0"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="1"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="3"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg done" data-step-idx="4"><div class="step-seg-fill" style="width: 100%;"></div></div><div class="step-seg current" data-step-idx="6"><div class="step-seg-fill" style="width: 0%;"></div></div></div>
+        <div class="stepper-track" id="step-segments"></div>
       </div>
 
       <!-- Stage Centrale -->
-      <div class="stage-card">
-        <div class="pose-header-box">
-          <span class="side-badge" id="active-side-badge">LATO SINISTRO</span>
-          <h2 class="active-pose-title" id="active-pose-name">Bambino laterale</h2>
-          <p class="active-pose-sanskrit" id="active-pose-sanskrit">Balasana con flessione</p>
+      <div class="player-stage-card">
+        <div class="pose-head-center">
+          <span class="active-side-pill" id="active-side-badge">SIMMETRICA</span>
+          <h2 class="player-pose-name" id="active-pose-name">Gatto-Mucca lento</h2>
+          <p class="player-pose-sanskrit" id="active-pose-sanskrit">Marjaryasana-Bitilasana</p>
         </div>
 
-        <!-- Illustrazione Vettoriale SVG della Posizione -->
-        <div class="svg-stage" id="active-svg-container" aria-hidden="true">
-        <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="130" cy="94" rx="22" ry="13" stroke="#94a3b8" stroke-width="3.5"></ellipse>
-          <path d="M130 82 Q122 55 92 38" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"></path>
-          <!-- Fianco destro allungato -->
-          <path d="M146 86 Q144 46 104 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"></path>
-          <!-- Braccia tese verso sinistra -->
-          <path d="M102 42 L64 22" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"></path>
-          <path d="M86 46 L52 34" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"></path>
-          <circle cx="84" cy="33" r="8" stroke="#e2e8f0" stroke-width="2.5"></circle>
-          <text x="184" y="42" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">ALLUNGA</text>
-          <text x="184" y="54" fill="var(--accent)" font-size="10" font-weight="700" text-anchor="middle">FIANCO DX</text>
-        </svg></div>
+        <!-- Illustrazione Vettoriale SVG -->
+        <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
 
-        <!-- Pacer Respiratorio Animato -->
-        <div class="pacer-container">
-          <div class="pacer-ring-wrapper">
-            <div class="pacer-outer-track"></div>
-            <div class="pacer-halo" id="pacer-halo" style="transform: scale(1.0596);"></div>
-            <div class="pacer-orb" id="pacer-orb" style="transform: scale(0.9996);"></div>
-            <div class="pacer-overlay-text">
-              <span class="breath-phase-label" id="breath-phase-text">INSPIRA DAL NASO</span>
-              <span class="breath-seconds" id="breath-seconds-text">1</span>
+        <!-- Pacer Respiratorio Animato (4s Inspira / 6s Espira) -->
+        <div class="pacer-zone">
+          <div class="pacer-circle-box">
+            <div class="pacer-guide-ring"></div>
+            <div class="pacer-ambient-halo" id="pacer-halo"></div>
+            <div class="pacer-core-orb" id="pacer-orb"></div>
+            <div class="pacer-readout">
+              <span class="pacer-phase-label" id="breath-phase-text">PREPARATI</span>
+              <span class="pacer-countdown" id="breath-seconds-text">8</span>
             </div>
           </div>
 
-          <div class="single-breath-bar">
-            <div class="single-breath-fill" id="single-breath-fill" style="width: 98.1%;"></div>
+          <div class="breath-bar-track">
+            <div class="breath-bar-fill" id="single-breath-fill"></div>
           </div>
 
-          <div class="breath-counter-pill" id="breath-counter-pill">Respiro 1 di 7</div>
+          <div class="breath-status-row">
+            <div class="breath-count-pill" id="breath-counter-pill">
+              Prendi posizione sul tappetino
+            </div>
+            <button class="btn-skip-wait" id="btn-skip-wait" onclick="skipTransition()">
+              <span>Salta attesa</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+            </button>
+          </div>
         </div>
 
-        <!-- Istruzioni e Consiglio Utile -->
-        <div class="guidance-box">
-          <p class="guidance-exec" id="active-pose-exec">Ripassa dal centro e cammina con entrambe le mani verso sinistra per allungare profondamente il fianco destro.</p>
-          <div class="guidance-tip">
-            <strong>Consiglio utile</strong>
-            <span id="active-pose-tip">Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.</span>
+        <!-- Due Riquadri Ben Separati: Esecuzione e Consiglio Posturale -->
+        <div class="posture-cards-pair">
+          <div class="instruction-box">
+            <span class="instruction-box-label">Esecuzione</span>
+            <p class="instruction-box-text" id="active-pose-exec"></p>
+          </div>
+
+          <div class="instruction-box tip-variant">
+            <span class="instruction-box-label">Consiglio Posturale</span>
+            <p class="instruction-box-text" id="active-pose-tip"></p>
           </div>
         </div>
       </div>
 
-      <!-- Controlli Principali -->
-      <div class="controls-grid">
-        <button class="ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+      <!-- Barra Controlli Inferiore Ergonomica -->
+      <div class="player-controls-bar">
+        <button class="m3-ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
           <span>Indietro</span>
         </button>
 
-        <button class="ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
-          <svg id="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+        <button class="m3-ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
+          <svg id="icon-pause" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
           <span id="label-pause-resume">Pausa</span>
         </button>
 
-        <button class="ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        <button class="m3-ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
           <span>Avanti</span>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
         </button>
       </div>
 
-      <!-- Controlli Rapidi Extra -->
-      <div class="secondary-controls">
-        <button class="ctrl-sub-btn" id="btn-add-breath" onclick="addExtraBreath()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-          <span>+1 Respiro su questo lato</span>
+      <!-- Azioni Secondarie: +1 Respiro & Toggle Voce Respiro -->
+      <div class="player-secondary-bar">
+        <button class="m3-sub-pill" id="btn-add-breath" onclick="addExtraBreath()">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span>+1 Respiro (+10s)</span>
         </button>
 
-        <button class="ctrl-sub-btn active-toggle" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+        <button class="m3-sub-pill active-state" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
           <span id="label-voice-breath">Voce Respiro: ON</span>
         </button>
       </div>
     </section>
 
     <!-- ======================================================================
-         VISTA 3: COMPLETAMENTO SESSIONE
+         VISTA 3: RIEPILOGO COMPLETAMENTO
          ====================================================================== -->
     <section id="view-complete" class="view">
-      <div class="complete-card">
-        <div class="complete-icon">
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12"></polyline>
+      <div class="complete-m3-card">
+        <div class="complete-badge-circle">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
           </svg>
         </div>
-        <h2 class="complete-title">Defaticamento Completato</h2>
-        <p class="complete-sub" id="complete-summary-text">Hai completato Sequenza 1 — Giorni Torso. Il sistema nervoso è ora in modalità recupero.</p>
+        <h2 class="complete-heading">Defaticamento Completato</h2>
+        <p class="complete-body" id="complete-summary-text">
+          Il sistema nervoso è ora in modalità recupero. Ottimo lavoro per chiudere l'allenamento di oggi.
+        </p>
 
-        <div class="stats-row">
-          <div class="stat-box">
-            <span class="stat-val" id="stat-total-time">01:20</span>
-            <span class="stat-lbl">Durata Sessione</span>
+        <div class="complete-stats-grid">
+          <div class="complete-stat-tile">
+            <span class="complete-stat-number" id="stat-total-time">06:30</span>
+            <span class="complete-stat-label">Durata Sessione</span>
           </div>
-          <div class="stat-box">
-            <span class="stat-val" id="stat-total-breaths">2</span>
-            <span class="stat-lbl">Respiri Lenti</span>
+          <div class="complete-stat-tile">
+            <span class="complete-stat-number" id="stat-total-breaths">35</span>
+            <span class="complete-stat-label">Respiri Lenti</span>
           </div>
         </div>
 
-        <button class="btn-start" style="width: 100%; background: var(--accent); color: #07100d;" onclick="returnHome()">
-          Torna alla Schermata Principale
+        <button class="btn-m3-cta" style="background: var(--accent); color: var(--on-accent);" onclick="returnHome()">
+          Torna alla Pagina Iniziale
         </button>
       </div>
     </section>
   </div>
 
-  <!-- Modal Conferma Uscita Sessione -->
-  <div class="modal-backdrop" id="exit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-exit-title">
-    <div class="modal-box">
-      <h3 class="modal-title" id="modal-exit-title">Terminare la sessione?</h3>
-      <p class="modal-desc">La guida respiratoria verrà interrotta e tornerai alla selezione delle sequenze.</p>
-      <div class="modal-actions">
-        <button class="btn-modal-cancel" onclick="closeExitModal()">Continua</button>
-        <button class="btn-modal-confirm" onclick="confirmExitSession()">Termina</button>
+  <!-- Material Dialog Conferma Uscita -->
+  <div class="m3-dialog-scrim" id="exit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-exit-title">
+    <div class="m3-dialog-surface">
+      <h3 class="m3-dialog-title" id="modal-exit-title">Terminare la sessione?</h3>
+      <p class="m3-dialog-text">La guida respiratoria verrà interrotta e tornerai alla pagina iniziale.</p>
+      <div class="m3-dialog-actions">
+        <button class="btn-dialog-tonal" onclick="closeExitModal()">Continua</button>
+        <button class="btn-dialog-danger" onclick="confirmExitSession()">Termina</button>
       </div>
     </div>
   </div>
 
-  <!-- Toast Notifiche Non Invasive -->
-  <div class="toast" id="toast" role="status"></div>
+  <!-- Material Snackbar -->
+  <div class="m3-snackbar" id="toast" role="status"></div>
 
   <script>
     /* ==========================================================================
@@ -2468,9 +1663,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     const SEQUENCES = {
       torso: {
         id: 'torso',
-        title: 'Sequenza 1 — Giorni Torso',
-        shortTitle: 'Sequenza Torso',
-        subtitle: 'Giorno 1 (Torso A) & Giorno 3 (Torso B)',
+        title: 'Giorni Torso (Giorno 1 & 3)',
+        shortTitle: 'Giorni Torso',
         theme: 'torso',
         poses: [
           {
@@ -2481,9 +1675,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               {
                 badge: 'SIMMETRICA',
                 svg: 'cat-cow',
-                exec: 'A quattro zampe con mani sotto le spalle e ginocchia sotto le anche. Inspira inarcando la schiena e guardando avanti; espira arrotondando la colonna verso l\'alto e portando il mento al petto.',
-                tip: 'Muoviti con estrema lentezza, coordinando ogni millimetro di movimento al respiro per lubrificare le vertebre dopo la compressione dei carichi.',
-                voiceIntro: 'Posizione uno: Gatto-Mucca lento. A quattro zampe, inspira inarcando la schiena ed espira arrotondando la colonna.'
+                exec: 'A quattro zampe con mani sotto le spalle e ginocchia sotto le anche, inspira inarcando dolcemente la schiena e guardando avanti; espira arrotondando la colonna verso l\'alto e portando il mento al petto.',
+                tip: 'Muoviti con estrema lentezza, coordinando ogni millimetro al respiro per lubrificare le vertebre dopo i carichi.',
+                voiceIntro: 'Posizione uno: Gatto-Mucca lento. A quattro zampe, inspira inarcando dolcemente la schiena ed espira arrotondando la colonna.'
               }
             ]
           },
@@ -2491,20 +1685,21 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             name: 'Infilare l\'ago',
             sanskrit: 'Parsva Balasana',
             bilateral: true,
-            transitionVoice: 'Cambio lato per Infilare l\'ago. Torna lentamente a quattro zampe e preparati sul lato sinistro.',
+            poseTransitionVoice: 'Prossima posizione: Infilare l\'ago, lato destro. A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia a terra.',
+            sideTransitionVoice: 'Cambio lato per Infilare l\'ago. Torna a quattro zampe e fai scivolare il braccio sinistro sotto il destro.',
             sides: [
               {
                 badge: 'LATO DESTRO',
                 svg: 'thread-needle-right',
-                exec: 'A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia destra a terra, mantenendo il bacino alto.',
-                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.',
-                voiceIntro: 'Infilare l\'ago, lato destro. Fai scivolare il braccio destro sotto il sinistro e appoggia spalla e tempia destra a terra.'
+                exec: 'A quattro zampe, fai scivolare il braccio destro sotto il sinistro appoggiando spalla e tempia destra a terra, mantenendo il bacino allineato sopra le ginocchia.',
+                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole sollecitati da Row e Reverse Fly.',
+                voiceIntro: 'Infilare l\'ago, lato destro. Appoggia spalla e tempia destra a terra e rilassa il peso del busto.'
               },
               {
                 badge: 'LATO SINISTRO',
                 svg: 'thread-needle-left',
-                exec: 'Torna a quattro zampe e fai scivolare il braccio sinistro sotto il destro appoggiando spalla e tempia sinistra a terra, mantenendo il bacino alto.',
-                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.',
+                exec: 'A quattro zampe, fai scivolare il braccio sinistro sotto il destro appoggiando spalla e tempia sinistra a terra, mantenendo il bacino allineato sopra le ginocchia.',
+                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole sollecitati da Row e Reverse Fly.',
                 voiceIntro: 'Infilare l\'ago, lato sinistro. Appoggia spalla e tempia sinistra a terra e rilassa le spalle.'
               }
             ]
@@ -2513,21 +1708,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             name: 'Bambino laterale',
             sanskrit: 'Balasana con flessione',
             bilateral: true,
-            transitionVoice: 'Cambio lato per il Bambino laterale. Ripassa dal centro e sposta le mani verso sinistra.',
+            poseTransitionVoice: 'Prossima posizione: Bambino laterale, lato destro. Siediti sui talloni, distendi il busto a terra e cammina con le mani verso destra.',
+            sideTransitionVoice: 'Cambio lato per il Bambino laterale. Ripassa dal centro e cammina con entrambe le mani verso sinistra.',
             sides: [
               {
                 badge: 'LATO DESTRO',
                 svg: 'side-child-right',
-                exec: 'Seduto sui talloni con busto a terra e braccia tese in avanti, cammina con le mani verso destra finché senti tirare il fianco sinistro.',
+                exec: 'Seduto sui talloni con busto disteso a terra e braccia tese in avanti, cammina con entrambe le mani verso destra finché senti tirare tutto il fianco sinistro.',
                 tip: 'Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.',
-                voiceIntro: 'Bambino laterale, lato destro. Seduto sui talloni, cammina con le mani verso destra per allungare il fianco sinistro.'
+                voiceIntro: 'Bambino laterale, lato destro. Mantieni i glutei sui talloni e respira nel fianco sinistro.'
               },
               {
                 badge: 'LATO SINISTRO',
                 svg: 'side-child-left',
-                exec: 'Ripassa dal centro e cammina con entrambe le mani verso sinistra per allungare profondamente il fianco destro.',
+                exec: 'Seduto sui talloni con busto disteso a terra e braccia tese in avanti, cammina con entrambe le mani verso sinistra finché senti tirare tutto il fianco destro.',
                 tip: 'Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover.',
-                voiceIntro: 'Bambino laterale, lato sinistro. Mantieni i glutei sui talloni e respira nel fianco destro.'
+                voiceIntro: 'Bambino laterale, lato sinistro. Mantieni i glutei sui talloni e allunga il fianco destro.'
               }
             ]
           }
@@ -2536,9 +1732,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       limbs: {
         id: 'limbs',
-        title: 'Sequenza 2 — Giorni Limbs',
-        shortTitle: 'Sequenza Limbs',
-        subtitle: 'Giorno 2 (Limbs A) & Giorno 4 (Limbs B)',
+        title: 'Giorni Limbs (Giorno 2 & 4)',
+        shortTitle: 'Giorni Limbs',
         theme: 'limbs',
         poses: [
           {
@@ -2549,8 +1744,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               {
                 badge: 'SIMMETRICA',
                 svg: 'supine-butterfly',
-                exec: 'Sdraiato sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l\'esterno, rilassando le braccia lungo i fianchi con i palmi rivolti verso l\'alto.',
-                tip: 'Se l\'interno coscia tira troppo dopo Hip Adduction, posiziona due asciugamani arrotolati sotto le cosce per sostenere le gambe.',
+                exec: 'Sdraiato sulla schiena, unisci le piante dei piedi lasciando cadere le ginocchia verso l\'esterno e rilassa le braccia lungo i fianchi con i palmi verso l\'alto.',
+                tip: 'Se l\'interno coscia tira troppo dopo Hip Adduction, posiziona due asciugamani arrotolati sotto le cosce per sostenere le gambe senza tensione.',
                 voiceIntro: 'Posizione uno: Farfalla supina. Sdraiati sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l\'esterno.'
               }
             ]
@@ -2559,21 +1754,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             name: 'Torsione supina',
             sanskrit: 'Supta Matsyendrasana',
             bilateral: true,
-            transitionVoice: 'Cambio lato per la Torsione supina. Riporta il bacino al centro e preparati con il ginocchio sinistro.',
+            poseTransitionVoice: 'Prossima posizione: Torsione supina, lato destro. Porta il ginocchio destro al petto e guidalo verso sinistra aprendo il braccio destro a croce.',
+            sideTransitionVoice: 'Cambio lato per la Torsione supina. Riporta il bacino al centro, porta il ginocchio sinistro al petto e guidalo verso destra.',
             sides: [
               {
                 badge: 'LATO DESTRO',
                 svg: 'supine-twist-right',
-                exec: 'Supino, porta il ginocchio destro al petto e guidalo lentamente verso sinistra con la mano opposta, aprendo il braccio destro a croce e guardando verso destra.',
-                tip: 'Dai priorità a mantenere entrambe le spalle a contatto con il tappetino piuttosto che far toccare il ginocchio a terra.',
-                voiceIntro: 'Torsione supina, ginocchio destro. Porta il ginocchio destro verso sinistra mantenendo entrambe le spalle ben appoggiate a terra.'
+                exec: 'Supino, porta il ginocchio destro al petto e guidalo lentamente verso sinistra con la mano, aprendo il braccio destro a croce a terra.',
+                tip: 'Dai priorità a mantenere entrambe le spalle ben appoggiate al tappetino piuttosto che far toccare il ginocchio a terra.',
+                voiceIntro: 'Torsione supina, lato destro. Mantieni entrambe le spalle ben appoggiate a terra e rilassa la zona lombare.'
               },
               {
                 badge: 'LATO SINISTRO',
                 svg: 'supine-twist-left',
-                exec: 'Torna al centro, porta il ginocchio sinistro al petto e guidalo verso destra con la mano destra, aprendo il braccio sinistro a croce e guardando verso sinistra.',
-                tip: 'Dai priorità a mantenere entrambe le spalle a contatto con il tappetino piuttosto che far toccare il ginocchio a terra.',
-                voiceIntro: 'Torsione supina, ginocchio sinistro. Guida il ginocchio sinistro verso destra e rilassa la zona lombare.'
+                exec: 'Supino, porta il ginocchio sinistro al petto e guidalo lentamente verso destra con la mano, aprendo il braccio sinistro a croce a terra.',
+                tip: 'Dai priorità a mantenere entrambe le spalle ben appoggiate al tappetino piuttosto che far toccare il ginocchio a terra.',
+                voiceIntro: 'Torsione supina, lato sinistro. Mantieni entrambe le spalle a terra e respira profondamente.'
               }
             ]
           },
@@ -2581,21 +1777,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             name: 'Apertura pettorale prona',
             sanskrit: 'Broken Wing',
             bilateral: true,
-            transitionVoice: 'Cambio lato per l\'Apertura pettorale. Torna a pancia in giù e stendi il braccio sinistro di lato.',
+            poseTransitionVoice: 'Prossima posizione: Apertura pettorale prona, lato destro. A pancia in giù, stendi il braccio destro di lato a novanta gradi e ruota leggermente sul fianco.',
+            sideTransitionVoice: 'Cambio lato per l\'Apertura pettorale. Torna a pancia in giù, stendi il braccio sinistro a novanta gradi e ruota dolcemente sul fianco sinistro.',
             sides: [
               {
                 badge: 'LATO DESTRO',
                 svg: 'broken-wing-right',
-                exec: 'A pancia in giù, stendi il braccio destro di lato a 90° all\'altezza della spalla (palmo a terra) e usa la mano sinistra vicino al petto per ruotare leggermente il busto sul fianco destro, appoggiando la tempia destra.',
-                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite, senza mai arrivare a formicolii alla mano.',
-                voiceIntro: 'Apertura pettorale prona, lato destro. A pancia in giù, stendi il braccio destro di lato e ruota delicatamente sul fianco destro.'
+                exec: 'A pancia in giù, stendi il braccio destro lateralmente a 90° con palmo a terra e usa l\'altra mano vicino al petto per ruotare leggermente il busto sul fianco destro.',
+                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite dopo Chest Dip e Curl, senza mai arrivare a formicolii alla mano.',
+                voiceIntro: 'Apertura pettorale prona, lato destro. Distendi dolcemente pettorale e bicipite senza forzare.'
               },
               {
                 badge: 'LATO SINISTRO',
                 svg: 'broken-wing-left',
-                exec: 'Torna a pancia in giù, stendi il braccio sinistro di lato a 90° all\'altezza della spalla e usa la mano destra vicino al petto per ruotare dolcemente il busto sul fianco sinistro.',
-                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite, senza mai arrivare a formicolii alla mano.',
-                voiceIntro: 'Apertura pettorale prona, lato sinistro. Stendi il braccio sinistro di lato e respira profondamente nel petto.'
+                exec: 'A pancia in giù, stendi il braccio sinistro lateralmente a 90° con palmo a terra e usa l\'altra mano vicino al petto per ruotare leggermente il busto sul fianco sinistro.',
+                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite dopo Chest Dip e Curl, senza mai arrivare a formicolii alla mano.',
+                voiceIntro: 'Apertura pettorale prona, lato sinistro. Rilassa il petto e respira lentamente.'
               }
             ]
           }
@@ -2606,8 +1803,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     /* ==========================================================================
        2. IMPOSTAZIONI E PERSISTENZA LOCALSTORAGE
        ========================================================================== */
-    const STORAGE_KEY = 'hatha_torso_limbs_v2_prefs';
-    const HISTORY_KEY = 'hatha_torso_limbs_v2_history';
+    const STORAGE_KEY = 'hatha_torso_limbs_m3_prefs';
+    const HISTORY_KEY = 'hatha_torso_limbs_m3_history';
 
     const DEFAULT_PREFS = {
       breaths: 7,
@@ -2624,7 +1821,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return { ...DEFAULT_PREFS };
-        return { ...DEFAULT_PREFS, ...JSON.parse(raw) };
+        const parsed = JSON.parse(raw);
+        // Assicura valori coerenti con le chip (6, 7, 8) e ritmo 4s/6s
+        const validBreaths = [6, 7, 8].includes(parsed.breaths) ? parsed.breaths : 7;
+        return {
+          ...DEFAULT_PREFS,
+          ...parsed,
+          breaths: validBreaths,
+          inhaleSec: 4,
+          exhaleSec: 6,
+          transitionSec: 8
+        };
       } catch (e) {
         return { ...DEFAULT_PREFS };
       }
@@ -2633,10 +1840,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     function savePrefs() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
-      } catch (e) {
-        // Ignora errori storage in modalità privata
-      }
-      updateHomeSummaryAndDurations();
+      } catch (e) {}
+      updateHomeDurations();
+      syncTopAudioButton();
     }
 
     function loadHistory() {
@@ -2658,9 +1864,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           date: new Date().toLocaleDateString('it-IT', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
         });
         localStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, 15)));
-      } catch (e) {
-        // Ignora
-      }
+      } catch (e) {}
       renderHistoryBar();
     }
 
@@ -2824,7 +2028,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       active: false,
       paused: false,
       seqKey: 'torso',
-      steps: [],        // Array piatto di step (Pose/Lato e Transizioni)
+      steps: [],
       stepIndex: 0,
       targetBreaths: 7,
       currentBreath: 1,
@@ -2834,8 +2038,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       lastFrameTime: 0,
       rafId: null,
       totalElapsedSec: 0,
-      completedBreathsCount: 0,
-      lastAnnouncedSecond: -1
+      completedBreathsCount: 0
     };
 
     function buildFlatSteps(seqKey) {
@@ -2844,20 +2047,31 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       seq.poses.forEach((pose, pIdx) => {
         pose.sides.forEach((side, sIdx) => {
-          // Se è il secondo lato di una posizione bilaterale, inserisci prima la transizione cambio lato
+          // Inserisce transizione automatica di 8s tra una posizione e l'altra (pIdx > 0 && sIdx === 0)
+          // E anche nel cambio lato Destro -> Sinistro (sIdx > 0)
           if (sIdx > 0) {
             flat.push({
               type: 'TRANSITION',
               poseName: pose.name,
               sanskrit: pose.sanskrit,
-              badge: 'CAMBIO LATO',
+              badge: 'CAMBIO LATO • 8s',
               nextBadge: side.badge,
               svg: side.svg,
-              exec: `Passa dolcemente al ${side.badge.toLowerCase()}. ${side.exec}`,
+              exec: side.exec,
               tip: side.tip,
-              voiceTransition: pose.transitionVoice,
-              poseNumber: pIdx + 1,
-              totalPoses: seq.poses.length
+              voiceTransition: pose.sideTransitionVoice
+            });
+          } else if (pIdx > 0) {
+            flat.push({
+              type: 'TRANSITION',
+              poseName: pose.name,
+              sanskrit: pose.sanskrit,
+              badge: 'PROSSIMA POSIZIONE • 8s',
+              nextBadge: side.badge,
+              svg: side.svg,
+              exec: side.exec,
+              tip: side.tip,
+              voiceTransition: pose.poseTransitionVoice
             });
           }
 
@@ -2869,9 +2083,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             svg: side.svg,
             exec: side.exec,
             tip: side.tip,
-            voiceIntro: side.voiceIntro,
-            poseNumber: pIdx + 1,
-            totalPoses: seq.poses.length
+            voiceIntro: side.voiceIntro
           });
         });
       });
@@ -2882,15 +2094,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     function applyThemeAccent(theme) {
       const root = document.documentElement;
       if (theme === 'limbs') {
-        root.style.setProperty('--accent', 'var(--limbs-primary)');
-        root.style.setProperty('--accent-strong', 'var(--limbs-strong)');
-        root.style.setProperty('--accent-soft', 'var(--limbs-soft)');
-        root.style.setProperty('--accent-glow', 'var(--limbs-glow)');
+        root.style.setProperty('--accent', 'var(--md-sys-color-secondary)');
+        root.style.setProperty('--on-accent', 'var(--md-sys-color-on-secondary)');
+        root.style.setProperty('--accent-container', 'var(--md-sys-color-secondary-container)');
+        root.style.setProperty('--on-accent-container', 'var(--md-sys-color-on-secondary-container)');
+        root.style.setProperty('--accent-glow', 'var(--secondary-glow)');
       } else {
-        root.style.setProperty('--accent', 'var(--torso-primary)');
-        root.style.setProperty('--accent-strong', 'var(--torso-strong)');
-        root.style.setProperty('--accent-soft', 'var(--torso-soft)');
-        root.style.setProperty('--accent-glow', 'var(--torso-glow)');
+        root.style.setProperty('--accent', 'var(--md-sys-color-primary)');
+        root.style.setProperty('--on-accent', 'var(--md-sys-color-on-primary)');
+        root.style.setProperty('--accent-container', 'var(--md-sys-color-primary-container)');
+        root.style.setProperty('--on-accent-container', 'var(--md-sys-color-on-primary-container)');
+        root.style.setProperty('--accent-glow', 'var(--primary-glow)');
       }
     }
 
@@ -2933,17 +2147,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const step = session.steps[index];
       session.targetBreaths = prefs.breaths;
       session.currentBreath = 1;
-      session.lastAnnouncedSecond = -1;
 
-      // Aggiorna UI Posizione
       const poseStepsOnly = session.steps.filter(s => s.type === 'POSE');
-      const currentPoseOrder = session.steps.slice(0, index + 1).filter(s => s.type === 'POSE').length || 1;
-      document.getElementById('step-counter-label').textContent = `Step ${currentPoseOrder} di ${poseStepsOnly.length}`;
+      const currentPoseOrder = Math.max(1, session.steps.slice(0, index + 1).filter(s => s.type === 'POSE').length + (step.type === 'TRANSITION' ? 1 : 0));
+      document.getElementById('step-counter-label').textContent = `Passaggio ${Math.min(currentPoseOrder, poseStepsOnly.length)} di ${poseStepsOnly.length}`;
       document.getElementById('step-pose-short').textContent = step.poseName;
 
       const badgeEl = document.getElementById('active-side-badge');
       badgeEl.textContent = step.badge;
-      badgeEl.classList.toggle('transition', step.type === 'TRANSITION');
+      badgeEl.classList.toggle('is-transition', step.type === 'TRANSITION');
 
       document.getElementById('active-pose-name').textContent = step.poseName;
       document.getElementById('active-pose-sanskrit').textContent = step.sanskrit;
@@ -2951,14 +2163,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       document.getElementById('active-pose-exec').textContent = step.exec;
       document.getElementById('active-pose-tip').textContent = step.tip;
 
+      const skipBtn = document.getElementById('btn-skip-wait');
       updateStepSegmentsUI();
 
       if (step.type === 'TRANSITION') {
         session.subPhase = 'TRANSITION';
         session.phaseElapsed = 0;
         session.phaseDuration = prefs.transitionSec;
-        document.getElementById('breath-phase-text').textContent = 'CAMBIO LATO';
-        document.getElementById('breath-counter-pill').textContent = `Prossimo: ${step.nextBadge}`;
+        document.getElementById('breath-phase-text').textContent = 'PREPARATI';
+        document.getElementById('breath-counter-pill').textContent = `In arrivo: ${step.nextBadge}`;
+        skipBtn.classList.add('visible');
         setOrbScale(0.62);
         SoundEngine.playTransition();
         VoiceEngine.speak(step.voiceTransition, false);
@@ -2967,14 +2181,24 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         session.phaseElapsed = 0;
         session.phaseDuration = prefs.transitionSec;
         document.getElementById('breath-phase-text').textContent = 'PREPARATI';
-        document.getElementById('breath-counter-pill').textContent = 'Prendi posizione sul tappetino';
+        document.getElementById('breath-counter-pill').textContent = 'Posizionati sul tappetino';
+        skipBtn.classList.add('visible');
         setOrbScale(0.62);
         SoundEngine.playTransition();
         VoiceEngine.speak(step.voiceIntro, false);
       } else {
-        // Ingresso diretto nella posizione
-        VoiceEngine.speak(step.voiceIntro, false);
-        startInhalePhase(false);
+        skipBtn.classList.remove('visible');
+        startInhalePhase(true);
+      }
+    }
+
+    function skipTransition() {
+      if (session.subPhase === 'PREP') {
+        document.getElementById('btn-skip-wait').classList.remove('visible');
+        startInhalePhase(true);
+      } else if (session.subPhase === 'TRANSITION') {
+        document.getElementById('btn-skip-wait').classList.remove('visible');
+        enterStep(session.stepIndex + 1, false);
       }
     }
 
@@ -2982,7 +2206,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       session.subPhase = 'INHALE';
       session.phaseElapsed = 0;
       session.phaseDuration = prefs.inhaleSec;
-      session.lastAnnouncedSecond = -1;
+      document.getElementById('btn-skip-wait').classList.remove('visible');
 
       document.getElementById('breath-phase-text').textContent = 'INSPIRA DAL NASO';
       document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
@@ -2997,7 +2221,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       session.subPhase = 'EXHALE';
       session.phaseElapsed = 0;
       session.phaseDuration = prefs.exhaleSec;
-      session.lastAnnouncedSecond = -1;
 
       document.getElementById('breath-phase-text').textContent = 'ESPIRA LENTAMENTE';
       SoundEngine.playExhale();
@@ -3021,24 +2244,19 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         const progress = Math.min(1, session.phaseElapsed / session.phaseDuration);
         document.getElementById('single-breath-fill').style.width = `${(progress * 100).toFixed(1)}%`;
 
-        // Animazione fluida dell'orbita respiratoria
         if (session.subPhase === 'INHALE') {
-          // Ease-in-out expansion da 0.58 a 1.0
           const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
           setOrbScale(0.58 + 0.42 * eased);
         } else if (session.subPhase === 'EXHALE') {
-          // Ease-in-out contraction da 1.0 a 0.58
           const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
           setOrbScale(1.0 - 0.42 * eased);
         } else {
-          // Pulse lieve durante prep/transizione
           const pulse = 0.62 + 0.04 * Math.sin(session.phaseElapsed * 3);
           setOrbScale(pulse);
         }
 
         updateRemainingTotalUI();
 
-        // Avanzamento fasi
         if (session.phaseElapsed >= session.phaseDuration) {
           handlePhaseCompletion();
         }
@@ -3060,7 +2278,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           session.currentBreath++;
           startInhalePhase(true);
         } else {
-          // Posizione/Lato completato -> passa allo step successivo
           enterStep(session.stepIndex + 1, false);
         }
       }
@@ -3078,19 +2295,19 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       session.steps.forEach((st, i) => {
         if (st.type === 'TRANSITION') return;
         const seg = document.createElement('div');
-        seg.className = 'step-seg';
+        seg.className = 'stepper-seg';
         seg.dataset.stepIdx = i;
-        seg.innerHTML = '<div class="step-seg-fill"></div>';
+        seg.innerHTML = '<div class="stepper-seg-fill"></div>';
         container.appendChild(seg);
       });
     }
 
     function updateStepSegmentsUI() {
-      const segs = document.querySelectorAll('#step-segments .step-seg');
+      const segs = document.querySelectorAll('#step-segments .stepper-seg');
       segs.forEach(seg => {
         const idx = Number(seg.dataset.stepIdx);
         seg.classList.remove('done', 'current');
-        const fill = seg.querySelector('.step-seg-fill');
+        const fill = seg.querySelector('.stepper-seg-fill');
         if (idx < session.stepIndex) {
           seg.classList.add('done');
           fill.style.width = '100%';
@@ -3108,7 +2325,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const singleBreathDur = prefs.inhaleSec + prefs.exhaleSec;
       let rem = 0;
 
-      // Tempo restante nello step attuale
       const curStep = session.steps[session.stepIndex];
       if (curStep) {
         if (session.subPhase === 'PREP' || session.subPhase === 'TRANSITION') {
@@ -3125,7 +2341,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         }
       }
 
-      // Step futuri
       for (let i = session.stepIndex + 1; i < session.steps.length; i++) {
         const st = session.steps[i];
         if (st.type === 'TRANSITION') {
@@ -3137,7 +2352,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       const mins = Math.floor(rem / 60);
       const secs = Math.ceil(rem % 60);
-      const formatted = `${mins}:${secs === 60 ? '00' : String(secs).padStart(2, '0')}`;
+      const formatted = `${String(mins).padStart(2, '0')}:${secs === 60 ? '00' : String(secs).padStart(2, '0')}`;
       document.getElementById('sess-remaining-total').textContent = `Tempo restante: ~${formatted}`;
       updateStepSegmentsUI();
     }
@@ -3153,7 +2368,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       } else {
         session.lastFrameTime = performance.now();
         requestWakeLock();
-        showToast('Ripresa');
+        showToast('Sessione ripresa');
       }
       updatePauseButtonUI();
     }
@@ -3173,8 +2388,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     function prevStep() {
       VoiceEngine.stop();
       if (session.stepIndex > 0) {
-        // Se lo step precedente è una transizione, salta direttamente alla posa prima o alla transizione
-        enterStep(session.stepIndex - 1, false);
+        // Torna alla posa precedente saltando all'indietro la transizione se necessario
+        let target = session.stepIndex - 1;
+        if (session.steps[target] && session.steps[target].type === 'TRANSITION' && target > 0) {
+          target--;
+        }
+        enterStep(target, target === 0);
       } else {
         enterStep(0, true);
       }
@@ -3182,7 +2401,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     function nextStep() {
       VoiceEngine.stop();
-      enterStep(session.stepIndex + 1, false);
+      let target = session.stepIndex + 1;
+      if (session.steps[target] && session.steps[target].type === 'TRANSITION') {
+        enterStep(target, false);
+      } else {
+        enterStep(target, false);
+      }
     }
 
     function addExtraBreath() {
@@ -3204,22 +2428,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       prefs.voiceBreathCues = !prefs.voiceBreathCues;
       savePrefs();
       updateBreathVoiceButtonUI();
-      showToast(prefs.voiceBreathCues ? 'Guida vocale "Inspira/Espira" attivata' : 'Solo campanelli sul respiro (voce sui cambi posa)');
+      showToast(prefs.voiceBreathCues ? 'Voce "Inspira / Espira" attivata' : 'Solo campanelli sul respiro');
     }
 
     function updateBreathVoiceButtonUI() {
       const btn = document.getElementById('btn-toggle-voice-breath');
       const lbl = document.getElementById('label-voice-breath');
       if (prefs.audioMode !== 'voice_tones') {
-        btn.classList.remove('active-toggle');
+        btn.classList.remove('active-state');
         lbl.textContent = 'Voce Disattivata';
         return;
       }
       if (prefs.voiceBreathCues) {
-        btn.classList.add('active-toggle');
+        btn.classList.add('active-state');
         lbl.textContent = 'Voce Respiro: ON';
       } else {
-        btn.classList.remove('active-toggle');
+        btn.classList.remove('active-state');
         lbl.textContent = 'Voce Respiro: OFF';
       }
     }
@@ -3281,131 +2505,126 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     /* ==========================================================================
-       7. UI HOME, IMPOSTAZIONI, ANTEPRIMA & DOWNLOAD HTML SINGOLO
+       7. UI HOME, FILTER CHIPS, RIPPLE EFFECT & DOWNLOAD HTML SINGOLO
        ========================================================================== */
     function initSettingsUI() {
-      // Respiri
-      setupSegmentedControl('cfg-breaths', String(prefs.breaths), val => {
-        prefs.breaths = Number(val);
-        savePrefs();
-      });
+      // Material Filter Chips per Respiri (6, 7, 8)
+      const chipGroup = document.getElementById('chip-group-breaths');
+      const chips = chipGroup.querySelectorAll('.m3-filter-chip');
+      chips.forEach(chip => {
+        const isSelected = chip.dataset.val === String(prefs.breaths);
+        chip.classList.toggle('selected', isSelected);
+        chip.setAttribute('aria-checked', String(isSelected));
 
-      // Ritmo
-      const rhythmKey = `${prefs.inhaleSec}-${prefs.exhaleSec}`;
-      setupSegmentedControl('cfg-rhythm', rhythmKey, val => {
-        const [inh, exh] = val.split('-').map(Number);
-        prefs.inhaleSec = inh;
-        prefs.exhaleSec = exh;
-        savePrefs();
-      });
-
-      // Transizione
-      setupSegmentedControl('cfg-transition', String(prefs.transitionSec), val => {
-        prefs.transitionSec = Number(val);
-        savePrefs();
-      });
-
-      // Audio
-      setupSegmentedControl('cfg-audio', prefs.audioMode, val => {
-        prefs.audioMode = val;
-        savePrefs();
-        if (val !== 'silent') SoundEngine.playInhale();
-      });
-
-      updateHomeSummaryAndDurations();
-      renderPreviewList('torso');
-      renderHistoryBar();
-    }
-
-    function setupSegmentedControl(containerId, activeVal, onChange) {
-      const group = document.getElementById(containerId);
-      const buttons = group.querySelectorAll('.seg-btn');
-      buttons.forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.val === activeVal);
-        btn.addEventListener('click', () => {
-          buttons.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          onChange(btn.dataset.val);
+        chip.addEventListener('click', () => {
+          chips.forEach(c => {
+            c.classList.remove('selected');
+            c.setAttribute('aria-checked', 'false');
+          });
+          chip.classList.add('selected');
+          chip.setAttribute('aria-checked', 'true');
+          prefs.breaths = Number(chip.dataset.val);
+          savePrefs();
         });
       });
+
+      // Segmented Pills Modalità Audio
+      const audioGroup = document.getElementById('cfg-audio');
+      const audioPills = audioGroup.querySelectorAll('.m3-seg-pill');
+      const updateAudioPills = (mode) => {
+        audioPills.forEach(p => {
+          const sel = p.dataset.val === mode;
+          p.classList.toggle('selected', sel);
+          p.setAttribute('aria-checked', String(sel));
+        });
+      };
+      updateAudioPills(prefs.audioMode);
+
+      audioPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          prefs.audioMode = pill.dataset.val;
+          updateAudioPills(prefs.audioMode);
+          savePrefs();
+          if (prefs.audioMode !== 'silent') SoundEngine.playInhale();
+        });
+      });
+
+      // Pulsante rapido Audio nella Top App Bar
+      document.getElementById('btn-top-audio-toggle').addEventListener('click', () => {
+        if (prefs.audioMode === 'silent') {
+          prefs.audioMode = 'voice_tones';
+          SoundEngine.playInhale();
+          showToast('Audio attivato: Voce + Suoni');
+        } else {
+          prefs.audioMode = 'silent';
+          showToast('Modalità silenziosa attivata');
+        }
+        updateAudioPills(prefs.audioMode);
+        savePrefs();
+      });
+
+      updateHomeDurations();
+      syncTopAudioButton();
+      renderHistoryBar();
+      initMaterialRipples();
     }
 
-    function updateHomeSummaryAndDurations() {
-      document.getElementById('home-breath-summary').textContent =
-        `${prefs.breaths} respiri · ${prefs.inhaleSec}s / ${prefs.exhaleSec}s`;
+    function syncTopAudioButton() {
+      const label = document.getElementById('top-audio-label');
+      const icon = document.getElementById('top-audio-icon');
+      if (prefs.audioMode === 'silent') {
+        label.textContent = 'Muto';
+        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
+      } else if (prefs.audioMode === 'tones') {
+        label.textContent = 'Campanelli';
+        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
+      } else {
+        label.textContent = 'Audio ON';
+        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';
+      }
+    }
 
-      // Calcolo durata stimata: 5 lati/pose * (breaths * (inhale+exhale)) + 3 prep/transizioni * transitionSec
+    function updateHomeDurations() {
+      // 5 blocchi posa/lato * (breaths * 10s) + 5 preparazioni/transizioni da 8s = totalSec
       const singleBreath = prefs.inhaleSec + prefs.exhaleSec;
-      const totalSec = 5 * (prefs.breaths * singleBreath) + 3 * prefs.transitionSec;
-      const mins = Math.round(totalSec / 60);
-      const label = `~${mins} min`;
+      const totalSec = 5 * (prefs.breaths * singleBreath) + 5 * prefs.transitionSec;
+      const mins = Math.floor(totalSec / 60);
+      const secs = totalSec % 60;
+      const label = secs === 0 ? `~${mins} min` : `~${mins} min ${secs}s`;
 
       document.getElementById('dur-torso').textContent = label;
       document.getElementById('dur-limbs').textContent = label;
-    }
-
-    // Drawer Anteprima Posizioni
-    document.getElementById('btn-toggle-preview').addEventListener('click', () => {
-      const content = document.getElementById('preview-content');
-      const btn = document.getElementById('btn-toggle-preview');
-      const chev = document.getElementById('preview-chevron');
-      const isOpen = content.classList.toggle('open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-      chev.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
-    });
-
-    function openPreviewFor(seqKey) {
-      const content = document.getElementById('preview-content');
-      const btn = document.getElementById('btn-toggle-preview');
-      const chev = document.getElementById('preview-chevron');
-      content.classList.add('open');
-      btn.setAttribute('aria-expanded', 'true');
-      chev.style.transform = 'rotate(180deg)';
-      renderPreviewList(seqKey);
-      document.getElementById('preview-drawer').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-
-    function renderPreviewList(seqKey) {
-      document.getElementById('tab-prev-torso').classList.toggle('active', seqKey === 'torso');
-      document.getElementById('tab-prev-limbs').classList.toggle('active', seqKey === 'limbs');
-
-      const seq = SEQUENCES[seqKey];
-      const list = document.getElementById('preview-list');
-      const accentColor = seqKey === 'limbs' ? 'var(--limbs-primary)' : 'var(--torso-primary)';
-
-      list.innerHTML = seq.poses.map((p, idx) => {
-        const sideInfo = p.bilateral ? 'Bilaterale (Dx + Sx)' : 'Simmetrica';
-        const firstSide = p.sides[0];
-        return `
-          <div class="preview-pose-item">
-            <div class="preview-pose-head">
-              <div>
-                <span class="preview-pose-name">${idx + 1}. ${p.name}</span>
-                <span class="preview-pose-sanskrit"> (${p.sanskrit})</span>
-              </div>
-              <span class="pill" style="font-size:0.7rem;">${sideInfo}</span>
-            </div>
-            <p class="preview-pose-desc">${firstSide.exec}</p>
-            <div class="preview-pose-tip" style="border-left-color: ${accentColor};">
-              <strong>Consiglio:</strong> ${firstSide.tip}
-            </div>
-          </div>
-        `;
-      }).join('');
     }
 
     function renderHistoryBar() {
       const history = loadHistory();
       const el = document.getElementById('history-text');
       if (!history.length) {
-        el.textContent = 'Pronto per il tuo primo defaticamento';
+        el.textContent = 'Pronto per il tuo primo defaticamento sul tappetino';
       } else {
         const last = history[0];
-        el.innerHTML = `<strong>${history.length}</strong> ${history.length === 1 ? 'sessione' : 'sessioni'} · Ultima: ${last.seqTitle} (${last.date})`;
+        el.innerHTML = `<strong>${history.length}</strong> ${history.length === 1 ? 'sessione completata' : 'sessioni completate'} • Ultima: ${last.seqTitle} (${last.date})`;
       }
     }
 
-    // Esportazione File HTML Singolo
+    // Effetto Ripple Material Design 3 su tutti i pulsanti
+    function initMaterialRipples() {
+      document.addEventListener('pointerdown', (e) => {
+        const btn = e.target.closest('button');
+        if (!btn) return;
+        const rect = btn.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const ripple = document.createElement('span');
+        ripple.className = 'm3-ripple';
+        ripple.style.width = ripple.style.height = `${size}px`;
+        ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+        ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+        btn.appendChild(ripple);
+        ripple.addEventListener('animationend', () => ripple.remove());
+      });
+    }
+
+    // Esportazione File HTML Singolo Offline
     document.getElementById('btn-download-html').addEventListener('click', () => {
       try {
         const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
@@ -3413,18 +2632,18 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'Hatha_Yoga_Cooldown_Torso_Limbs.html';
+        a.download = 'Hatha_Recovery_Torso_Limbs_V2.html';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
-        showToast('File HTML scaricato sul dispositivo');
+        showToast('File HTML salvato sul dispositivo');
       } catch (e) {
         showToast('Impossibile avviare il download diretto');
       }
     });
 
-    // Sistema Toast Non Invasivo
+    // Snackbar Material Non Invasiva
     let toastTimeout = null;
     function showToast(msg) {
       const toast = document.getElementById('toast');
@@ -3442,5 +2661,5 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       VoiceEngine.init();
     });
   </script>
-
-</body></html>
+</body>
+</html>
