@@ -71,6 +71,11 @@
       --radius-md: 8px;
       --radius-lg: 12px;
       --radius-pill: 9999px;
+
+      /* Alias Compatibilità Token */
+      --md-on-surface: var(--text-primary);
+      --md-on-surface-variant: var(--text-secondary);
+      --md-surface-container-highest: var(--bg-keycap);
     }
 
     /* ==========================================================================
@@ -264,27 +269,85 @@
        ========================================================================== */
     .block-tabs-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-      gap: 6px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 4px;
       background: var(--bg-housing);
       padding: 4px;
       border-radius: var(--radius-lg);
       border: 1px solid var(--border-hairline);
+      width: 100%;
+    }
+
+    /* Scorrimento orizzontale fluido se vengono aggiunti più di 3 blocchi o su schermi molto stretti */
+    .block-tabs-row.is-scrollable {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .block-tabs-row.is-scrollable::-webkit-scrollbar {
+      display: none;
+    }
+
+    .block-tabs-row.is-scrollable .block-tab-btn {
+      flex: 0 0 auto;
+      min-width: 112px;
+      scroll-snap-align: start;
+    }
+
+    @media (max-width: 345px) {
+      .block-tabs-row {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+      }
+      .block-tabs-row::-webkit-scrollbar {
+        display: none;
+      }
+      .block-tab-btn {
+        flex: 0 0 auto;
+        min-width: 106px;
+        scroll-snap-align: start;
+      }
     }
 
     .block-tab-btn {
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      min-height: 42px;
-      padding: 6px 12px;
+      gap: 4px;
+      width: 100%;
+      min-width: 0;
+      min-height: 54px;
+      padding: 7px 4px;
       border-radius: var(--radius-md);
       background: transparent;
       border: 1px solid transparent;
       color: var(--text-secondary);
-      font-size: 0.86rem;
-      font-weight: 600;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .block-tab-main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: 100%;
+      min-width: 0;
+      line-height: 1.2;
+    }
+
+    .block-tab-label-text {
+      display: block;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
       white-space: nowrap;
     }
 
@@ -300,10 +363,10 @@
       color: var(--text-primary);
     }
 
-    .block-tab-btn.active::before {
+    .block-tab-btn.active .block-tab-main::before {
       content: "";
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--signal-orange);
       flex-shrink: 0;
@@ -311,16 +374,44 @@
 
     .block-tab-tag {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
+      font-size: 0.61rem;
       font-weight: 600;
+      line-height: 1.15;
       padding: 2px 6px;
       border-radius: var(--radius-sm);
       background: var(--bg-canvas);
       border: 1px solid var(--border-hairline);
       color: var(--text-secondary);
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
-    /* Pannello Specifiche Tecniche Blocco */
+    @media (min-width: 600px) {
+      .block-tabs-row {
+        gap: 6px;
+      }
+
+      .block-tab-btn {
+        flex-direction: row;
+        gap: 8px;
+        min-height: 44px;
+        padding: 6px 12px;
+        font-size: 0.86rem;
+      }
+
+      .block-tab-main {
+        width: auto;
+      }
+
+      .block-tab-tag {
+        font-size: 0.68rem;
+        flex-shrink: 0;
+      }
+    }
+
+    /* Pannello Panoramica Blocco & Selettore Respiri */
     .block-overview-card {
       background: var(--bg-housing);
       border: 1px solid var(--border-hairline);
@@ -340,16 +431,18 @@
     }
 
     .block-title-main {
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--text-primary);
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
     }
 
     .block-subtitle-main {
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       color: var(--text-secondary);
-      margin-top: 3px;
+      margin-top: 4px;
+      line-height: 1.45;
     }
 
     .block-guide-drawer {
@@ -359,95 +452,80 @@
       border-left: 3px solid var(--signal-orange);
       border-radius: var(--radius-md);
       padding: 12px 14px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       color: var(--text-secondary);
+      flex-direction: column;
+      gap: 8px;
     }
 
     .block-guide-drawer.open {
-      display: block;
+      display: flex;
     }
 
     .block-guide-drawer ul {
-      margin-top: 8px;
-      padding-left: 16px;
+      padding-left: 18px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .breath-bar-panel {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 8px;
       padding-top: 12px;
       border-top: 1px solid var(--border-hairline);
     }
 
-    .breath-rule-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--text-secondary);
+    @media (min-width: 680px) {
+      .breath-bar-panel {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
     }
 
-    /* Selettore Segmented Control per Respiri */
     .m3-chips-group {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 4px;
-      background: var(--bg-canvas);
-      padding: 3px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-hairline);
-    }
-
-    .m3-chip {
-      min-height: 36px;
-      padding: 0 12px;
-      border-radius: 6px;
-      background: transparent;
-      border: 1px solid transparent;
-      color: var(--text-secondary);
-      font-size: 0.8rem;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
     }
 
+    .m3-chip {
+      min-height: 38px;
+      padding: 6px 6px;
+      border-radius: var(--radius-md);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.2;
+    }
+
     .m3-chip:hover:not(.selected) {
+      border-color: var(--border-strong);
       color: var(--text-primary);
     }
 
     .m3-chip.selected {
       background: var(--bg-keycap);
-      border-color: var(--border-strong);
-      box-shadow: inset 0 1px 0 var(--bevel-light);
+      border-color: var(--signal-orange);
       color: var(--text-primary);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
     }
 
-    .m3-chip.selected::before {
-      content: "";
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--signal-orange);
-    }
-
-    /* Griglia Moduli Torso & Limbs */
     .seq-cards-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
+      gap: 14px;
     }
 
-    @media (min-width: 780px) {
+    @media (min-width: 720px) {
       .seq-cards-grid {
         grid-template-columns: 1fr 1fr;
+        gap: 16px;
       }
     }
 
@@ -787,7 +865,7 @@
       85%, 100% { transform: translate(-13px, 2px); }
     }
 
-    /* 4. Torsione con apertura alta (Rotazione toracica 2 fasi) */
+    /* 4. Torsione del filo con apertura alta (Rotazione toracica 2 fasi) */
     .svg-mode-demo .anim-thread-high-r {
       animation: threadHighR 4.6s ease-in-out infinite alternate;
     }
@@ -3078,6 +3156,19 @@
           }
         });
 
+        // Aggiorna eventuali salvataggi locali col vecchio nome esercizio su tutti i blocchi
+        Object.values(merged).forEach((blk) => {
+          ["torso", "limbs"].forEach((dayKey) => {
+            if (Array.isArray(blk?.[dayKey]?.poses)) {
+              blk[dayKey].poses.forEach((p) => {
+                if (p.name === "Torsione del filo con apertura alta") {
+                  p.name = "Torsione con apertura alta";
+                }
+              });
+            }
+          });
+        });
+
         return merged;
       } catch (e) {
         return defaults;
@@ -3340,13 +3431,14 @@
         prefs.activeBlockId = blockIds[0] || "base";
       }
 
+      tabsContainer.classList.toggle("is-scrollable", blockIds.length > 3);
       tabsContainer.innerHTML = blockIds
         .map((id) => {
           const b = blocksData[id];
           const isActive = id === prefs.activeBlockId;
           return `
             <button class="block-tab-btn ${isActive ? "active" : ""}" role="tab" aria-selected="${isActive}" onclick="selectHomeBlock('${escapeHtml(id)}')">
-              <span>${escapeHtml(b.tabLabel)}</span>
+              <span class="block-tab-main"><span class="block-tab-label-text">${escapeHtml(b.tabLabel)}</span></span>
               <span class="block-tab-tag">${escapeHtml(b.tag || "Custom")}</span>
             </button>
           `;
