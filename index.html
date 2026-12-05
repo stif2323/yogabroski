@@ -10,63 +10,65 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     /* ==========================================================================
-       MATERIAL DESIGN 3 (MATERIAL YOU) — DARK AAA HIGH CONTRAST DESIGN SYSTEM
+       MATERIAL DESIGN 3 • DARK PALETTE AAA & DESIGN TOKENS
        ========================================================================== */
     :root {
-      /* Surfaces */
       --md-surface: #111413;
+      --md-surface-container-low: #171B19;
       --md-surface-container: #1C211F;
-      --md-surface-container-high: #252B28;
-      --md-surface-container-highest: #2F3633;
+      --md-surface-container-high: #242A27;
+      --md-surface-container-highest: #2E3632;
+
+      --md-on-surface: #F1F5F3;
+      --md-on-surface-variant: #B8C4BE;
       --md-outline: #38413D;
       --md-outline-strong: #53605A;
 
-      /* Text AAA Contrast */
-      --md-on-surface: #F1F5F3;
-      --md-on-surface-variant: #B8C4BE;
-
-      /* Semantic Accents: Torso (Sage/Mint), Limbs (Warm Amber), Progression (Soft Lavender) */
+      /* Accento Torso (Verde Salvia / Menta) */
       --torso-accent: #7CD6B3;
-      --torso-on-accent: #003828;
-      --torso-container: #17382C;
-      --torso-on-container: #B7F3D8;
+      --torso-on-accent: #003827;
+      --torso-container: #143B2E;
+      --torso-on-container: #A4F2D1;
       --torso-glow: rgba(124, 214, 179, 0.24);
 
+      /* Accento Limbs (Ambra Calda) */
       --limbs-accent: #E6C285;
-      --limbs-on-accent: #412D00;
-      --limbs-container: #3B2E16;
-      --limbs-on-container: #FFDEA6;
+      --limbs-on-accent: #3F2E08;
+      --limbs-container: #423314;
+      --limbs-on-container: #FFE0AA;
       --limbs-glow: rgba(230, 194, 133, 0.24);
 
-      --lavender-accent: #C4B5FD;
-      --lavender-container: #2B2444;
-      --lavender-on-container: #E9E2FF;
+      /* Accento Lavanda / Transizioni */
+      --lavender-accent: #C7BFFF;
+      --lavender-container: #312B59;
+      --lavender-on-container: #E5DEFF;
 
-      --danger-accent: #FFB4AB;
-      --danger-container: #690005;
-      --danger-on-container: #FFDAD6;
+      /* Stati Errore / Pericolo */
+      --danger-container: #4D1F24;
+      --danger-on-container: #FFDAD9;
+      --danger-border: #8C3B43;
 
-      /* Active Player Dynamic Tokens */
+      /* Accento Dinamico del Player */
       --accent: var(--torso-accent);
       --on-accent: var(--torso-on-accent);
       --accent-container: var(--torso-container);
       --on-accent-container: var(--torso-on-container);
       --accent-glow: var(--torso-glow);
 
-      /* Shape & Typography */
-      --radius-xl: 24px;
+      /* Raggi & Ombre */
+      --radius-md: 12px;
       --radius-lg: 18px;
-      --radius-md: 14px;
+      --radius-xl: 26px;
       --radius-pill: 9999px;
 
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-
-      --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.28);
-      --shadow-2: 0 10px 28px rgba(0, 0, 0, 0.42);
+      --shadow-1: 0 4px 14px rgba(0, 0, 0, 0.32);
+      --shadow-2: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
 
-    * {
+    /* ==========================================================================
+       RESET & TIPOGRAFIA AD ALTA LEGGIBILITÀ
+       ========================================================================== */
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -77,42 +79,18 @@
       min-height: 100%;
       background-color: var(--md-surface);
       color: var(--md-on-surface);
-      font-family: var(--font-sans);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 16px;
-      line-height: 1.55;
+      line-height: 1.5;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
-    .app-shell {
-      width: 100%;
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 14px 16px 48px;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
+    .mono-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
     }
 
-    .view {
-      display: none;
-      flex-direction: column;
-      gap: 18px;
-      animation: m3FadeSlide 0.24s cubic-bezier(0.2, 0, 0, 1);
-    }
-
-    .view.active {
-      display: flex;
-    }
-
-    @keyframes m3FadeSlide {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ==========================================================================
-       MATERIAL RIPPLE & BUTTONS
-       ========================================================================== */
     button {
       font-family: inherit;
       cursor: pointer;
@@ -121,59 +99,86 @@
       color: inherit;
       position: relative;
       overflow: hidden;
-      transition: transform 0.14s cubic-bezier(0.2, 0, 0, 1),
-                  background-color 0.2s ease,
-                  border-color 0.2s ease,
-                  box-shadow 0.2s ease;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.14s ease, opacity 0.18s ease;
     }
 
-    button:active {
-      transform: scale(0.98);
+    button:active:not(:disabled) {
+      transform: scale(0.985);
     }
 
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Ripple Material Design */
     .m3-ripple {
       position: absolute;
       border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
       transform: scale(0);
-      background: rgba(255, 255, 255, 0.22);
-      animation: m3RippleAnim 0.55s cubic-bezier(0.2, 0, 0, 1);
+      animation: rippleAnim 0.55s cubic-bezier(0.2, 0, 0, 1);
       pointer-events: none;
     }
 
-    @keyframes m3RippleAnim {
-      to { transform: scale(3.4); opacity: 0; }
-    }
-
-    .mono-num {
-      font-family: var(--font-mono);
-      font-variant-numeric: tabular-nums;
+    @keyframes rippleAnim {
+      to {
+        transform: scale(2.6);
+        opacity: 0;
+      }
     }
 
     /* ==========================================================================
-       TOP APP BAR
+       LAYOUT GENERALE & VISTE
+       ========================================================================== */
+    .app-shell {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 16px 40px;
+      min-height: 100vh;
+    }
+
+    .view {
+      display: none;
+      flex-direction: column;
+      gap: 18px;
+      animation: viewFadeIn 0.24s cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .view.active {
+      display: flex;
+    }
+
+    @keyframes viewFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       COMPONENTI RIUTILIZZABILI (PILLS, CHIPS, APP BAR)
        ========================================================================== */
     .top-app-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 4px 0;
-      flex-wrap: wrap;
+      gap: 12px;
+      padding: 4px 0 6px;
     }
 
-    .brand-group {
+    .brand-block {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
     }
 
-    .brand-icon {
-      width: 42px;
-      height: 42px;
+    .brand-icon-box {
+      width: 44px;
+      height: 44px;
       border-radius: 14px;
       background: var(--torso-container);
+      border: 1px solid var(--torso-accent);
       color: var(--torso-accent);
-      border: 1px solid var(--md-outline);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -181,62 +186,108 @@
     }
 
     .brand-title {
-      font-size: 1.05rem;
+      font-size: 1.2rem;
       font-weight: 800;
-      letter-spacing: -0.015em;
-      color: var(--md-on-surface);
+      letter-spacing: -0.02em;
       line-height: 1.2;
+      color: var(--md-on-surface);
     }
 
-    .brand-sub {
-      font-size: 0.78rem;
+    .brand-subtitle {
+      font-size: 0.8rem;
       font-weight: 600;
       color: var(--md-on-surface-variant);
-    }
-
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-left: auto;
-      flex-wrap: wrap;
     }
 
     .pill-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      min-height: 40px;
-      padding: 0 14px;
+      gap: 8px;
+      min-height: 42px;
+      padding: 0 16px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
       color: var(--md-on-surface);
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       font-weight: 700;
     }
 
-    .pill-btn:hover {
+    .pill-btn:hover:not(:disabled) {
       background: var(--md-surface-container-highest);
+      border-color: var(--md-outline-strong);
     }
 
     .pill-btn.tonal-mint {
       background: var(--torso-container);
+      border-color: var(--torso-accent);
       color: var(--torso-on-container);
-      border-color: rgba(124, 214, 179, 0.35);
     }
 
     .pill-btn.tonal-lavender {
       background: var(--lavender-container);
+      border-color: var(--lavender-accent);
       color: var(--lavender-on-container);
-      border-color: rgba(196, 181, 253, 0.35);
+    }
+
+    .section-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--md-on-surface-variant);
     }
 
     /* ==========================================================================
-       BLOCK SELECTOR BAR (SEGMENTED TABS + MANAGE BUTTON)
+       VIEW 1: HOME PAGE (BLOCCHI, CHIPS RESPIRI, CARD SEQUENZE)
        ========================================================================== */
-    .block-selector-card {
+    .block-tabs-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .block-tabs-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .block-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--md-surface-container);
+      border: 1px solid var(--md-outline);
+      color: var(--md-on-surface-variant);
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .block-tab-btn.active {
+      background: var(--torso-container);
+      border-color: var(--torso-accent);
+      color: var(--torso-on-container);
+      box-shadow: 0 4px 14px rgba(124, 214, 179, 0.16);
+    }
+
+    .block-tab-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.08);
+      color: inherit;
+    }
+
+    /* Banner Informativo Blocco + Regola Respiro */
+    .block-overview-card {
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
       border-radius: var(--radius-xl);
@@ -247,79 +298,7 @@
       box-shadow: var(--shadow-1);
     }
 
-    .block-selector-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .section-eyebrow {
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--md-on-surface-variant);
-    }
-
-    .block-tabs-scroll {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      scrollbar-width: thin;
-      scrollbar-color: var(--md-outline) transparent;
-    }
-
-    .block-tab-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.9rem;
-      font-weight: 700;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .block-tab-btn:hover {
-      background: var(--md-surface-container-highest);
-      color: var(--md-on-surface);
-    }
-
-    .block-tab-btn.active {
-      background: var(--lavender-container);
-      border-color: var(--lavender-accent);
-      color: var(--lavender-on-container);
-    }
-
-    .block-tab-tag {
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.09);
-      text-transform: uppercase;
-    }
-
-    /* Block Banner & Expandable Guide */
-    .block-info-banner {
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .block-info-head {
+    .block-overview-head {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
@@ -327,63 +306,28 @@
       flex-wrap: wrap;
     }
 
-    .block-info-title {
-      font-size: 1.08rem;
+    .block-title-main {
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--md-on-surface);
+      line-height: 1.25;
     }
 
-    .block-info-sub {
+    .block-subtitle-main {
       font-size: 0.9rem;
       color: var(--md-on-surface-variant);
-      margin-top: 2px;
-    }
-
-    .rhythm-pills-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-
-    .rhythm-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface);
-      border: 1px solid var(--md-outline);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--md-on-surface);
-    }
-
-    .rhythm-badge strong {
-      color: var(--torso-accent);
-    }
-
-    .guide-toggle-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      background: rgba(196, 181, 253, 0.12);
-      border: 1px solid rgba(196, 181, 253, 0.35);
-      color: var(--lavender-accent);
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-left: auto;
+      margin-top: 4px;
     }
 
     .block-guide-drawer {
       display: none;
-      padding-top: 10px;
-      border-top: 1px solid var(--md-outline);
+      background: var(--md-surface-container-high);
+      border: 1px solid var(--md-outline);
+      border-left: 4px solid var(--lavender-accent);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
       font-size: 0.9rem;
       color: var(--md-on-surface-variant);
-      line-height: 1.55;
     }
 
     .block-guide-drawer.open {
@@ -391,56 +335,69 @@
     }
 
     .block-guide-drawer ul {
+      margin-top: 8px;
       padding-left: 18px;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      margin-top: 6px;
     }
 
-    /* Filter Chips Respiri */
-    .breath-chips-row {
+    .breath-bar-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px solid var(--md-outline);
+    }
+
+    .breath-rule-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--md-on-surface-variant);
+    }
+
+    .m3-chips-group {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
 
     .m3-chip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      min-height: 42px;
-      padding: 7px 15px;
+      min-height: 40px;
+      padding: 0 14px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
       color: var(--md-on-surface-variant);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
     .m3-chip.selected {
-      background: var(--torso-container);
-      border-color: var(--torso-accent);
-      color: var(--torso-on-container);
+      background: var(--lavender-container);
+      border-color: var(--lavender-accent);
+      color: var(--lavender-on-container);
     }
 
-    .m3-chip .chk {
-      display: none;
-    }
-
-    .m3-chip.selected .chk {
-      display: inline-flex;
-    }
-
-    /* ==========================================================================
-       SEQUENCE CARDS (TORSO & LIMBS)
-       ========================================================================== */
+    /* Grid Card Torso & Limbs */
     .seq-cards-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 780px) {
+      .seq-cards-grid {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     .seq-card {
@@ -450,25 +407,31 @@
       padding: 20px;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 16px;
       box-shadow: var(--shadow-1);
+    }
+
+    .seq-card.torso {
+      border-top: 4px solid var(--torso-accent);
+    }
+
+    .seq-card.limbs {
+      border-top: 4px solid var(--limbs-accent);
     }
 
     .seq-card-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .day-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 14px;
+      padding: 5px 12px;
       border-radius: var(--radius-pill);
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -477,13 +440,11 @@
     .seq-card.torso .day-pill {
       background: var(--torso-container);
       color: var(--torso-on-container);
-      border: 1px solid rgba(124, 214, 179, 0.35);
     }
 
     .seq-card.limbs .day-pill {
       background: var(--limbs-container);
       color: var(--limbs-on-container);
-      border: 1px solid rgba(230, 194, 133, 0.35);
     }
 
     .seq-top-right {
@@ -493,48 +454,48 @@
     }
 
     .dur-badge {
-      padding: 6px 13px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 700;
-      color: var(--md-on-surface);
+      color: var(--md-on-surface-variant);
+      background: var(--md-surface-container-high);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--md-outline);
     }
 
     .btn-edit-day {
-      min-height: 36px;
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.8rem;
-      font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 5px;
+      min-height: 34px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      background: var(--md-surface-container-high);
+      border: 1px solid var(--md-outline);
+      color: var(--md-on-surface);
+      font-size: 0.78rem;
+      font-weight: 700;
     }
 
     .btn-edit-day:hover {
-      color: var(--md-on-surface);
       border-color: var(--md-outline-strong);
+      background: var(--md-surface-container-highest);
     }
 
     .seq-card-title {
-      font-size: 1.32rem;
+      font-size: 1.24rem;
       font-weight: 800;
       color: var(--md-on-surface);
-      letter-spacing: -0.015em;
+      line-height: 1.25;
     }
 
     .seq-card-focus {
-      font-size: 0.94rem;
+      font-size: 0.9rem;
       color: var(--md-on-surface-variant);
-      margin-top: 3px;
+      margin-top: 4px;
     }
 
-    /* Expandable Pose Preview List */
+    /* Lista Posizioni Espandibili nella Card */
     .pose-preview-list {
       display: flex;
       flex-direction: column;
@@ -542,9 +503,9 @@
     }
 
     .pose-preview-item {
-      background: var(--md-surface-container-high);
+      background: var(--md-surface-container-low);
       border: 1px solid var(--md-outline);
-      border-radius: var(--radius-md);
+      border-radius: var(--radius-lg);
       overflow: hidden;
     }
 
@@ -558,18 +519,22 @@
       text-align: left;
     }
 
+    .pose-preview-header:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
     .pose-preview-left {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       min-width: 0;
     }
 
     .pose-idx-badge {
       width: 28px;
       height: 28px;
-      border-radius: var(--radius-pill);
-      display: inline-flex;
+      border-radius: 50%;
+      display: flex;
       align-items: center;
       justify-content: center;
       font-size: 0.82rem;
@@ -594,13 +559,14 @@
     }
 
     .pose-preview-title {
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: var(--md-on-surface);
+      line-height: 1.3;
     }
 
     .pose-preview-sanskrit {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-style: italic;
       color: var(--md-on-surface-variant);
     }
@@ -608,19 +574,18 @@
     .pose-preview-right {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-shrink: 0;
     }
 
     .side-pill {
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: var(--radius-pill);
-      background: var(--md-surface);
-      border: 1px solid var(--md-outline);
+      background: var(--md-surface-container-high);
       color: var(--md-on-surface-variant);
-      white-space: nowrap;
+      border: 1px solid var(--md-outline);
     }
 
     .chevron-icon {
@@ -634,12 +599,14 @@
 
     .pose-preview-details {
       display: none;
-      padding: 12px 14px 14px;
+      padding: 0 14px 14px;
       border-top: 1px solid var(--md-outline);
-      background: rgba(17, 20, 19, 0.55);
+      margin-top: 2px;
+      padding-top: 10px;
       flex-direction: column;
       gap: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+      color: var(--md-on-surface-variant);
     }
 
     .pose-preview-item.expanded .pose-preview-details {
@@ -648,11 +615,6 @@
 
     .detail-row strong {
       color: var(--md-on-surface);
-      font-weight: 700;
-    }
-
-    .detail-row span {
-      color: var(--md-on-surface-variant);
     }
 
     .detail-row.tip-highlight strong {
@@ -662,11 +624,10 @@
     .btn-start-seq {
       width: 100%;
       min-height: 54px;
-      padding: 12px 24px;
       border-radius: var(--radius-pill);
-      font-size: 1.02rem;
+      font-size: 0.96rem;
       font-weight: 800;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -684,78 +645,92 @@
       color: var(--limbs-on-accent);
     }
 
-    .btn-start-seq:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
-
-    .history-bar {
-      text-align: center;
-      font-size: 0.84rem;
-      color: var(--md-on-surface-variant);
-      padding: 4px 0;
-    }
-
-    /* ==========================================================================
-       VIEW 2: SEQUENCE MANAGER (GESTIONE SEQUENZE COMPLETA)
-       ========================================================================== */
-    .manager-header {
+    .home-footer-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
+      background: var(--md-surface-container);
+      border: 1px solid var(--md-outline);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
     }
 
-    .manager-title {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--md-on-surface);
+    .history-status-text {
+      font-size: 0.86rem;
+      color: var(--md-on-surface-variant);
     }
 
-    .manager-card {
+    .history-status-text strong {
+      color: var(--torso-accent);
+    }
+
+    /* ==========================================================================
+       VIEW 2: GESTORE SEQUENZE (SEQUENCE MANAGER CRUD)
+       ========================================================================== */
+    .manager-panel {
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
       border-radius: var(--radius-xl);
       padding: 18px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
-    .manager-toolbar {
+    .m3-select, .m3-input, .m3-textarea {
+      width: 100%;
+      background: var(--md-surface-container-high);
+      border: 1px solid var(--md-outline);
+      border-radius: var(--radius-md);
+      color: var(--md-on-surface);
+      font-family: inherit;
+      font-size: 0.94rem;
+      padding: 12px 14px;
+      outline: none;
+    }
+
+    .m3-select:focus, .m3-input:focus, .m3-textarea:focus {
+      border-color: var(--lavender-accent);
+    }
+
+    .m3-textarea {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .mgr-actions-wrap {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      align-items: center;
-      justify-content: space-between;
     }
 
     .day-switch-tabs {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      background: var(--md-surface);
-      padding: 5px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--md-outline);
     }
 
     .day-switch-btn {
-      min-height: 42px;
+      min-height: 46px;
       border-radius: var(--radius-pill);
-      font-size: 0.9rem;
+      background: var(--md-surface-container-high);
+      border: 1px solid var(--md-outline);
       font-weight: 800;
+      font-size: 0.9rem;
       color: var(--md-on-surface-variant);
     }
 
     .day-switch-btn.active.torso {
       background: var(--torso-container);
+      border-color: var(--torso-accent);
       color: var(--torso-on-container);
     }
 
     .day-switch-btn.active.limbs {
       background: var(--limbs-container);
+      border-color: var(--limbs-accent);
       color: var(--limbs-on-container);
     }
 
@@ -766,24 +741,22 @@
     }
 
     .editor-pose-card {
-      background: var(--md-surface-container-high);
+      background: var(--md-surface-container-low);
       border: 1px solid var(--md-outline);
       border-radius: var(--radius-lg);
       padding: 14px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      transition: opacity 0.2s ease;
     }
 
     .editor-pose-card.disabled-pose {
       opacity: 0.52;
-      border-style: dashed;
     }
 
     .editor-pose-top {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
       flex-wrap: wrap;
@@ -793,121 +766,57 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      flex: 1;
-      min-width: 200px;
     }
 
     .editor-controls-row {
       display: flex;
-      align-items: center;
-      gap: 6px;
       flex-wrap: wrap;
+      gap: 6px;
     }
 
     .icon-sq-btn {
-      min-width: 38px;
-      height: 38px;
+      min-height: 34px;
       padding: 0 10px;
-      border-radius: 12px;
-      background: var(--md-surface);
+      border-radius: var(--radius-md);
+      background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
-      color: var(--md-on-surface);
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-    }
-
-    .icon-sq-btn:hover:not(:disabled) {
-      background: var(--md-surface-container-highest);
-    }
-
-    .icon-sq-btn:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
-    }
-
-    .icon-sq-btn.danger {
-      color: var(--danger-accent);
-      border-color: rgba(255, 180, 171, 0.3);
+      color: var(--md-on-surface);
     }
 
     .icon-sq-btn.active-toggle {
       background: var(--torso-container);
-      color: var(--torso-on-container);
       border-color: var(--torso-accent);
+      color: var(--torso-on-container);
     }
 
-    /* Inline Form inside Manager (Edit Pose / Library / Custom Pose) */
-    .m3-form-panel {
-      background: var(--md-surface);
+    .icon-sq-btn.danger {
+      background: var(--danger-container);
+      border-color: var(--danger-border);
+      color: var(--danger-on-container);
+    }
+
+    .sub-drawer-panel {
+      display: none;
+      background: var(--md-surface-container-high);
       border: 1px solid var(--lavender-accent);
       border-radius: var(--radius-lg);
       padding: 16px;
-      display: none;
       flex-direction: column;
       gap: 12px;
     }
 
-    .m3-form-panel.open {
+    .sub-drawer-panel.open {
       display: flex;
     }
 
-    .form-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    @media (min-width: 560px) {
-      .form-grid-2 {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .field-label {
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
-    }
-
-    .m3-input, .m3-select, .m3-textarea {
-      width: 100%;
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-radius: 12px;
-      padding: 10px 12px;
-      color: var(--md-on-surface);
-      font-family: var(--font-sans);
-      font-size: 0.94rem;
-    }
-
-    .m3-textarea {
-      min-height: 76px;
-      resize: vertical;
-      line-height: 1.45;
-    }
-
-    .m3-input:focus, .m3-select:focus, .m3-textarea:focus {
-      outline: none;
-      border-color: var(--lavender-accent);
-    }
-
-    .library-list {
+    .library-scroll-list {
+      max-height: 300px;
+      overflow-y: auto;
       display: flex;
       flex-direction: column;
       gap: 8px;
-      max-height: 300px;
-      overflow-y: auto;
-      padding-right: 4px;
     }
 
     .library-item {
@@ -915,15 +824,51 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: var(--md-surface-container-high);
+      background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--md-on-surface-variant);
+      margin-bottom: 4px;
     }
 
     /* ==========================================================================
-       VIEW 3: PLAYER GUIDATO IN PALESTRA
+       VIEW 3: PLAYER GUIDATO IN PALESTRA (CONTROLLI STICKY IN ALTO)
        ========================================================================== */
+    .player-sticky-dock {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(17, 20, 19, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      margin: -14px -16px 0;
+      padding: 12px 16px 14px;
+      border-bottom: 1px solid var(--md-outline);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
     .player-top-bar {
       display: flex;
       align-items: center;
@@ -932,15 +877,16 @@
     }
 
     .player-seq-tag {
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--accent);
+      line-height: 1.25;
     }
 
     .player-rem-time {
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       color: var(--md-on-surface-variant);
       margin-top: 2px;
     }
@@ -949,13 +895,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 12px;
+      padding: 5px 10px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 700;
       color: var(--md-on-surface-variant);
+      white-space: nowrap;
     }
 
     .wake-dot {
@@ -973,14 +920,14 @@
     .stepper-wrap {
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 5px;
     }
 
     .stepper-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.86rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--md-on-surface-variant);
     }
@@ -993,7 +940,7 @@
 
     .stepper-seg {
       flex: 1;
-      height: 8px;
+      height: 6px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container-high);
       overflow: hidden;
@@ -1013,6 +960,123 @@
       width: 0%;
       background: var(--accent);
       transition: width 0.25s linear;
+    }
+
+    .player-controls-bar {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .m3-ctrl-btn {
+      min-height: 52px;
+      padding: 8px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--md-surface-container-high);
+      border: 1px solid var(--md-outline);
+      color: var(--md-on-surface);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .m3-ctrl-btn:hover {
+      background: var(--md-surface-container-highest);
+    }
+
+    .m3-ctrl-btn.primary {
+      background: var(--accent);
+      color: var(--on-accent);
+      border-color: var(--accent);
+      font-size: 0.98rem;
+      font-weight: 800;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+
+    .player-secondary-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .m3-sub-pill {
+      min-height: 40px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--md-surface-container);
+      border: 1px solid var(--md-outline);
+      color: var(--md-on-surface-variant);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .m3-sub-pill.active-state {
+      background: var(--accent-container);
+      border-color: var(--accent);
+      color: var(--on-accent-container);
+    }
+
+    /* Banner Transizione 8s subito sotto i controlli superiori */
+    .transition-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--lavender-container);
+      border: 1px solid var(--lavender-accent);
+      color: var(--lavender-on-container);
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-1);
+    }
+
+    .transition-banner.visible {
+      display: flex;
+    }
+
+    .transition-banner-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .transition-banner-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .transition-banner-sub {
+      font-size: 0.86rem;
+      opacity: 0.92;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .btn-skip-wait {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--lavender-accent);
+      color: #1D1536;
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
     }
 
     .player-stage-card {
@@ -1198,24 +1262,6 @@
       border-radius: var(--radius-pill);
     }
 
-    .btn-skip-wait {
-      display: none;
-      align-items: center;
-      gap: 6px;
-      min-height: 38px;
-      padding: 6px 15px;
-      border-radius: var(--radius-pill);
-      background: var(--lavender-container);
-      color: var(--lavender-on-container);
-      border: 1px solid var(--lavender-accent);
-      font-size: 0.85rem;
-      font-weight: 700;
-    }
-
-    .btn-skip-wait.visible {
-      display: inline-flex;
-    }
-
     .posture-cards-pair {
       width: 100%;
       display: flex;
@@ -1257,64 +1303,6 @@
 
     .instruction-box.tip-variant .instruction-box-text {
       color: var(--md-on-surface-variant);
-    }
-
-    .player-controls-bar {
-      display: grid;
-      grid-template-columns: 1fr 1.45fr 1fr;
-      gap: 10px;
-      width: 100%;
-    }
-
-    .m3-ctrl-btn {
-      min-height: 54px;
-      padding: 8px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface);
-      font-size: 0.9rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .m3-ctrl-btn.primary {
-      background: var(--accent);
-      color: var(--on-accent);
-      border-color: var(--accent);
-      font-size: 0.98rem;
-      font-weight: 800;
-    }
-
-    .player-secondary-bar {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      width: 100%;
-    }
-
-    .m3-sub-pill {
-      min-height: 46px;
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.86rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .m3-sub-pill.active-state {
-      background: var(--accent-container);
-      border-color: var(--accent);
-      color: var(--on-accent-container);
     }
 
     /* ==========================================================================
@@ -1446,222 +1434,193 @@
 <body>
   <div class="app-shell">
     <!-- ======================================================================
-         VISTA 1: HOME PAGE ULTRA-LEGGIBILE & SELETTORE BLOCCHI
+         VISTA 1: HOME PAGE (SELEZIONE BLOCCHI, RESPIRI & SEQUENZE)
          ====================================================================== -->
-    <main id="view-home" class="view active">
+    <section id="view-home" class="view active">
       <header class="top-app-bar">
-        <div class="brand-group">
-          <div class="brand-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <div class="brand-block">
+          <div class="brand-icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="5" r="2.2"/>
-              <path d="M5 19c2.5-3 4.5-4 7-4s4.5 1 7 4"/>
-              <path d="M8 12l4-2 4 2"/>
-              <path d="M12 10v5"/>
+              <path d="M5 19c2.5-3 4.5-4.5 7-4.5s4.5 1.5 7 4.5"/>
+              <path d="M8 11.5c1.5-1.5 3-2 4-2s2.5.5 4 2"/>
             </svg>
           </div>
           <div>
-            <div class="brand-title">Hatha Recovery Pro</div>
-            <div class="brand-sub">Torso Limbs V2 • Post-Workout</div>
+            <h1 class="brand-title">Hatha Recovery Pro</h1>
+            <p class="brand-subtitle">Defaticamento Post-Pesi • Torso Limbs V2</p>
           </div>
         </div>
 
-        <div class="top-actions">
-          <button id="btn-audio-cycle" class="pill-btn" title="Cambia modalità audio (Voce + Campana / Solo Campana / Muto)">
-            <svg id="audio-cycle-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
-              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
-            </svg>
-            <span id="audio-cycle-label">Voce + Campana</span>
-          </button>
-        </div>
+        <button class="pill-btn" id="btn-audio-cycle" title="Cambia modalità guida audio">
+          <svg id="audio-cycle-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+          <span id="audio-cycle-label">Voce + Campana</span>
+        </button>
       </header>
 
-      <!-- Selettore Blocchi + Gestione Sequenze -->
-      <section class="block-selector-card">
-        <div class="block-selector-top">
-          <span class="section-eyebrow">1. Scegli Blocco Allenamento</span>
-          <button class="pill-btn tonal-lavender" onclick="openManager()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/>
-              <line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/>
-              <line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>
-              <line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
-            </svg>
-            <span>Gestisci Sequenze</span>
+      <!-- Tabs Blocchi Allenamento -->
+      <div>
+        <div class="section-eyebrow" style="margin-bottom: 8px;">Seleziona Blocco di Progressione</div>
+        <div class="block-tabs-row" id="block-tabs-container" role="tablist" aria-label="Blocchi di defaticamento"></div>
+      </div>
+
+      <!-- Riepilogo Blocco & Configurazione Respiri -->
+      <div class="block-overview-card">
+        <div class="block-overview-head">
+          <div style="flex: 1; min-width: 220px;">
+            <h2 class="block-title-main" id="active-block-title">Blocco Base — Defaticamento Essenziale</h2>
+            <p class="block-subtitle-main" id="active-block-subtitle">Decompressione articolare e rilassamento del sistema nervoso subito dopo i pesi.</p>
+          </div>
+          <button class="pill-btn tonal-lavender" style="min-height: 38px; padding: 0 14px;" onclick="toggleBlockGuide()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <span>Linee Guida &amp; Tips</span>
           </button>
         </div>
 
-        <!-- Tabs Blocchi -->
-        <div class="block-tabs-scroll" id="block-tabs-container" role="tablist" aria-label="Blocchi Hatha Yoga"></div>
+        <div class="block-guide-drawer" id="block-guide-drawer"></div>
 
-        <!-- Banner Descrittivo Blocco Attivo -->
-        <div class="block-info-banner">
-          <div class="block-info-head">
-            <div>
-              <div class="block-info-title" id="active-block-title">Blocco Base — Defaticamento Essenziale</div>
-              <div class="block-info-sub" id="active-block-subtitle">Decompressione rapida e rilassamento del sistema nervoso a fine seduta.</div>
-            </div>
+        <div class="breath-bar-panel">
+          <div class="breath-rule-badge">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--torso-accent)" stroke-width="2.2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+            <span>Ritmo: <strong style="color: var(--md-on-surface);">4s Inspiro / 6s Espiro</strong></span>
           </div>
 
-          <div class="rhythm-pills-row">
-            <span class="rhythm-badge"><strong>4s</strong> Inspiro (naso)</span>
-            <span class="rhythm-badge"><strong>6s</strong> Espiro lento</span>
-            <span class="rhythm-badge"><strong>8s</strong> Transizioni</span>
-            <button class="guide-toggle-btn" id="btn-toggle-block-guide" onclick="toggleBlockGuide()">
-              <span>Guida &amp; Tips del Blocco</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-          </div>
-
-          <div class="block-guide-drawer" id="block-guide-drawer"></div>
-        </div>
-
-        <!-- Material Filter Chips Respiri -->
-        <div>
-          <div class="section-eyebrow" style="margin-bottom: 8px;">2. Durata per Posizione / Lato</div>
-          <div class="breath-chips-row" id="breath-chips-group" role="radiogroup" aria-label="Respiri per posizione">
-            <button class="m3-chip" data-val="6" role="radio" aria-checked="false">
-              <span class="chk"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>6 respiri (Rapido)</span>
-            </button>
-            <button class="m3-chip selected" data-val="7" role="radio" aria-checked="true">
-              <span class="chk"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>7 respiri (Consigliato)</span>
-            </button>
-            <button class="m3-chip" data-val="8" role="radio" aria-checked="false">
-              <span class="chk"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>8 respiri (Profondo)</span>
-            </button>
+          <div class="m3-chips-group" id="breath-chips-group" role="radiogroup" aria-label="Numero di respiri per posizione">
+            <button class="m3-chip" data-val="6" role="radio" aria-checked="false">6 respiri (Rapido)</button>
+            <button class="m3-chip selected" data-val="7" role="radio" aria-checked="true">7 respiri (Consigliato)</button>
+            <button class="m3-chip" data-val="8" role="radio" aria-checked="false">8 respiri (Profondo)</button>
           </div>
         </div>
-      </section>
+      </div>
 
-      <!-- Card Principali: Giorni Torso & Giorni Limbs -->
-      <section class="seq-cards-grid" id="home-seq-cards"></section>
+      <!-- Cards Giorni Torso & Limbs -->
+      <div class="seq-cards-grid" id="home-seq-cards"></div>
 
-      <div class="history-bar" id="history-bar">Pronto per il tuo primo defaticamento sul tappetino</div>
-    </main>
+      <!-- Footer Home con Gestione Sequenze & Storico -->
+      <footer class="home-footer-bar">
+        <div class="history-status-text" id="history-bar">Pronto per il tuo primo defaticamento sul tappetino</div>
+        <button class="pill-btn" onclick="openManager(prefs.activeBlockId, 'torso')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <span>Gestisci Sequenze</span>
+        </button>
+      </footer>
+    </section>
 
     <!-- ======================================================================
-         VISTA 2: GESTIONE SEQUENZE (EDITOR COMPLETO BLOCCHI & POSIZIONI)
+         VISTA 2: GESTORE SEQUENZE (PERSONALIZZAZIONE BLOCCHI & POSIZIONI)
          ====================================================================== -->
     <section id="view-manager" class="view">
-      <div class="manager-header">
+      <header class="top-app-bar">
         <div>
-          <span class="section-eyebrow">Editor Programma</span>
-          <h2 class="manager-title">Gestione Sequenze Hatha</h2>
+          <h2 class="brand-title">Gestione Sequenze</h2>
+          <p class="brand-subtitle">Riordina, modifica o crea routine personalizzate</p>
         </div>
         <button class="pill-btn tonal-mint" onclick="closeManager()">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
           <span>Fatto</span>
         </button>
-      </div>
+      </header>
 
-      <!-- Selezione Blocco da Modificare o Duplicazione -->
-      <div class="manager-card">
-        <div class="manager-toolbar">
-          <div class="field-group" style="flex: 1; min-width: 210px;">
-            <label class="field-label" for="mgr-block-select">Blocco selezionato</label>
-            <select id="mgr-block-select" class="m3-select" onchange="onManagerBlockChange(this.value)"></select>
-          </div>
-          <div style="display: flex; gap: 8px; flex-wrap: wrap; align-self: flex-end;">
-            <button class="pill-btn tonal-lavender" onclick="duplicateCurrentBlock()">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              <span>Duplica Blocco</span>
-            </button>
-            <button class="pill-btn" id="btn-rename-block" onclick="toggleRenameBlockPanel()">Rinomina</button>
-            <button class="pill-btn" id="btn-delete-block" style="color: var(--danger-accent);" onclick="deleteCustomBlock()">Elimina</button>
-            <button class="pill-btn" id="btn-reset-block" onclick="resetBuiltInBlock()">Ripristina Default</button>
-          </div>
+      <div class="manager-panel">
+        <div>
+          <label class="field-label" for="mgr-block-select">Blocco da modificare</label>
+          <select class="m3-select" id="mgr-block-select" onchange="onManagerBlockChange(this.value)"></select>
         </div>
 
-        <!-- Pannello Rinomina Blocco -->
-        <div class="m3-form-panel" id="panel-rename-block">
-          <div class="form-grid-2">
-            <div class="field-group">
-              <label class="field-label">Titolo Blocco</label>
-              <input type="text" id="inp-block-title" class="m3-input" placeholder="Es. Blocco Mobilità Sera">
-            </div>
-            <div class="field-group">
-              <label class="field-label">Sottotitolo / Obiettivo</label>
-              <input type="text" id="inp-block-sub" class="m3-input" placeholder="Descrizione breve">
-            </div>
+        <div class="mgr-actions-wrap">
+          <button class="pill-btn" style="min-height: 38px;" onclick="duplicateCurrentBlock()">+ Duplica Blocco</button>
+          <button class="pill-btn" style="min-height: 38px;" onclick="toggleRenameBlockPanel()">Rinomina Blocco</button>
+          <button class="pill-btn" id="btn-reset-block" style="min-height: 38px;" onclick="resetBuiltInBlock()">Ripristina Default</button>
+          <button class="pill-btn" id="btn-delete-block" style="min-height: 38px; background: var(--danger-container); color: var(--danger-on-container); border-color: var(--danger-border); display: none;" onclick="deleteCustomBlock()">Elimina Blocco</button>
+        </div>
+
+        <!-- Drawer Rinomina Blocco -->
+        <div class="sub-drawer-panel" id="panel-rename-block">
+          <strong style="font-size: 0.96rem;">Rinomina Blocco</strong>
+          <div>
+            <label class="field-label" for="inp-block-title">Nome Tab / Titolo Blocco</label>
+            <input class="m3-input" id="inp-block-title" type="text" placeholder="Es. Blocco Mobilità Mattina">
+          </div>
+          <div>
+            <label class="field-label" for="inp-block-sub">Descrizione breve</label>
+            <input class="m3-input" id="inp-block-sub" type="text" placeholder="Obiettivo del blocco">
           </div>
           <div style="display: flex; gap: 8px; justify-content: flex-end;">
-            <button class="pill-btn" onclick="toggleRenameBlockPanel(false)">Annulla</button>
-            <button class="pill-btn tonal-mint" onclick="saveBlockRename()">Salva Nome</button>
+            <button class="pill-btn" style="min-height: 38px;" onclick="toggleRenameBlockPanel(false)">Annulla</button>
+            <button class="pill-btn tonal-mint" style="min-height: 38px;" onclick="saveBlockRename()">Salva Nome</button>
           </div>
         </div>
 
-        <!-- Switch Giorni Torso vs Giorni Limbs -->
+        <!-- Selettore Giornata Torso / Limbs -->
         <div class="day-switch-tabs">
-          <button class="day-switch-btn active torso" id="mgr-tab-torso" onclick="switchManagerDay('torso')">
-            Giorni Torso (1 &amp; 3)
-          </button>
-          <button class="day-switch-btn" id="mgr-tab-limbs" onclick="switchManagerDay('limbs')">
-            Giorni Limbs (2 &amp; 4)
-          </button>
+          <button class="day-switch-btn active torso" id="mgr-tab-torso" onclick="switchManagerDay('torso')">Giorni Torso</button>
+          <button class="day-switch-btn" id="mgr-tab-limbs" onclick="switchManagerDay('limbs')">Giorni Limbs</button>
         </div>
+
+        <!-- Lista Posizioni Modificabili -->
+        <div class="editor-pose-list" id="mgr-pose-list"></div>
 
         <!-- Azioni Aggiunta Posizione -->
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <button class="pill-btn tonal-lavender" onclick="openLibraryPanel()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            <span>Aggiungi da Libreria (15 posizioni)</span>
-          </button>
-          <button class="pill-btn" onclick="openPoseForm(null)">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-            <span>Crea Posizione Personalizzata</span>
-          </button>
+        <div class="mgr-actions-wrap">
+          <button class="pill-btn tonal-lavender" onclick="openLibraryPanel()">+ Aggiungi da Libreria (15 Posizioni)</button>
+          <button class="pill-btn tonal-mint" onclick="openPoseForm(null)">+ Crea Posizione da Zero</button>
         </div>
 
-        <!-- Pannello Libreria Posizioni Predefinite -->
-        <div class="m3-form-panel" id="panel-library">
-          <div style="display: flex; justify-content: space-between; align-items: center;">
-            <strong style="color: var(--lavender-accent);">Libreria Completa Posizioni Hatha</strong>
-            <button class="pill-btn" style="min-height: 34px;" onclick="closeSubPanels()">Chiudi</button>
+        <!-- Drawer Libreria Posizioni -->
+        <div class="sub-drawer-panel" id="panel-library">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <strong>Libreria Posizioni Hatha</strong>
+            <button class="icon-sq-btn" onclick="closeSubPanels()">Chiudi</button>
           </div>
-          <div class="library-list" id="mgr-library-list"></div>
+          <div class="library-scroll-list" id="mgr-library-list"></div>
         </div>
 
-        <!-- Pannello Modifica / Creazione Singola Posizione -->
-        <div class="m3-form-panel" id="panel-pose-editor">
-          <strong style="color: var(--lavender-accent);" id="pose-form-heading">Modifica Posizione</strong>
+        <!-- Drawer Form Creazione / Modifica Posizione -->
+        <div class="sub-drawer-panel" id="panel-pose-editor">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <strong id="pose-form-heading">Nuova Posizione</strong>
+            <button class="icon-sq-btn" onclick="closeSubPanels()">Chiudi</button>
+          </div>
+
           <div class="form-grid-2">
-            <div class="field-group">
-              <label class="field-label">Nome Posizione *</label>
-              <input type="text" id="inp-pose-name" class="m3-input" placeholder="Es. Mezzo Piccione controllato">
+            <div>
+              <label class="field-label" for="inp-pose-name">Nome Posizione *</label>
+              <input class="m3-input" id="inp-pose-name" type="text" placeholder="Es. Mezzo Piccione">
             </div>
-            <div class="field-group">
-              <label class="field-label">Nome Yoga / Sanscrito</label>
-              <input type="text" id="inp-pose-sanskrit" class="m3-input" placeholder="Es. Ardha Kapotasana">
+            <div>
+              <label class="field-label" for="inp-pose-sanskrit">Nome Sanscrito (opzionale)</label>
+              <input class="m3-input" id="inp-pose-sanskrit" type="text" placeholder="Es. Ardha Kapotasana">
             </div>
           </div>
 
           <div class="form-grid-2">
-            <div class="field-group">
-              <label class="field-label">Lateralità</label>
-              <select id="inp-pose-bilateral" class="m3-select">
-                <option value="false">Simmetrica (1 serie centrale)</option>
-                <option value="true">Bilaterale (Destra &amp; Sinistra)</option>
+            <div>
+              <label class="field-label" for="inp-pose-bilateral">Lateralità</label>
+              <select class="m3-select" id="inp-pose-bilateral">
+                <option value="true">Bilaterale (Lato Destro &amp; Sinistro)</option>
+                <option value="false">Simmetrica (Unica esecuzione)</option>
               </select>
             </div>
-            <div class="field-group">
-              <label class="field-label">Illustrazione SVG</label>
-              <select id="inp-pose-svg" class="m3-select">
-                <option value="cat-cow">Gatto-Mucca / Colonna</option>
-                <option value="cobra">Cobra / Estensione toracica</option>
-                <option value="thread-needle">Infilare l'ago / Torsione spalle</option>
-                <option value="thread-needle-high">Torsione filo con apertura alta</option>
-                <option value="side-child">Bambino laterale</option>
-                <option value="extended-child">Bambino allungato polpastrelli</option>
-                <option value="supine-butterfly">Farfalla supina</option>
-                <option value="half-pigeon">Mezzo Piccione</option>
-                <option value="supine-twist">Torsione supina</option>
-                <option value="supine-twist-extended">Torsione supina gamba estesa</option>
+            <div>
+              <label class="field-label" for="inp-pose-svg">Illustrazione Visiva</label>
+              <select class="m3-select" id="inp-pose-svg">
+                <option value="cat-cow">Gatto-Mucca (Colonna)</option>
+                <option value="cobra">Cobra (Estensione Toracica)</option>
+                <option value="thread-needle">Infilare l'ago (Scapole)</option>
+                <option value="thread-needle-high">Torsione del filo con apertura alta</option>
+                <option value="side-child">Bambino laterale (Dorsali)</option>
+                <option value="extended-child">Bambino allungato su polpastrelli</option>
+                <option value="supine-butterfly">Farfalla supina (Adduttori)</option>
+                <option value="half-pigeon">Mezzo Piccione (Anca e Gluteo)</option>
+                <option value="supine-twist">Torsione supina (Lombare)</option>
+                <option value="supine-twist-extended">Torsione supina con gamba estesa</option>
                 <option value="broken-wing">Apertura pettorale prona</option>
                 <option value="broken-wing-lever">Apertura pettorale con leva</option>
-                <option value="uttanasana-clasp">Piegamento avanti mani intrecciate</option>
+                <option value="uttanasana-clasp">Piegamento mani intrecciate</option>
                 <option value="parivrtta-uttanasana">Torsione in piedi con apertura</option>
                 <option value="low-lunge">Affondo basso con apertura</option>
                 <option value="prasarita">Piegamento gambe divaricate</option>
@@ -1670,61 +1629,103 @@
             </div>
           </div>
 
-          <div class="field-group">
-            <label class="field-label">Esecuzione (istruzioni chiare per il tappetino) *</label>
-            <textarea id="inp-pose-exec" class="m3-textarea" placeholder="Descrivi come posizionarsi ed eseguire il movimento..."></textarea>
+          <div>
+            <label class="field-label" for="inp-pose-exec">Esecuzione *</label>
+            <textarea class="m3-textarea" id="inp-pose-exec" placeholder="Descrivi come entrare e mantenere la posizione..."></textarea>
           </div>
 
-          <div class="field-group">
-            <label class="field-label">Focus &amp; Tips posturali *</label>
-            <textarea id="inp-pose-tip" class="m3-textarea" placeholder="Inserisci i consigli chiave di sicurezza e allineamento..."></textarea>
+          <div>
+            <label class="field-label" for="inp-pose-tip">Focus &amp; Consigli *</label>
+            <textarea class="m3-textarea" id="inp-pose-tip" placeholder="Consigli posturali, respirazione e adattamenti..."></textarea>
           </div>
 
           <div style="display: flex; gap: 8px; justify-content: flex-end;">
-            <button class="pill-btn" onclick="closeSubPanels()">Annulla</button>
-            <button class="pill-btn tonal-mint" onclick="savePoseForm()">Salva Posizione</button>
+            <button class="pill-btn" style="min-height: 40px;" onclick="closeSubPanels()">Annulla</button>
+            <button class="pill-btn tonal-mint" style="min-height: 40px;" onclick="savePoseForm()">Salva Posizione</button>
           </div>
         </div>
-
-        <!-- Lista Posizioni Modificabili del Giorno Selezionato -->
-        <div class="editor-pose-list" id="mgr-pose-list"></div>
       </div>
     </section>
 
     <!-- ======================================================================
-         VISTA 3: PLAYER GUIDATO COMPLETO PER LA PALESTRA
+         VISTA 3: PLAYER GUIDATO COMPLETO PER LA PALESTRA (CONTROLLI IN ALTO)
          ====================================================================== -->
     <section id="view-session" class="view" aria-live="polite">
-      <header class="player-top-bar">
-        <div>
-          <div class="player-seq-tag" id="sess-seq-title">Blocco Base • Giorni Torso</div>
-          <div class="player-rem-time mono-num" id="sess-remaining-total">Tempo restante: ~06:30</div>
-        </div>
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <span class="wake-chip" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
-            <span class="wake-dot"></span>
-            <span id="wake-text">Schermo Attivo</span>
-          </span>
-          <button class="pill-btn" style="min-height: 38px;" onclick="requestExitSession()">Esci</button>
-        </div>
-      </header>
+      <!-- DOCK SUPERIORE STICKY: Top Bar + Avanzamento + Controlli Rapidi -->
+      <div class="player-sticky-dock">
+        <header class="player-top-bar">
+          <div>
+            <div class="player-seq-tag" id="sess-seq-title">Blocco Base • Giorni Torso</div>
+            <div class="player-rem-time mono-num" id="sess-remaining-total">Tempo restante: ~06:30</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="wake-chip" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
+              <span class="wake-dot"></span>
+              <span id="wake-text">Schermo Attivo</span>
+            </span>
+            <button class="pill-btn" style="min-height: 36px; padding: 0 12px;" onclick="requestExitSession()">Chiudi</button>
+          </div>
+        </header>
 
-      <div class="stepper-wrap">
-        <div class="stepper-meta">
-          <span id="step-counter-label">Passaggio 1 di 5</span>
-          <span id="step-pose-short">Gatto-Mucca lento</span>
+        <div class="stepper-wrap">
+          <div class="stepper-meta">
+            <span id="step-counter-label">Posizione 1/3</span>
+            <span id="step-pose-short">Gatto-Mucca lento</span>
+          </div>
+          <div class="stepper-track" id="step-segments"></div>
         </div>
-        <div class="stepper-track" id="step-segments"></div>
+
+        <!-- Controlli Principali in Alto (raggiungibili con una mano sul tappetino) -->
+        <div class="player-controls-bar">
+          <button class="m3-ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+            <span>Indietro</span>
+          </button>
+
+          <button class="m3-ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
+            <svg id="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <span id="label-pause-resume">Pausa</span>
+          </button>
+
+          <button class="m3-ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
+            <span>Avanti</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+          </button>
+        </div>
+
+        <!-- Controlli Secondari Rapidi: +1 Respiro & Voce -->
+        <div class="player-secondary-bar">
+          <button class="m3-sub-pill" onclick="addExtraBreath()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span>+1 Respiro (+10s)</span>
+          </button>
+
+          <button class="m3-sub-pill active-state" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <span id="label-voice-breath">Voce Respiro: ON</span>
+          </button>
+        </div>
       </div>
 
+      <!-- Banner Transizione Preparatoria 8s subito sotto i controlli superiori -->
+      <div class="transition-banner" id="transition-banner" role="region" aria-label="Transizione posizione">
+        <div class="transition-banner-info">
+          <span class="transition-banner-title" id="transition-banner-title">Preparazione • 8s</span>
+          <span class="transition-banner-sub" id="transition-banner-sub">Posizionati sul tappetino</span>
+        </div>
+        <button class="btn-skip-wait" id="btn-skip-wait" onclick="skipTransition()">
+          <span>Salta attesa</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+        </button>
+      </div>
+
+      <!-- Stage Centrale: Intestazione Posizione + Pacer + Illustrazione SVG + Esecuzione/Tips -->
       <div class="player-stage-card">
         <div class="pose-head-center">
           <span class="active-side-pill" id="active-side-badge">SIMMETRICA</span>
           <h2 class="player-pose-name" id="active-pose-name">Gatto-Mucca lento</h2>
           <p class="player-pose-sanskrit" id="active-pose-sanskrit">Marjaryasana-Bitilasana</p>
         </div>
-
-        <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
 
         <div class="pacer-zone">
           <div class="pacer-circle-box">
@@ -1745,12 +1746,10 @@
             <div class="breath-count-pill mono-num" id="breath-counter-pill">
               Prendi posizione sul tappetino
             </div>
-            <button class="btn-skip-wait" id="btn-skip-wait" onclick="skipTransition()">
-              <span>Salta attesa</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
-            </button>
           </div>
         </div>
+
+        <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
 
         <div class="posture-cards-pair">
           <div class="instruction-box">
@@ -1763,35 +1762,6 @@
             <p class="instruction-box-text" id="active-pose-tip"></p>
           </div>
         </div>
-      </div>
-
-      <div class="player-controls-bar">
-        <button class="m3-ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
-          <span>Indietro</span>
-        </button>
-
-        <button class="m3-ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
-          <svg id="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-          <span id="label-pause-resume">Pausa</span>
-        </button>
-
-        <button class="m3-ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
-          <span>Avanti</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
-        </button>
-      </div>
-
-      <div class="player-secondary-bar">
-        <button class="m3-sub-pill" onclick="addExtraBreath()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          <span>+1 Respiro (+10s)</span>
-        </button>
-
-        <button class="m3-sub-pill active-state" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-          <span id="label-voice-breath">Voce Respiro: ON</span>
-        </button>
       </div>
     </section>
 
@@ -1866,7 +1836,7 @@
 
   <script>
     /* ==========================================================================
-       1. ILLUSTRAZIONI VETTORIALI SVG (15 POSIZIONI + VARIANTI DESTRA/SINISTRA)
+       1. ILLUSTRAZIONI VETTORIALI SVG (17 POSIZIONI + VARIANTI DESTRA/SINISTRA)
        ========================================================================== */
     const SVG_LIBRARY = {
       'cat-cow': {
@@ -2440,7 +2410,6 @@
         const raw = localStorage.getItem(STORAGE_BLOCKS_KEY);
         if (!raw) return defaults;
         const saved = JSON.parse(raw);
-        // Unisce i 3 blocchi predefiniti (preservando eventuali modifiche utente) + eventuali blocchi custom
         return { ...defaults, ...saved };
       } catch (e) {
         return defaults;
@@ -2460,7 +2429,7 @@
         inhaleSec: 4,
         exhaleSec: 6,
         transitionSec: 8,
-        audioMode: 'voice_tones', // 'voice_tones' | 'tones' | 'silent'
+        audioMode: 'voice_tones',
         voiceBreathCues: true
       };
       try {
@@ -2616,6 +2585,7 @@
     async function requestWakeLock() {
       const badge = document.getElementById('wake-badge');
       const text = document.getElementById('wake-text');
+      if (!badge || !text) return;
       if (!('wakeLock' in navigator)) {
         badge.classList.remove('active');
         text.textContent = 'Auto-blocco OS';
@@ -2658,6 +2628,7 @@
 
     function renderBlockTabs() {
       const container = document.getElementById('block-tabs-container');
+      if (!container) return;
       container.innerHTML = '';
 
       Object.values(blocksData).forEach(blk => {
@@ -2680,25 +2651,30 @@
 
     function renderActiveBlockInfo() {
       const blk = blocksData[prefs.activeBlockId] || blocksData.base;
-      document.getElementById('active-block-title').textContent = blk.title;
-      document.getElementById('active-block-subtitle').textContent = blk.subtitle;
-
+      const titleEl = document.getElementById('active-block-title');
+      const subEl = document.getElementById('active-block-subtitle');
       const drawer = document.getElementById('block-guide-drawer');
-      const points = blk.guidePoints && blk.guidePoints.length
-        ? blk.guidePoints
-        : ['Esegui 6-8 respiri lenti per posizione/lato mantenendo il ritmo 4s inspiro / 6s espiro.'];
 
-      drawer.innerHTML = `
-        <strong style="color: var(--md-on-surface);">Linee guida di questo blocco:</strong>
-        <ul>
-          ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
-        </ul>
-      `;
+      if (titleEl) titleEl.textContent = blk.title;
+      if (subEl) subEl.textContent = blk.subtitle;
+
+      if (drawer) {
+        const points = blk.guidePoints && blk.guidePoints.length
+          ? blk.guidePoints
+          : ['Esegui 6-8 respiri lenti per posizione/lato mantenendo il ritmo 4s inspiro / 6s espiro.'];
+
+        drawer.innerHTML = `
+          <strong style="color: var(--md-on-surface);">Linee guida di questo blocco:</strong>
+          <ul>
+            ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
+          </ul>
+        `;
+      }
     }
 
     function toggleBlockGuide() {
       const drawer = document.getElementById('block-guide-drawer');
-      drawer.classList.toggle('open');
+      if (drawer) drawer.classList.toggle('open');
     }
 
     function calcDayDurationLabel(posesList) {
@@ -2718,6 +2694,7 @@
     function renderHomeSequenceCards() {
       const blk = blocksData[prefs.activeBlockId] || blocksData.base;
       const grid = document.getElementById('home-seq-cards');
+      if (!grid) return;
       grid.innerHTML = '';
 
       ['torso', 'limbs'].forEach(dayKey => {
@@ -2796,6 +2773,7 @@
     function renderHistoryBar() {
       const history = loadHistory();
       const el = document.getElementById('history-bar');
+      if (!el) return;
       if (!history.length) {
         el.textContent = 'Pronto per il tuo primo defaticamento sul tappetino';
       } else {
@@ -2810,7 +2788,7 @@
     let mgrState = {
       blockId: 'base',
       dayKey: 'torso',
-      editingPoseIndex: null // null = nuova posizione custom, numero = indice modifica
+      editingPoseIndex: null
     };
 
     function openManager(blockId = prefs.activeBlockId, dayKey = 'torso') {
@@ -2844,6 +2822,7 @@
 
     function renderManagerUI() {
       const sel = document.getElementById('mgr-block-select');
+      if (!sel) return;
       sel.innerHTML = Object.values(blocksData).map(b =>
         `<option value="${b.id}" ${b.id === mgrState.blockId ? 'selected' : ''}>${escapeHtml(b.tabLabel)} — ${escapeHtml(b.title)}</option>`
       ).join('');
@@ -2928,8 +2907,10 @@
     }
 
     function closeSubPanels() {
-      document.getElementById('panel-library').classList.remove('open');
-      document.getElementById('panel-pose-editor').classList.remove('open');
+      const lib = document.getElementById('panel-library');
+      const ed = document.getElementById('panel-pose-editor');
+      if (lib) lib.classList.remove('open');
+      if (ed) ed.classList.remove('open');
     }
 
     function openLibraryPanel() {
@@ -3062,6 +3043,7 @@
 
     function toggleRenameBlockPanel(forceState) {
       const panel = document.getElementById('panel-rename-block');
+      if (!panel) return;
       const shouldOpen = forceState !== undefined ? forceState : !panel.classList.contains('open');
       if (shouldOpen) {
         const blk = blocksData[mgrState.blockId];
@@ -3136,7 +3118,7 @@
       stepIndex: 0,
       targetBreaths: 7,
       currentBreath: 1,
-      subPhase: 'PREP', // 'PREP' | 'INHALE' | 'EXHALE' | 'TRANSITION'
+      subPhase: 'PREP',
       phaseElapsed: 0,
       phaseDuration: 8,
       lastFrameTime: 0,
@@ -3267,7 +3249,7 @@
 
       const poseStepsOnly = session.steps.filter(s => s.type === 'POSE');
       const currentPoseOrder = Math.max(1, session.steps.slice(0, index + 1).filter(s => s.type === 'POSE').length + (step.type === 'TRANSITION' ? 1 : 0));
-      document.getElementById('step-counter-label').textContent = `Passaggio ${Math.min(currentPoseOrder, poseStepsOnly.length)} di ${poseStepsOnly.length}`;
+      document.getElementById('step-counter-label').textContent = `Posizione ${Math.min(currentPoseOrder, poseStepsOnly.length)}/${poseStepsOnly.length}`;
       document.getElementById('step-pose-short').textContent = step.poseName;
 
       const badgeEl = document.getElementById('active-side-badge');
@@ -3280,7 +3262,9 @@
       document.getElementById('active-pose-exec').textContent = step.exec;
       document.getElementById('active-pose-tip').textContent = step.tip;
 
-      const skipBtn = document.getElementById('btn-skip-wait');
+      const transBanner = document.getElementById('transition-banner');
+      const transTitle = document.getElementById('transition-banner-title');
+      const transSub = document.getElementById('transition-banner-sub');
       updateStepSegmentsUI();
 
       if (step.type === 'TRANSITION') {
@@ -3289,7 +3273,9 @@
         session.phaseDuration = prefs.transitionSec;
         document.getElementById('breath-phase-text').textContent = 'PREPARATI';
         document.getElementById('breath-counter-pill').textContent = `In arrivo: ${step.nextBadge}`;
-        skipBtn.classList.add('visible');
+        transTitle.textContent = `${step.badge}`;
+        transSub.textContent = `${step.poseName} • ${step.nextBadge}`;
+        transBanner.classList.add('visible');
         setOrbScale(0.62);
         SoundEngine.playTransition();
         VoiceEngine.speak(step.voiceText, false);
@@ -3299,22 +3285,25 @@
         session.phaseDuration = prefs.transitionSec;
         document.getElementById('breath-phase-text').textContent = 'PREPARATI';
         document.getElementById('breath-counter-pill').textContent = 'Posizionati sul tappetino';
-        skipBtn.classList.add('visible');
+        transTitle.textContent = 'Preparazione iniziale • 8s';
+        transSub.textContent = `${step.poseName} (${step.badge})`;
+        transBanner.classList.add('visible');
         setOrbScale(0.62);
         SoundEngine.playTransition();
         VoiceEngine.speak(`Posizione uno: ${step.voiceIntro}`, false);
       } else {
-        skipBtn.classList.remove('visible');
+        transBanner.classList.remove('visible');
         startInhalePhase(true);
       }
     }
 
     function skipTransition() {
+      const transBanner = document.getElementById('transition-banner');
       if (session.subPhase === 'PREP') {
-        document.getElementById('btn-skip-wait').classList.remove('visible');
+        transBanner.classList.remove('visible');
         startInhalePhase(true);
       } else if (session.subPhase === 'TRANSITION') {
-        document.getElementById('btn-skip-wait').classList.remove('visible');
+        transBanner.classList.remove('visible');
         enterStep(session.stepIndex + 1, false);
       }
     }
@@ -3323,7 +3312,7 @@
       session.subPhase = 'INHALE';
       session.phaseElapsed = 0;
       session.phaseDuration = prefs.inhaleSec;
-      document.getElementById('btn-skip-wait').classList.remove('visible');
+      document.getElementById('transition-banner').classList.remove('visible');
 
       document.getElementById('breath-phase-text').textContent = 'INSPIRA DAL NASO';
       document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
@@ -3533,6 +3522,7 @@
     function updateBreathVoiceButtonUI() {
       const btn = document.getElementById('btn-toggle-voice-breath');
       const lbl = document.getElementById('label-voice-breath');
+      if (!btn || !lbl) return;
       if (prefs.audioMode !== 'voice_tones') {
         btn.classList.remove('active-state');
         lbl.textContent = 'Voce Disattivata';
@@ -3602,12 +3592,13 @@
 
     function switchView(viewId) {
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
-      document.getElementById(viewId).classList.add('active');
+      const target = document.getElementById(viewId);
+      if (target) target.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     /* ==========================================================================
-       9. CONTROLLI GLOBALI (CHIPS, AUDIO CYCLE, DOWNLOAD HTML AUTONOMO)
+       9. CONTROLLI GLOBALI (CHIPS, AUDIO CYCLE, RIPPLE)
        ========================================================================== */
     function initGlobalControls() {
       // Filter Chips Respiri (6, 7, 8)
@@ -3631,16 +3622,19 @@
       });
 
       // Ciclo rapido modalità audio
-      document.getElementById('btn-audio-cycle').addEventListener('click', () => {
-        const order = ['voice_tones', 'tones', 'silent'];
-        const nextIdx = (order.indexOf(prefs.audioMode) + 1) % order.length;
-        prefs.audioMode = order[nextIdx];
-        savePrefs();
-        syncAudioCycleButton();
-        if (prefs.audioMode !== 'silent') SoundEngine.playInhale();
-        const names = { voice_tones: 'Voce + Campana', tones: 'Solo Campana', silent: 'Muto' };
-        showToast(`Audio: ${names[prefs.audioMode]}`);
-      });
+      const audioBtn = document.getElementById('btn-audio-cycle');
+      if (audioBtn) {
+        audioBtn.addEventListener('click', () => {
+          const order = ['voice_tones', 'tones', 'silent'];
+          const nextIdx = (order.indexOf(prefs.audioMode) + 1) % order.length;
+          prefs.audioMode = order[nextIdx];
+          savePrefs();
+          syncAudioCycleButton();
+          if (prefs.audioMode !== 'silent') SoundEngine.playInhale();
+          const names = { voice_tones: 'Voce + Campana', tones: 'Solo Campana', silent: 'Muto' };
+          showToast(`Audio: ${names[prefs.audioMode]}`);
+        });
+      }
 
       // Ripple Material Design
       document.addEventListener('pointerdown', (e) => {
@@ -3661,6 +3655,7 @@
     function syncAudioCycleButton() {
       const lbl = document.getElementById('audio-cycle-label');
       const icon = document.getElementById('audio-cycle-icon');
+      if (!lbl || !icon) return;
       if (prefs.audioMode === 'silent') {
         lbl.textContent = 'Muto';
         icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
@@ -3691,6 +3686,7 @@
     let toastTimeout = null;
     function showToast(msg) {
       const toast = document.getElementById('toast');
+      if (!toast) return;
       toast.textContent = msg;
       toast.classList.add('show');
       if (toastTimeout) clearTimeout(toastTimeout);
