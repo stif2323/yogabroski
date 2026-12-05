@@ -851,21 +851,25 @@
     }
 
     /* ==========================================================================
-       VIEW 3: PLAYER GUIDATO IN PALESTRA (CONTROLLI STICKY IN ALTO)
+       VIEW 3: PLAYER GUIDATO IN PALESTRA (COMPATTO MOBILE • ZERO SCROLL)
        ========================================================================== */
+    #view-session {
+      gap: 10px;
+    }
+
     .player-sticky-dock {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(17, 20, 19, 0.94);
+      background: rgba(17, 20, 19, 0.95);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       margin: -14px -16px 0;
-      padding: 12px 16px 14px;
+      padding: 8px 14px 10px;
       border-bottom: 1px solid var(--md-outline);
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 7px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     }
 
@@ -873,41 +877,53 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
+    }
+
+    .player-title-inline {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
     }
 
     .player-seq-tag {
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--accent);
-      line-height: 1.25;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 54vw;
     }
 
     .player-rem-time {
-      font-size: 0.84rem;
+      font-size: 0.78rem;
       color: var(--md-on-surface-variant);
-      margin-top: 2px;
+      white-space: nowrap;
     }
 
     .wake-chip {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
+      gap: 5px;
+      padding: 4px 8px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
-      font-size: 0.74rem;
+      font-size: 0.7rem;
       font-weight: 700;
       color: var(--md-on-surface-variant);
       white-space: nowrap;
     }
 
     .wake-dot {
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--md-outline-strong);
     }
@@ -917,30 +933,39 @@
       box-shadow: 0 0 8px var(--torso-accent);
     }
 
+    @media (max-width: 420px) {
+      #wake-text {
+        display: none;
+      }
+      .wake-chip {
+        padding: 6px;
+      }
+    }
+
     .stepper-wrap {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 4px;
     }
 
     .stepper-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.8rem;
+      font-size: 0.74rem;
       font-weight: 700;
       color: var(--md-on-surface-variant);
     }
 
     .stepper-track {
       display: flex;
-      gap: 6px;
+      gap: 5px;
       width: 100%;
     }
 
     .stepper-seg {
       flex: 1;
-      height: 6px;
+      height: 5px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container-high);
       overflow: hidden;
@@ -964,24 +989,24 @@
 
     .player-controls-bar {
       display: grid;
-      grid-template-columns: 1fr 1.5fr 1fr;
-      gap: 8px;
+      grid-template-columns: 1fr 1.45fr 1fr;
+      gap: 6px;
       width: 100%;
     }
 
     .m3-ctrl-btn {
-      min-height: 52px;
-      padding: 8px 10px;
+      min-height: 44px;
+      padding: 6px 8px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
       color: var(--md-on-surface);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 5px;
     }
 
     .m3-ctrl-btn:hover {
@@ -992,31 +1017,31 @@
       background: var(--accent);
       color: var(--on-accent);
       border-color: var(--accent);
-      font-size: 0.98rem;
+      font-size: 0.92rem;
       font-weight: 800;
-      box-shadow: 0 4px 14px var(--accent-glow);
+      box-shadow: 0 3px 12px var(--accent-glow);
     }
 
     .player-secondary-bar {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 6px;
       width: 100%;
     }
 
     .m3-sub-pill {
-      min-height: 40px;
-      padding: 6px 12px;
+      min-height: 36px;
+      padding: 4px 10px;
       border-radius: var(--radius-pill);
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
       color: var(--md-on-surface-variant);
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 5px;
     }
 
     .m3-sub-pill.active-state {
@@ -1025,17 +1050,17 @@
       color: var(--on-accent-container);
     }
 
-    /* Banner Transizione 8s subito sotto i controlli superiori */
+    /* Banner Transizione 8s compatto */
     .transition-banner {
       display: none;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       background: var(--lavender-container);
       border: 1px solid var(--lavender-accent);
       color: var(--lavender-on-container);
       border-radius: var(--radius-lg);
-      padding: 12px 14px;
+      padding: 8px 12px;
       box-shadow: var(--shadow-1);
     }
 
@@ -1046,19 +1071,19 @@
     .transition-banner-info {
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 1px;
       min-width: 0;
     }
 
     .transition-banner-title {
-      font-size: 0.84rem;
+      font-size: 0.76rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
 
     .transition-banner-sub {
-      font-size: 0.86rem;
+      font-size: 0.8rem;
       opacity: 0.92;
       white-space: nowrap;
       overflow: hidden;
@@ -1068,13 +1093,13 @@
     .btn-skip-wait {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      min-height: 40px;
-      padding: 6px 14px;
+      gap: 5px;
+      min-height: 36px;
+      padding: 4px 12px;
       border-radius: var(--radius-pill);
       background: var(--lavender-accent);
       color: #1D1536;
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 800;
       flex-shrink: 0;
     }
@@ -1083,31 +1108,40 @@
       background: var(--md-surface-container);
       border: 1px solid var(--md-outline);
       border-radius: var(--radius-xl);
-      padding: 20px 18px;
+      padding: 14px 14px 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 16px;
+      gap: 12px;
       box-shadow: var(--shadow-2);
     }
 
     .pose-head-center {
+      width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      gap: 5px;
+      gap: 4px;
+    }
+
+    .pose-head-badges {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
     }
 
     .active-side-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 6px 16px;
+      gap: 5px;
+      padding: 4px 12px;
       border-radius: var(--radius-pill);
-      font-size: 0.8rem;
+      font-size: 0.74rem;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       background: var(--accent-container);
       color: var(--on-accent-container);
@@ -1121,7 +1155,7 @@
     }
 
     .player-pose-name {
-      font-size: 1.48rem;
+      font-size: 1.24rem;
       font-weight: 800;
       color: var(--md-on-surface);
       line-height: 1.2;
@@ -1129,42 +1163,32 @@
     }
 
     .player-pose-sanskrit {
-      font-size: 0.92rem;
+      font-size: 0.82rem;
       font-style: italic;
       color: var(--md-on-surface-variant);
     }
 
-    .svg-posture-box {
+    /* Layout Affiancato Mobile-First: Pacer Respiratorio + Illustrazione SVG */
+    .pacer-visual-split {
       width: 100%;
-      max-width: 310px;
-      height: 132px;
-      background: var(--md-surface);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 8px;
+      display: grid;
+      grid-template-columns: 136px 1fr;
+      align-items: stretch;
+      gap: 10px;
     }
 
-    .svg-posture-box svg {
-      width: 100%;
-      height: 100%;
-    }
-
-    /* Pacer Circle */
-    .pacer-zone {
-      width: 100%;
+    .pacer-col {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      justify-content: center;
+      gap: 8px;
     }
 
     .pacer-circle-box {
       position: relative;
-      width: 204px;
-      height: 204px;
+      width: 132px;
+      height: 132px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1179,8 +1203,8 @@
 
     .pacer-ambient-halo {
       position: absolute;
-      width: 194px;
-      height: 194px;
+      width: 126px;
+      height: 126px;
       border-radius: 50%;
       background: radial-gradient(circle, var(--accent-glow) 0%, transparent 72%);
       transform: scale(0.58);
@@ -1189,12 +1213,12 @@
 
     .pacer-core-orb {
       position: relative;
-      width: 184px;
-      height: 184px;
+      width: 118px;
+      height: 118px;
       border-radius: 50%;
       background: radial-gradient(circle at 35% 30%, var(--md-surface-container-highest), var(--md-surface));
-      border: 3px solid var(--accent);
-      box-shadow: 0 0 26px var(--accent-glow);
+      border: 2.5px solid var(--accent);
+      box-shadow: 0 0 20px var(--accent-glow);
       transform: scale(0.58);
       will-change: transform;
     }
@@ -1208,20 +1232,21 @@
       justify-content: center;
       text-align: center;
       pointer-events: none;
-      padding: 12px;
+      padding: 8px;
     }
 
     .pacer-phase-label {
-      font-size: 0.82rem;
+      font-size: 0.66rem;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
+      line-height: 1.15;
       color: var(--accent);
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
     }
 
     .pacer-countdown {
-      font-size: 2.55rem;
+      font-size: 2rem;
       font-weight: 800;
       line-height: 1.05;
       color: var(--md-on-surface);
@@ -1230,8 +1255,8 @@
 
     .breath-bar-track {
       width: 100%;
-      max-width: 260px;
-      height: 6px;
+      max-width: 132px;
+      height: 5px;
       border-radius: var(--radius-pill);
       background: var(--md-surface);
       border: 1px solid var(--md-outline);
@@ -1244,22 +1269,88 @@
       background: var(--accent);
     }
 
-    .breath-status-row {
+    .visual-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .svg-posture-box {
+      width: 100%;
+      flex: 1;
+      min-height: 112px;
+      background: var(--md-surface);
+      border: 1px solid var(--md-outline);
+      border-radius: var(--radius-lg);
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      padding: 6px;
+    }
+
+    .svg-posture-box svg {
+      width: 100%;
+      height: 100%;
+      max-height: 124px;
     }
 
     .breath-count-pill {
-      font-size: 0.92rem;
+      width: 100%;
+      text-align: center;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--md-on-surface);
       background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
-      padding: 7px 16px;
+      padding: 5px 10px;
       border-radius: var(--radius-pill);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    @media (min-width: 640px) {
+      .player-stage-card {
+        padding: 20px 22px;
+        gap: 16px;
+      }
+      .player-pose-name {
+        font-size: 1.48rem;
+      }
+      .pacer-visual-split {
+        grid-template-columns: 200px 1fr;
+        gap: 16px;
+      }
+      .pacer-circle-box {
+        width: 184px;
+        height: 184px;
+      }
+      .pacer-ambient-halo {
+        width: 176px;
+        height: 176px;
+      }
+      .pacer-core-orb {
+        width: 166px;
+        height: 166px;
+      }
+      .pacer-phase-label {
+        font-size: 0.8rem;
+      }
+      .pacer-countdown {
+        font-size: 2.5rem;
+      }
+      .breath-bar-track {
+        max-width: 184px;
+      }
+      .svg-posture-box svg {
+        max-height: 156px;
+      }
+      .breath-count-pill {
+        font-size: 0.9rem;
+        padding: 7px 14px;
+      }
     }
 
     .posture-cards-pair {
@@ -1273,7 +1364,7 @@
       background: var(--md-surface-container-high);
       border: 1px solid var(--md-outline);
       border-radius: var(--radius-lg);
-      padding: 14px 16px;
+      padding: 13px 15px;
       display: flex;
       flex-direction: column;
       gap: 4px;
@@ -1284,7 +1375,7 @@
     }
 
     .instruction-box-label {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.07em;
@@ -1296,9 +1387,9 @@
     }
 
     .instruction-box-text {
-      font-size: 0.96rem;
+      font-size: 0.94rem;
       color: var(--md-on-surface);
-      line-height: 1.52;
+      line-height: 1.5;
     }
 
     .instruction-box.tip-variant .instruction-box-text {
@@ -1472,7 +1563,7 @@
       <div class="block-overview-card">
         <div class="block-overview-head">
           <div style="flex: 1; min-width: 220px;">
-            <h2 class="block-title-main" id="active-block-title">Blocco Base — Defaticamento Essenziale</h2>
+            <h2 class="block-title-main" id="active-block-title">Base — Defaticamento Essenziale</h2>
             <p class="block-subtitle-main" id="active-block-subtitle">Decompressione articolare e rilassamento del sistema nervoso subito dopo i pesi.</p>
           </div>
           <button class="pill-btn tonal-lavender" style="min-height: 38px; padding: 0 14px;" onclick="toggleBlockGuide()">
@@ -1648,22 +1739,22 @@
     </section>
 
     <!-- ======================================================================
-         VISTA 3: PLAYER GUIDATO COMPLETO PER LA PALESTRA (CONTROLLI IN ALTO)
+         VISTA 3: PLAYER GUIDATO COMPLETO PER LA PALESTRA (ZERO SCROLL MOBILE)
          ====================================================================== -->
     <section id="view-session" class="view" aria-live="polite">
       <!-- DOCK SUPERIORE STICKY: Top Bar + Avanzamento + Controlli Rapidi -->
       <div class="player-sticky-dock">
         <header class="player-top-bar">
-          <div>
-            <div class="player-seq-tag" id="sess-seq-title">Blocco Base • Giorni Torso</div>
-            <div class="player-rem-time mono-num" id="sess-remaining-total">Tempo restante: ~06:30</div>
+          <div class="player-title-inline">
+            <span class="player-seq-tag" id="sess-seq-title">Blocco Base • Giorni Torso</span>
+            <span class="player-rem-time mono-num" id="sess-remaining-total">~06:30</span>
           </div>
-          <div style="display: flex; align-items: center; gap: 8px;">
+          <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
             <span class="wake-chip" id="wake-badge" title="Mantiene lo schermo acceso durante la sessione">
               <span class="wake-dot"></span>
               <span id="wake-text">Schermo Attivo</span>
             </span>
-            <button class="pill-btn" style="min-height: 36px; padding: 0 12px;" onclick="requestExitSession()">Chiudi</button>
+            <button class="pill-btn" style="min-height: 32px; padding: 0 11px; font-size: 0.8rem;" onclick="requestExitSession()">Chiudi</button>
           </div>
         </header>
 
@@ -1675,33 +1766,33 @@
           <div class="stepper-track" id="step-segments"></div>
         </div>
 
-        <!-- Controlli Principali in Alto (raggiungibili con una mano sul tappetino) -->
+        <!-- Controlli Principali in Alto -->
         <div class="player-controls-bar">
           <button class="m3-ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
             <span>Indietro</span>
           </button>
 
           <button class="m3-ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
-            <svg id="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <svg id="icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
             <span id="label-pause-resume">Pausa</span>
           </button>
 
           <button class="m3-ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
             <span>Avanti</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
           </button>
         </div>
 
         <!-- Controlli Secondari Rapidi: +1 Respiro & Voce -->
         <div class="player-secondary-bar">
           <button class="m3-sub-pill" onclick="addExtraBreath()">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             <span>+1 Respiro (+10s)</span>
           </button>
 
           <button class="m3-sub-pill active-state" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
             <span id="label-voice-breath">Voce Respiro: ON</span>
           </button>
         </div>
@@ -1715,41 +1806,44 @@
         </div>
         <button class="btn-skip-wait" id="btn-skip-wait" onclick="skipTransition()">
           <span>Salta attesa</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
         </button>
       </div>
 
-      <!-- Stage Centrale: Intestazione Posizione + Pacer + Illustrazione SVG + Esecuzione/Tips -->
+      <!-- Stage Centrale: Intestazione + Griglia Affiancata (Pacer + SVG) + Esecuzione/Tips -->
       <div class="player-stage-card">
         <div class="pose-head-center">
-          <span class="active-side-pill" id="active-side-badge">SIMMETRICA</span>
+          <div class="pose-head-badges">
+            <span class="active-side-pill" id="active-side-badge">SIMMETRICA</span>
+            <span class="player-pose-sanskrit" id="active-pose-sanskrit">Marjaryasana-Bitilasana</span>
+          </div>
           <h2 class="player-pose-name" id="active-pose-name">Gatto-Mucca lento</h2>
-          <p class="player-pose-sanskrit" id="active-pose-sanskrit">Marjaryasana-Bitilasana</p>
         </div>
 
-        <div class="pacer-zone">
-          <div class="pacer-circle-box">
-            <div class="pacer-guide-ring"></div>
-            <div class="pacer-ambient-halo" id="pacer-halo"></div>
-            <div class="pacer-core-orb" id="pacer-orb"></div>
-            <div class="pacer-readout">
-              <span class="pacer-phase-label" id="breath-phase-text">PREPARATI</span>
-              <span class="pacer-countdown mono-num" id="breath-seconds-text">8</span>
+        <div class="pacer-visual-split">
+          <div class="pacer-col">
+            <div class="pacer-circle-box">
+              <div class="pacer-guide-ring"></div>
+              <div class="pacer-ambient-halo" id="pacer-halo"></div>
+              <div class="pacer-core-orb" id="pacer-orb"></div>
+              <div class="pacer-readout">
+                <span class="pacer-phase-label" id="breath-phase-text">PREPARATI</span>
+                <span class="pacer-countdown mono-num" id="breath-seconds-text">8</span>
+              </div>
+            </div>
+
+            <div class="breath-bar-track">
+              <div class="breath-bar-fill" id="single-breath-fill"></div>
             </div>
           </div>
 
-          <div class="breath-bar-track">
-            <div class="breath-bar-fill" id="single-breath-fill"></div>
-          </div>
-
-          <div class="breath-status-row">
+          <div class="visual-col">
+            <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
             <div class="breath-count-pill mono-num" id="breath-counter-pill">
-              Prendi posizione sul tappetino
+              Prendi posizione
             </div>
           </div>
         </div>
-
-        <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
 
         <div class="posture-cards-pair">
           <div class="instruction-box">
@@ -2124,269 +2218,273 @@
     }
 
     /* ==========================================================================
-       2. DATABASE PREDEFINITO: 3 BLOCCHI COMPLETI (BASE, BLOCCO A, BLOCCO B)
+       2. DATABASE PREDEFINITO: 3 BLOCCHI COMPLETI (BASE, AVANZATO, CROSS POSE)
        ========================================================================== */
+    const STORAGE_BLOCKS_KEY = "hatha_recovery_blocks_v3";
+    const STORAGE_PREFS_KEY = "hatha_recovery_prefs_v3";
+    const STORAGE_HISTORY_KEY = "hatha_recovery_history_v3";
+
     function createBuiltInBlocks() {
       return {
         base: {
-          id: 'base',
+          id: "base",
           builtIn: true,
-          tabLabel: 'Blocco Base',
-          tag: '6-8 min',
-          title: 'Blocco Base — Defaticamento Essenziale',
-          subtitle: 'Decompressione articolare e rilassamento del sistema nervoso subito dopo i pesi.',
+          tabLabel: "Base",
+          tag: "6-8 min",
+          title: "Base — Defaticamento Essenziale",
+          subtitle: "Decompressione articolare e rilassamento del sistema nervoso subito dopo i pesi.",
           guidePoints: [
-            'Mantieni 6–8 respiri lenti per ogni posizione o lato, senza mai forzare fino al dolore.',
-            'Inspira dal naso per 4 secondi ed espira lentamente per 6 secondi per attivare il sistema parasimpatico.',
-            'Nei giorni Torso scioglie dorsali e trapezio; nei giorni Limbs scarica zona lombare, adduttori e pettorali.'
+            "Ritmo base: 4 secondi di inspiro dal naso e 6 secondi di espiro lento per attivare il sistema parasimpatico.",
+            "Mantieni 6–8 respiri per ogni posizione o lato, senza mai forzare fino al dolore.",
+            "Ideale a fine seduta Torso Limbs V2 per scaricare colonna, bacino e pettorali."
           ],
           torso: {
-            dayTag: 'TORSO A • TORSO B',
-            title: 'Giorni Torso (Giorno 1 & 3)',
-            focus: 'Decomprime dorsali, trapezio e colonna dopo Pull Up, T-Bar Row e Bench Press.',
+            dayBadge: "Giorni Torso • Giorno 1 & 3",
+            title: "Schiena, Dorsali & Scapole",
+            focus: "Scarica colonna e muscoli tra le scapole dopo Pull Up, T-Bar Row, Rear Delt Fly e Bench Press.",
             poses: [
               {
-                id: 'base_t1',
-                name: 'Gatto-Mucca lento',
-                sanskrit: 'Marjaryasana-Bitilasana',
+                id: "base-t1",
+                name: "Gatto-Mucca lento",
+                sanskrit: "Marjaryasana-Bitilasana",
                 bilateral: false,
-                svgKey: 'cat-cow',
+                svgKey: "cat-cow",
                 enabled: true,
-                exec: 'A quattro zampe, inspira inarcando la schiena e guardando avanti; espira arrotondando la colonna e portando il mento al petto.',
-                tip: 'Muoviti con estrema lentezza, coordinando ogni millimetro di movimento al respiro per lubrificare le vertebre dopo i carichi.'
+                exec: "A quattro zampe con polsi sotto le spalle e ginocchia sotto le anche: inspira inarcando dolcemente la schiena e guardando avanti; espira arrotondando la colonna verso il soffitto e portando il mento al petto.",
+                tip: "Muoviti con estrema lentezza, coordinando ogni millimetro al respiro per ridare fluidità alle vertebre dopo la compressione dei carichi."
               },
               {
-                id: 'base_t2',
-                name: 'Infilare l\'ago',
-                sanskrit: 'Parsva Balasana',
+                id: "base-t2",
+                name: "Infilare l'ago",
+                sanskrit: "Parsva Balasana",
                 bilateral: true,
-                svgKey: 'thread-needle',
+                svgKey: "thread-needle",
                 enabled: true,
-                exec: 'A quattro zampe, fai scivolare un braccio sotto l\'altro appoggiando spalla e tempia a terra.',
-                tip: 'Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole.'
+                exec: "Da quattro zampe, fai scivolare un braccio sotto l'altro appoggiando spalla e tempia a terra, mentre la mano opposta resta in appoggio morbido davanti al viso.",
+                tip: "Non spingere con forza: lascia che il peso del busto distenda delicatamente i muscoli tra le scapole sollecitati da Row e Reverse Fly."
               },
               {
-                id: 'base_t3',
-                name: 'Bambino laterale',
-                sanskrit: 'Balasana con flessione',
+                id: "base-t3",
+                name: "Bambino laterale",
+                sanskrit: "Balasana con flessione",
                 bilateral: true,
-                svgKey: 'side-child',
+                svgKey: "side-child",
                 enabled: true,
-                exec: 'Seduto sui talloni con busto a terra e braccia tese avanti, cammina con le mani verso un lato finché senti tirare il fianco opposto.',
-                tip: 'Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale.'
+                exec: "Seduto sui talloni con busto a terra e braccia distese in avanti, cammina con entrambe le mani verso un lato finché senti distendersi il fianco opposto.",
+                tip: "Mantieni entrambi i glutei ben appoggiati sui talloni per allungare efficacemente il gran dorsale contratto dopo Pull Up e Pullover."
               }
             ]
           },
           limbs: {
-            dayTag: 'LIMBS A • LIMBS B',
-            title: 'Giorni Limbs (Giorno 2 & 4)',
-            focus: 'Scarica zona lombare e bacino dopo Deadlift, Hip Adduction e Dragon Flag, aprendo petto e braccia.',
+            dayBadge: "Giorni Limbs • Giorno 2 & 4",
+            title: "Bacino, Lombare & Apertura Petto",
+            focus: "Detende flessori dell'anca, adduttori e zona lombare dopo Deadlift e Dragon Flag, aprendo petto e braccia.",
             poses: [
               {
-                id: 'base_l1',
-                name: 'Farfalla supina',
-                sanskrit: 'Supta Baddha Konasana',
+                id: "base-l1",
+                name: "Farfalla supina",
+                sanskrit: "Supta Baddha Konasana",
                 bilateral: false,
-                svgKey: 'supine-butterfly',
+                svgKey: "supine-butterfly",
                 enabled: true,
-                exec: 'Sdraiato sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l\'esterno, rilassando le braccia lungo i fianchi.',
-                tip: 'Se l\'interno coscia tira troppo, posiziona due asciugamani arrotolati sotto le cosce per sostenere le gambe.'
+                exec: "Sdraiato sulla schiena, unisci le piante dei piedi e lascia cadere le ginocchia verso l'esterno, rilassando le braccia lungo i fianchi con i palmi verso l'alto.",
+                tip: "Se l'interno coscia tira troppo dopo Hip Adduction e Leg Press, posiziona due asciugamani arrotolati sotto le cosce per sostenerle."
               },
               {
-                id: 'base_l2',
-                name: 'Torsione supina',
-                sanskrit: 'Supta Matsyendrasana',
+                id: "base-l2",
+                name: "Torsione supina",
+                sanskrit: "Supta Matsyendrasana",
                 bilateral: true,
-                svgKey: 'supine-twist',
+                svgKey: "supine-twist",
                 enabled: true,
-                exec: 'Supino, porta un ginocchio al petto e guidalo verso il lato opposto con la mano opposta, aprendo l\'altro braccio a croce.',
-                tip: 'Dai priorità a mantenere entrambe le spalle a contatto con il tappetino piuttosto che far toccare il ginocchio a terra.'
+                exec: "Supino, porta un ginocchio al petto e guidalo lentamente verso il lato opposto con la mano contraria, aprendo l'altro braccio a croce sul pavimento.",
+                tip: "Dai priorità a mantenere entrambe le spalle ben appoggiate al tappetino piuttosto che far toccare il ginocchio a terra, decomprimendo la lombare dopo il Deadlift."
               },
               {
-                id: 'base_l3',
-                name: 'Apertura pettorale prona',
-                sanskrit: 'Broken Wing',
+                id: "base-l3",
+                name: "Apertura pettorale prona",
+                sanskrit: "Broken Wing",
                 bilateral: true,
-                svgKey: 'broken-wing',
+                svgKey: "broken-wing",
                 enabled: true,
-                exec: 'A pancia in giù, stendi un braccio di lato a 90° (palmo a terra) e usa l\'altra mano per ruotare leggermente il busto sul fianco del braccio disteso.',
-                tip: 'Fermati appena senti una distensione piacevole su pettorale e bicipite, senza mai arrivare a formicolii alla mano.'
+                exec: "A pancia in giù, stendi un braccio di lato a 90° con il palmo a terra e usa l'altra mano vicino al petto per ruotare leggermente il busto sul fianco del braccio disteso.",
+                tip: "Fermati appena senti una distensione piacevole su grande pettorale e bicipite dopo Chest Dip e Curl, senza mai arrivare a formicolii alla mano."
               }
             ]
           }
         },
 
         bloccoA: {
-          id: 'bloccoA',
+          id: "bloccoA",
           builtIn: true,
-          tabLabel: 'Blocco A • Avanzato',
-          tag: '8-10 min',
-          title: 'Blocco A — Sequenze Avanzate (Mobilità & Recupero)',
-          subtitle: 'Estensione toracica, apertura profonda delle anche e leva pettorale.',
+          tabLabel: "Avanzato",
+          tag: "8-10 min",
+          title: "Avanzato — Mobilità & Recupero",
+          subtitle: "Estensione toracica, apertura profonda delle anche e leva pettorale.",
           guidePoints: [
-            'Indicato quando hai già confidenza con le posizioni base e cerchi maggiore mobilità toracica e delle anche.',
-            'Mantieni sempre 6–8 respiri lenti (4s inspiro naso / 6s espiro) senza compensare con la zona lombare o il collo.',
-            'Usa un asciugamano piegato sotto l\'anca nel Mezzo Piccione se senti rigidità sul gluteo o sul ginocchio.'
+            "Ritmo respiro: 4 sec inspiro dal naso / 6 sec espiro lento, mantenendo 6–8 respiri per posizione o lato.",
+            "Nei movimenti di estensione e rotazione, isola la colonna toracica senza comprimere la zona lombare.",
+            "Usa supporti (asciugamano o blocco yoga) sotto l'anca nel Mezzo Piccione per proteggere ginocchio e bacino."
           ],
           torso: {
-            dayTag: 'TORSO A • TORSO B',
-            title: 'Giorni Torso (Giorno 1 & 3)',
-            focus: 'Estensione toracica controllata, rotazione del tronco e apertura profonda di dorsali e tricipiti.',
+            dayBadge: "Giorni Torso • Giorno 1 & 3",
+            title: "Estensione Toracica & Dorsali",
+            focus: "Apre lo sterno, mobilizza la colonna toracica e distende dorsali e tricipiti.",
             poses: [
               {
-                id: 'adv_t1',
-                name: 'Cobra con spinta controllata',
-                sanskrit: 'Bhujangasana',
+                id: "adv-t1",
+                name: "Cobra con spinta controllata",
+                sanskrit: "Bhujangasana",
                 bilateral: false,
-                svgKey: 'cobra',
+                svgKey: "cobra",
                 enabled: true,
-                exec: 'Prono, mani sotto le spalle, gomiti stretti. Solleva il petto usando prima i muscoli della schiena, poi spingi leggermente sui palmi senza incassare le spalle.',
-                tip: 'Estensione toracica senza iperestendere il collo; mantieni le spalle depresse lontano dalle orecchie.'
+                exec: "Prono, mani sotto le spalle e gomiti stretti al busto. Solleva il petto usando prima i muscoli estensori della schiena, poi spingi leggermente sui palmi senza incassare le spalle.",
+                tip: "Focus: estensione toracica controllata mantenendo le spalle lontane dalle orecchie e il collo neutro, senza iperestendere la cervicale."
               },
               {
-                id: 'adv_t2',
-                name: 'Torsione del filo con apertura alta',
-                sanskrit: 'Parsva Balasana variata',
+                id: "adv-t2",
+                name: "Torsione del filo con apertura alta",
+                sanskrit: "Parsva Balasana variata",
                 bilateral: true,
-                svgKey: 'thread-needle-high',
+                svgKey: "thread-needle-high",
                 enabled: true,
-                exec: 'Da quadrupedia, fai scivolare un braccio sotto l\'altro appoggiando spalla e tempia; in risalita (o sul lato opposto) ruota il torace aprendo il braccio verso l\'alto.',
-                tip: 'Bacino fermo e allineato, "avvita" solo la colonna toracica senza compensare con le anche.'
+                exec: "Da quadrupedia, fai scivolare un braccio sotto l'altro appoggiando spalla e tempia; in risalita ruota il torace aprendo lo stesso braccio verso il soffitto.",
+                tip: "Focus: mantieni il bacino fermo e allineato, avvitando solo la colonna toracica per liberare la rigidità scapolare."
               },
               {
-                id: 'adv_t3',
-                name: 'Bambino allungato su polpastrelli',
-                sanskrit: 'Utthita Balasana',
+                id: "adv-t3",
+                name: "Bambino allungato su polpastrelli",
+                sanskrit: "Utthita Balasana",
                 bilateral: false,
-                svgKey: 'extended-child',
+                svgKey: "extended-child",
                 enabled: true,
-                exec: 'Seduto sui talloni, braccia tese avanti sollevate sui polpastrelli, lascia scendere lo sterno verso terra.',
-                tip: 'Apertura profonda di dorsali, spalle e tricipiti mantenendo le braccia attive e i gomiti staccati dal tappetino.'
+                exec: "Seduto sui talloni, distendi le braccia in avanti sollevando i palmi sui polpastrelli attivi e lascia scendere dolcemente lo sterno verso terra.",
+                tip: "Focus: apertura profonda di gran dorsale, spalle e capo lungo del tricipite mantenendo l'addome leggermente attivo."
               }
             ]
           },
           limbs: {
-            dayTag: 'LIMBS A • LIMBS B',
-            title: 'Giorni Limbs (Giorno 2 & 4)',
-            focus: 'Decompressione profonda di glutei, flessori dell\'anca, catena posteriore e pettorali.',
+            dayBadge: "Giorni Limbs • Giorno 2 & 4",
+            title: "Anche Profonde & Leva Pettorale",
+            focus: "Scioglie piriforme, flessori dell'anca, catena posteriore e catene miofasciali anteriori.",
             poses: [
               {
-                id: 'adv_l1',
-                name: 'Mezzo Piccione controllato',
-                sanskrit: 'Ardha Kapotasana',
+                id: "adv-l1",
+                name: "Mezzo Piccione controllato",
+                sanskrit: "Ardha Kapotasana",
                 bilateral: true,
-                svgKey: 'half-pigeon',
+                svgKey: "half-pigeon",
                 enabled: true,
-                exec: 'Da quadrupedia, ginocchio avanti verso il polso dello stesso lato e gamba opposta distesa indietro; busto eretto o su avambracci.',
-                tip: 'Non far crollare il gluteo di lato; usa un supporto (blocco o asciugamano piegato) sotto l\'anca se serve.'
+                exec: "Da quadrupedia, porta un ginocchio in avanti verso il polso dello stesso lato e distendi la gamba opposta indietro; mantieni il busto eretto oppure scendi sugli avambracci.",
+                tip: "Focus: non far crollare il gluteo di lato e proteggi il ginocchio anteriore; inserisci un asciugamano piegato sotto l'anca se il bacino resta sollevato."
               },
               {
-                id: 'adv_l2',
-                name: 'Torsione supina con gamba estesa',
-                sanskrit: 'Supta Matsyendrasana variata',
+                id: "adv-l2",
+                name: "Torsione supina con gamba estesa",
+                sanskrit: "Supta Matsyendrasana variata",
                 bilateral: true,
-                svgKey: 'supine-twist-extended',
+                svgKey: "supine-twist-extended",
                 enabled: true,
-                exec: 'Supino, porta un ginocchio al petto, ruotalo dal lato opposto e distendi la gamba superiore verso il lato (o afferra esterno piede/caviglia).',
-                tip: 'Mantieni entrambe le spalle ben appoggiate a terra; se la spalla si solleva, piega leggermente il ginocchio.'
+                exec: "Supino, porta un ginocchio al petto, ruotalo verso il lato opposto e distendi la gamba superiore lateralmente (oppure afferra l'esterno del piede o la caviglia).",
+                tip: "Focus: mantieni entrambe le spalle ben radicate a terra; se la gamba tesa solleva la spalla opposta, piega leggermente il ginocchio."
               },
               {
-                id: 'adv_l3',
-                name: 'Apertura pettorale prona con leva',
-                sanskrit: 'Broken Wing evoluta',
+                id: "adv-l3",
+                name: "Apertura pettorale prona con leva",
+                sanskrit: "Broken Wing evoluta",
                 bilateral: true,
-                svgKey: 'broken-wing-lever',
+                svgKey: "broken-wing-lever",
                 enabled: true,
-                exec: 'Prono, braccio aperto a 90° (o a T/V in base alla spalla), ruota il busto sul fianco usando l\'altra mano e porta il piede opposto dietro come perno.',
-                tip: 'Allungamento netto su pettorale e bicipite, zero formicolii alla mano o alle dita.'
+                exec: "Prono, apri un braccio a 90° (oppure a T/V in base al comfort della spalla), ruota il busto sul fianco spingendo con l'altra mano e porta il piede opposto dietro come perno.",
+                tip: "Focus: allungamento netto su grande/piccolo pettorale e bicipite; dosa la leva del piede posteriore per avere zero formicolii."
               }
             ]
           }
         },
 
         bloccoB: {
-          id: 'bloccoB',
+          id: "bloccoB",
           builtIn: true,
-          tabLabel: 'Blocco B • Cross Pose',
-          tag: 'Progressione',
-          title: 'Blocco B — Progressione verso Cross Pose in Piedi',
-          subtitle: 'Lavoro integrato in piedi su catena posteriore, rotazione toracica e stabilità del bacino.',
+          tabLabel: "Cross Pose",
+          tag: "Progressione",
+          title: "Cross Pose — Progressione in Piedi",
+          subtitle: "Lavoro integrato in piedi su catena posteriore, rotazione toracica e stabilità del bacino.",
           guidePoints: [
-            'Fermati sempre al 70–80% della massima escursione articolare: niente rimbalzi o spinte brusche.',
-            'Mantieni le ginocchia leggermente sbloccate se i femorali tirano dopo stacchi o leg press.',
-            'Nella variante finale della Cross Pose usa una panca o una parete come supporto se senti tensione lombare.'
+            "Ritmo respiro: 4 sec inspiro dal naso / 6 sec espiro lento, mantenendo 6–8 respiri per posizione o lato.",
+            "Fermati sempre al 70–80% della massima escursione articolare: niente rimbalzi o compensi lombari.",
+            "Tieni le ginocchia leggermente morbide se i femorali tirano dopo stacchi da terra o leg press."
           ],
           torso: {
-            dayTag: 'TORSO • FOCUS SPALLE & ROTAZIONE',
-            title: 'Giorni Torso — Focus spalle, torace e rotazione',
-            focus: 'Apertura delle spalle, mobilità rotazionale del torace e controllo nella Cross Pose in piedi.',
+            dayBadge: "Giorni Torso • Focus Spalle & Torace",
+            title: "Apertura Spalle & Cross Pose Torso",
+            focus: "Integra decompressione delle spalle, rotazione toracica in piedi e controllo del core.",
             poses: [
               {
-                id: 'cp_t1',
-                name: 'Piegamento in avanti con mani intrecciate',
-                sanskrit: 'Uttanasana variata',
+                id: "cp-t1",
+                name: "Piegamento in avanti con mani intrecciate",
+                sanskrit: "Uttanasana variata",
                 bilateral: false,
-                svgKey: 'uttanasana-clasp',
+                svgKey: "uttanasana-clasp",
                 enabled: true,
-                exec: 'Piedi larghezza anche, ginocchia morbide, scendi col busto sollevando dolcemente le braccia intrecciate dietro la schiena.',
-                tip: 'Rilassa completamente testa e collo; se le spalle sono rigide, usa un asciugamano tra le mani per non forzare la cuffia dei rotatori.'
+                exec: "Piedi alla larghezza delle anche, ginocchia morbide, intreccia le mani dietro la schiena e scendi col busto in avanti lasciando sollevare dolcemente le braccia oltre la testa.",
+                tip: "Focus: lascia cadere il collo pesante e rilassato mentre apri i deltoidi anteriori e il petto senza forzare l'estensione dei gomiti."
               },
               {
-                id: 'cp_t2',
-                name: 'Torsione in piedi con apertura',
-                sanskrit: 'Parivrtta Uttanasana dolce',
+                id: "cp-t2",
+                name: "Torsione in piedi con apertura",
+                sanskrit: "Parivrtta Uttanasana dolce",
                 bilateral: true,
-                svgKey: 'parivrtta-uttanasana',
+                svgKey: "parivrtta-uttanasana",
                 enabled: true,
-                exec: 'Una mano a terra (o su stinco/caviglia opposta) e l\'altro braccio che si apre verso l\'alto/esterno mantenendo il bacino stabile.',
-                tip: 'Piega leggermente il ginocchio dello stesso lato della mano in appoggio per mantenere il bacino livellato e ruotare solo il torace.'
+                exec: "Dal piegamento in avanti con ginocchia morbide, appoggia una mano a terra (o su stinco/caviglia opposta) e apri l'altro braccio verso l'alto ruotando il busto.",
+                tip: "Focus: mantieni il bacino stabile e parallelo al pavimento, concentrando la rotazione esclusivamente sulla parte alta della schiena."
               },
               {
-                id: 'cp_t3',
-                name: 'Approccio alla Cross Pose in piedi',
-                sanskrit: 'Progressione Cross Pose',
+                id: "cp-t3",
+                name: "Approccio alla Cross Pose in piedi",
+                sanskrit: "Cross Pose Progression",
                 bilateral: true,
-                svgKey: 'cross-pose',
+                svgKey: "cross-pose",
                 enabled: true,
-                exec: 'Piedi ben piantati, ginocchia leggermente sbloccate se i femorali tirano, porta il busto nell\'assetto della Cross Pose con core attivo e spalle lontane dalle orecchie.',
-                tip: 'Fermati al 70-80% della massima escursione; niente rimbalzi e mantieni la respirazione fluida.'
+                exec: "Piedi ben piantati a terra, ginocchia leggermente sbloccate se i femorali tirano, porta il busto nell'assetto diagonale della Cross Pose con core attivo e spalle lontane dalle orecchie.",
+                tip: "Focus: fermati al 70–80% della massima escursione; niente rimbalzi, privilegia la pulizia dell'allineamento."
               }
             ]
           },
           limbs: {
-            dayTag: 'LIMBS • FOCUS BACINO & CATENA POSTERIORE',
-            title: 'Giorni Limbs — Focus bacino, catena posteriore e stabilità',
-            focus: 'Sblocco dei flessori dell\'anca, allungamento degli adduttori e stabilità lombare.',
+            dayBadge: "Giorni Limbs • Focus Bacino & Catena Posteriore",
+            title: "Flessori Anca, Adduttori & Cross Pose",
+            focus: "Libera l'ileopsoas dopo Dragon Flag, distende gli adduttori e stabilizza il bacino nella Cross Pose.",
             poses: [
               {
-                id: 'cp_l1',
-                name: 'Affondo basso con apertura/torsione',
-                sanskrit: 'Anjaneyasana variata',
+                id: "cp-l1",
+                name: "Affondo basso con apertura/torsione",
+                sanskrit: "Anjaneyasana variata",
                 bilateral: true,
-                svgKey: 'low-lunge',
+                svgKey: "low-lunge",
                 enabled: true,
-                exec: 'Affondo basso a terra per sciogliere flessori dell\'anca e bacino dopo stacchi e Dragon Flag, aggiungendo una leggera apertura o rotazione del busto.',
-                tip: 'Contrai leggermente il gluteo della gamba posteriore per proteggere la zona lombare e approfondire l\'allungamento dei flessori dell\'anca.'
+                exec: "In affondo basso con ginocchio posteriore a terra, lascia affondare dolcemente il bacino in avanti per sciogliere i flessori dell'anca, aggiungendo una leggera apertura o rotazione del busto.",
+                tip: "Focus: contrai leggermente il gluteo della gamba posteriore per proteggere la zona lombare e massimizzare lo stretch dell'ileopsoas dopo Deadlift e Dragon Flag."
               },
               {
-                id: 'cp_l2',
-                name: 'Piegamento a gambe divaricate',
-                sanskrit: 'Prasarita Padottanasana dolce',
+                id: "cp-l2",
+                name: "Piegamento a gambe divaricate",
+                sanskrit: "Prasarita Padottanasana dolce",
                 bilateral: false,
-                svgKey: 'prasarita',
+                svgKey: "prasarita",
                 enabled: true,
-                exec: 'Gambe divaricate, scendi con il busto mantenendo il bacino neutro per allungare adduttori e catena posteriore.',
-                tip: 'Sblocca leggermente le ginocchia se i femorali sono rigidi ed evita di arrotondare eccessivamente la zona lombare.'
+                exec: "A gambe ben divaricate con piedi paralleli, scendi lentamente con il busto in avanti mantenendo il bacino neutro per allungare adduttori e catena posteriore.",
+                tip: "Focus: appoggia le mani a terra o su un supporto se necessario; evita di arrotondare eccessivamente la bassa schiena."
               },
               {
-                id: 'cp_l3',
-                name: 'Variante controllata della Cross Pose in piedi',
-                sanskrit: 'Cross Pose controllata',
+                id: "cp-l3",
+                name: "Variante controllata della Cross Pose in piedi",
+                sanskrit: "Cross Pose Controllata",
                 bilateral: true,
-                svgKey: 'cross-pose',
+                svgKey: "cross-pose",
                 enabled: true,
-                exec: 'Eseguila a fine seduta solo se senti il bacino allineato e la zona lombare neutra; tieni le ginocchia più morbide o appoggia le mani a un supporto (panca/parete) se i femorali sono troppo rigidi.',
-                tip: 'Priorità assoluta a bacino allineato e schiena neutra; usa un supporto (panca o parete) senza esitazione se senti tensione lombare.'
+                exec: "Eseguila a fine seduta solo se senti il bacino allineato e la zona lombare neutra; tieni le ginocchia più morbide oppure appoggia una mano a una panca o parete se i femorali sono troppo rigidi.",
+                tip: "Focus: ascolta il feedback della zona lombare e mantieni il 70–80% dell'escursione con respirazione fluida."
               }
             ]
           }
@@ -2394,23 +2492,44 @@
       };
     }
 
+    function getAllLibraryPoses() {
+      const defaults = createBuiltInBlocks();
+      const list = [];
+      Object.values(defaults).forEach((blk) => {
+        ["torso", "limbs"].forEach((dayKey) => {
+          blk[dayKey].poses.forEach((p) => {
+            list.push({ ...p, sourceTag: `${blk.tabLabel} • ${dayKey === "torso" ? "Torso" : "Limbs"}` });
+          });
+        });
+      });
+      return list;
+    }
+
     /* ==========================================================================
-       3. PERSISTENZA STATO (BLOCCHI + PREFERENZE + STORICO)
+       3. PERSISTENZA STATO & MIGRAZIONE NOMI BLOCCHI
        ========================================================================== */
-    const STORAGE_BLOCKS_KEY = 'hatha_pro_blocks_v1';
-    const STORAGE_PREFS_KEY = 'hatha_pro_prefs_v1';
-    const STORAGE_HISTORY_KEY = 'hatha_pro_history_v1';
-
-    let blocksData = loadBlocksData();
-    let prefs = loadPrefs();
-
     function loadBlocksData() {
       const defaults = createBuiltInBlocks();
       try {
         const raw = localStorage.getItem(STORAGE_BLOCKS_KEY);
         if (!raw) return defaults;
         const saved = JSON.parse(raw);
-        return { ...defaults, ...saved };
+        const merged = { ...defaults, ...saved };
+
+        // Migrazione automatica dei nomi predefiniti precedenti in Base / Avanzato / Cross Pose
+        const legacyMap = {
+          base: { oldTab: "Blocco Base", oldTitle: "Blocco Base — Defaticamento Essenziale" },
+          bloccoA: { oldTab: "Blocco A • Avanzato", oldTitle: "Blocco A — Sequenze Avanzate (Mobilità & Recupero)" },
+          bloccoB: { oldTab: "Blocco B • Cross Pose", oldTitle: "Blocco B — Progressione verso Cross Pose in Piedi" }
+        };
+        Object.entries(legacyMap).forEach(([id, legacy]) => {
+          if (merged[id]) {
+            if (merged[id].tabLabel === legacy.oldTab) merged[id].tabLabel = defaults[id].tabLabel;
+            if (merged[id].title === legacy.oldTitle) merged[id].title = defaults[id].title;
+          }
+        });
+
+        return merged;
       } catch (e) {
         return defaults;
       }
@@ -2419,28 +2538,24 @@
     function saveBlocksData() {
       try {
         localStorage.setItem(STORAGE_BLOCKS_KEY, JSON.stringify(blocksData));
-      } catch (e) {}
+      } catch (e) {
+        showToast("Impossibile salvare nello storage locale");
+      }
     }
 
     function loadPrefs() {
-      const def = {
-        activeBlockId: 'base',
-        breaths: 7,
-        inhaleSec: 4,
-        exhaleSec: 6,
-        transitionSec: 8,
-        audioMode: 'voice_tones',
+      const defaultPrefs = {
+        activeBlockId: "base",
+        breathsPerSide: 7,
+        audioMode: "full", // "full" | "chime" | "mute"
         voiceBreathCues: true
       };
       try {
         const raw = localStorage.getItem(STORAGE_PREFS_KEY);
-        if (!raw) return def;
-        const parsed = JSON.parse(raw);
-        if (!blocksData[parsed.activeBlockId]) parsed.activeBlockId = 'base';
-        if (![6, 7, 8].includes(parsed.breaths)) parsed.breaths = 7;
-        return { ...def, ...parsed, inhaleSec: 4, exhaleSec: 6, transitionSec: 8 };
+        if (!raw) return defaultPrefs;
+        return { ...defaultPrefs, ...JSON.parse(raw) };
       } catch (e) {
-        return def;
+        return defaultPrefs;
       }
     }
 
@@ -2459,1252 +2574,1175 @@
       }
     }
 
-    function recordCompletedSession(label, durationSec, totalBreaths) {
+    function saveHistory(entry) {
       try {
         const list = loadHistory();
-        list.unshift({
-          label,
-          durationSec,
-          totalBreaths,
-          date: new Date().toLocaleDateString('it-IT', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
-        });
-        localStorage.setItem(STORAGE_HISTORY_KEY, JSON.stringify(list.slice(0, 20)));
+        list.unshift(entry);
+        localStorage.setItem(STORAGE_HISTORY_KEY, JSON.stringify(list.slice(0, 30)));
       } catch (e) {}
-      renderHistoryBar();
+    }
+
+    let blocksData = loadBlocksData();
+    let prefs = loadPrefs();
+    if (!blocksData[prefs.activeBlockId]) {
+      prefs.activeBlockId = "base";
     }
 
     /* ==========================================================================
-       4. AUDIO ENGINE (WEB AUDIO API) & VOICE ENGINE (WEB SPEECH API)
+       4. MOTORE AUDIO OFFLINE (WEB AUDIO API + SINTESI VOCALE ITALIANA)
        ========================================================================== */
-    const SoundEngine = {
+    const AudioEngine = {
       ctx: null,
+
       init() {
-        if (!this.ctx) {
+        if (!this.ctx && (window.AudioContext || window.webkitAudioContext)) {
           const AudioCtx = window.AudioContext || window.webkitAudioContext;
-          if (AudioCtx) this.ctx = new AudioCtx();
+          this.ctx = new AudioCtx();
         }
-        if (this.ctx && this.ctx.state === 'suspended') {
+        if (this.ctx && this.ctx.state === "suspended") {
           this.ctx.resume().catch(() => {});
         }
       },
-      playBell(freq, duration = 1.4, delay = 0, gainPeak = 0.14) {
-        if (prefs.audioMode === 'silent') return;
+
+      playTone(freq, duration = 0.7, gainPeak = 0.08, delay = 0) {
+        if (prefs.audioMode === "mute") return;
         this.init();
         if (!this.ctx) return;
 
-        const now = this.ctx.currentTime + delay;
-        const osc = this.ctx.createOscillator();
-        const harmonic = this.ctx.createOscillator();
-        const gainNode = this.ctx.createGain();
-        const harmGain = this.ctx.createGain();
+        try {
+          const now = this.ctx.currentTime + delay;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, now);
 
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, now);
-        harmonic.type = 'sine';
-        harmonic.frequency.setValueAtTime(freq * 2, now);
-        harmGain.gain.setValueAtTime(0.18, now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(gainPeak, now + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
 
-        gainNode.gain.setValueAtTime(0.0001, now);
-        gainNode.gain.linearRampToValueAtTime(gainPeak, now + 0.06);
-        gainNode.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-
-        osc.connect(gainNode);
-        harmonic.connect(harmGain);
-        harmGain.connect(gainNode);
-        gainNode.connect(this.ctx.destination);
-
-        osc.start(now);
-        harmonic.start(now);
-        osc.stop(now + duration + 0.05);
-        harmonic.stop(now + duration + 0.05);
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(now);
+          osc.stop(now + duration + 0.05);
+        } catch (e) {}
       },
-      playInhale() {
-        this.playBell(329.63, 1.3, 0, 0.12);
-        this.playBell(440.00, 1.5, 0.18, 0.10);
-      },
-      playExhale() {
-        this.playBell(392.00, 1.3, 0, 0.11);
-        this.playBell(293.66, 1.7, 0.22, 0.10);
-      },
-      playTransition() {
-        this.playBell(440.00, 1.4, 0, 0.14);
-        this.playBell(554.37, 1.6, 0.24, 0.13);
-      },
-      playComplete() {
-        this.playBell(261.63, 2.2, 0, 0.12);
-        this.playBell(329.63, 2.2, 0.16, 0.11);
-        this.playBell(392.00, 2.4, 0.32, 0.11);
-        this.playBell(493.88, 2.8, 0.48, 0.10);
-      }
-    };
 
-    const VoiceEngine = {
-      itVoice: null,
-      init() {
-        if (!('speechSynthesis' in window)) return;
-        const pickVoice = () => {
-          const voices = window.speechSynthesis.getVoices();
-          this.itVoice =
-            voices.find(v => v.lang.toLowerCase().includes('it-it') && (v.name.includes('Google') || v.name.includes('Alice') || v.name.includes('Federica') || v.name.includes('Luca'))) ||
-            voices.find(v => v.lang.toLowerCase().startsWith('it')) ||
-            null;
-        };
-        pickVoice();
-        if (window.speechSynthesis.onvoiceschanged !== undefined) {
-          window.speechSynthesis.onvoiceschanged = pickVoice;
+      playCue(type) {
+        if (prefs.audioMode === "mute") return;
+        if (type === "inhale") {
+          this.playTone(396, 0.75, 0.065, 0);
+        } else if (type === "exhale") {
+          this.playTone(285, 0.95, 0.06, 0);
+        } else if (type === "step") {
+          this.playTone(528, 0.7, 0.08, 0);
+          this.playTone(660, 0.9, 0.07, 0.16);
+        } else if (type === "complete") {
+          this.playTone(432, 0.8, 0.08, 0);
+          this.playTone(540, 0.9, 0.08, 0.18);
+          this.playTone(648, 1.3, 0.09, 0.36);
         }
       },
+
       speak(text, isBreathCue = false) {
-        if (prefs.audioMode !== 'voice_tones') return;
+        if (prefs.audioMode !== "full") return;
         if (isBreathCue && !prefs.voiceBreathCues) return;
-        if (!('speechSynthesis' in window)) return;
+        if (!("speechSynthesis" in window)) return;
 
         try {
           window.speechSynthesis.cancel();
           const utter = new SpeechSynthesisUtterance(text);
-          utter.lang = 'it-IT';
-          if (this.itVoice) utter.voice = this.itVoice;
-          utter.rate = isBreathCue ? 0.98 : 0.94;
-          utter.pitch = 0.98;
-          utter.volume = 1.0;
+          utter.lang = "it-IT";
+          utter.rate = 0.96;
+          utter.pitch = 1.0;
           window.speechSynthesis.speak(utter);
         } catch (e) {}
+      }
+    };
+
+    /* ==========================================================================
+       5. SCREEN WAKE LOCK (SCHERMO SEMPRE ACCESO IN PALESTRA)
+       ========================================================================== */
+    const WakeLockManager = {
+      sentinel: null,
+
+      async request() {
+        const badge = document.getElementById("wake-badge");
+        const txt = document.getElementById("wake-text");
+        if (!("wakeLock" in navigator)) {
+          if (badge) badge.classList.remove("active");
+          if (txt) txt.textContent = "Schermo Auto";
+          return;
+        }
+        try {
+          this.sentinel = await navigator.wakeLock.request("screen");
+          if (badge) badge.classList.add("active");
+          if (txt) txt.textContent = "Schermo Attivo";
+          this.sentinel.addEventListener("release", () => {
+            if (badge) badge.classList.remove("active");
+          });
+        } catch (e) {
+          if (badge) badge.classList.remove("active");
+        }
       },
-      stop() {
-        if ('speechSynthesis' in window) {
-          try { window.speechSynthesis.cancel(); } catch (e) {}
+
+      release() {
+        if (this.sentinel) {
+          this.sentinel.release().catch(() => {});
+          this.sentinel = null;
         }
       }
     };
 
-    /* ==========================================================================
-       5. SCREEN WAKE LOCK API
-       ========================================================================== */
-    let wakeLockSentinel = null;
-
-    async function requestWakeLock() {
-      const badge = document.getElementById('wake-badge');
-      const text = document.getElementById('wake-text');
-      if (!badge || !text) return;
-      if (!('wakeLock' in navigator)) {
-        badge.classList.remove('active');
-        text.textContent = 'Auto-blocco OS';
-        return;
-      }
-      try {
-        wakeLockSentinel = await navigator.wakeLock.request('screen');
-        badge.classList.add('active');
-        text.textContent = 'Schermo Attivo';
-        wakeLockSentinel.addEventListener('release', () => badge.classList.remove('active'));
-      } catch (err) {
-        badge.classList.remove('active');
-        text.textContent = 'Schermo Standard';
-      }
-    }
-
-    function releaseWakeLock() {
-      if (wakeLockSentinel) {
-        wakeLockSentinel.release().catch(() => {});
-        wakeLockSentinel = null;
-      }
-    }
-
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && session.active && !session.paused) {
-        requestWakeLock();
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && sessionState.active && !sessionState.paused) {
+        WakeLockManager.request();
       }
     });
 
     /* ==========================================================================
-       6. RENDER HOME PAGE (TABS BLOCCHI, CARD SEQUENZE, ANTEPRIME ESPANDIBILI)
+       6. UTILITIES UI (VISTE, RIPPLE, SNACKBAR, DIALOGS)
        ========================================================================== */
-    function renderHome() {
-      renderBlockTabs();
-      renderActiveBlockInfo();
-      renderHomeSequenceCards();
-      syncAudioCycleButton();
-      renderHistoryBar();
+    function switchView(viewId) {
+      document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
+      const target = document.getElementById(viewId);
+      if (target) target.classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function renderBlockTabs() {
-      const container = document.getElementById('block-tabs-container');
-      if (!container) return;
-      container.innerHTML = '';
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
 
-      Object.values(blocksData).forEach(blk => {
-        const btn = document.createElement('button');
-        btn.className = `block-tab-btn ${blk.id === prefs.activeBlockId ? 'active' : ''}`;
-        btn.setAttribute('role', 'tab');
-        btn.setAttribute('aria-selected', String(blk.id === prefs.activeBlockId));
-        btn.innerHTML = `
-          <span>${escapeHtml(blk.tabLabel)}</span>
-          <span class="block-tab-tag">${escapeHtml(blk.tag || 'Custom')}</span>
-        `;
-        btn.addEventListener('click', () => {
-          prefs.activeBlockId = blk.id;
-          savePrefs();
-          renderHome();
-        });
-        container.appendChild(btn);
+    function formatTime(sec) {
+      const s = Math.max(0, Math.round(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    document.addEventListener("pointerdown", (e) => {
+      const btn = e.target.closest("button");
+      if (!btn || btn.disabled) return;
+      const rect = btn.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      const ripple = document.createElement("span");
+      ripple.className = "m3-ripple";
+      ripple.style.width = `${size}px`;
+      ripple.style.height = `${size}px`;
+      ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+      ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+      btn.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 600);
+    });
+
+    /* ==========================================================================
+       7. RENDER HOME PAGE (BLOCCHI, CHIPS RESPIRI, CARD SEQUENZE)
+       ========================================================================== */
+    function updateAudioCycleUI() {
+      const label = document.getElementById("audio-cycle-label");
+      if (!label) return;
+      if (prefs.audioMode === "full") {
+        label.textContent = "Voce + Campana";
+      } else if (prefs.audioMode === "chime") {
+        label.textContent = "Solo Campana";
+      } else {
+        label.textContent = "Muto";
+      }
+    }
+
+    function syncBreathChipsUI() {
+      document.querySelectorAll("#breath-chips-group .m3-chip").forEach((chip) => {
+        const val = Number(chip.dataset.val);
+        const isSel = val === prefs.breathsPerSide;
+        chip.classList.toggle("selected", isSel);
+        chip.setAttribute("aria-checked", isSel ? "true" : "false");
       });
     }
 
-    function renderActiveBlockInfo() {
-      const blk = blocksData[prefs.activeBlockId] || blocksData.base;
-      const titleEl = document.getElementById('active-block-title');
-      const subEl = document.getElementById('active-block-subtitle');
-      const drawer = document.getElementById('block-guide-drawer');
+    function calcDayDurationSeconds(dayObj, breaths) {
+      const activePoses = (dayObj.poses || []).filter((p) => p.enabled !== false);
+      let sides = 0;
+      activePoses.forEach((p) => {
+        sides += p.bilateral ? 2 : 1;
+      });
+      if (sides === 0) return 0;
+      // 8s preparazione per lato + (breaths * 10s)
+      return sides * (8 + breaths * 10);
+    }
 
-      if (titleEl) titleEl.textContent = blk.title;
-      if (subEl) subEl.textContent = blk.subtitle;
-
-      if (drawer) {
-        const points = blk.guidePoints && blk.guidePoints.length
-          ? blk.guidePoints
-          : ['Esegui 6-8 respiri lenti per posizione/lato mantenendo il ritmo 4s inspiro / 6s espiro.'];
-
-        drawer.innerHTML = `
-          <strong style="color: var(--md-on-surface);">Linee guida di questo blocco:</strong>
-          <ul>
-            ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
-          </ul>
-        `;
+    function renderHome() {
+      const tabsContainer = document.getElementById("block-tabs-container");
+      const blockIds = Object.keys(blocksData);
+      if (!blocksData[prefs.activeBlockId]) {
+        prefs.activeBlockId = blockIds[0] || "base";
       }
+
+      tabsContainer.innerHTML = blockIds
+        .map((id) => {
+          const b = blocksData[id];
+          const isActive = id === prefs.activeBlockId;
+          return `
+            <button class="block-tab-btn ${isActive ? "active" : ""}" role="tab" aria-selected="${isActive}" onclick="selectHomeBlock('${escapeHtml(id)}')">
+              <span>${escapeHtml(b.tabLabel)}</span>
+              <span class="block-tab-tag">${escapeHtml(b.tag || "Custom")}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      const activeBlock = blocksData[prefs.activeBlockId];
+      document.getElementById("active-block-title").textContent = activeBlock.title;
+      document.getElementById("active-block-subtitle").textContent = activeBlock.subtitle;
+
+      const guideEl = document.getElementById("block-guide-drawer");
+      const pts = activeBlock.guidePoints || [];
+      guideEl.innerHTML = `
+        <strong style="color: var(--md-on-surface);">Regole &amp; Consigli Pratici — ${escapeHtml(activeBlock.tabLabel)}</strong>
+        <ul>
+          ${pts.map((pt) => `<li>${escapeHtml(pt)}</li>`).join("")}
+        </ul>
+      `;
+
+      const cardsContainer = document.getElementById("home-seq-cards");
+      cardsContainer.innerHTML = ["torso", "limbs"]
+        .map((dayKey) => {
+          const dayObj = activeBlock[dayKey];
+          const activePoses = (dayObj.poses || []).filter((p) => p.enabled !== false);
+          const totalSec = calcDayDurationSeconds(dayObj, prefs.breathsPerSide);
+          const minApprox = Math.max(1, Math.round(totalSec / 60));
+
+          const posesHtml =
+            activePoses.length === 0
+              ? `<div style="padding: 14px; color: var(--md-on-surface-variant); font-size: 0.9rem;">Nessuna posizione attiva in questa giornata. Usa "Personalizza" per aggiungerne.</div>`
+              : activePoses
+                  .map(
+                    (pose, idx) => `
+                  <div class="pose-preview-item" id="prev-${dayKey}-${idx}">
+                    <button class="pose-preview-header" onclick="togglePosePreview('prev-${dayKey}-${idx}')" aria-expanded="false">
+                      <div class="pose-preview-left">
+                        <span class="pose-idx-badge mono-num">${idx + 1}</span>
+                        <div class="pose-preview-names">
+                          <span class="pose-preview-title">${escapeHtml(pose.name)}</span>
+                          ${pose.sanskrit ? `<span class="pose-preview-sanskrit">${escapeHtml(pose.sanskrit)}</span>` : ""}
+                        </div>
+                      </div>
+                      <div class="pose-preview-right">
+                        <span class="side-pill">${pose.bilateral ? "Dx & Sx" : "Simmetrica"}</span>
+                        <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg>
+                      </div>
+                    </button>
+                    <div class="pose-preview-details">
+                      <div class="detail-row"><strong>Esecuzione:</strong> ${escapeHtml(pose.exec)}</div>
+                      <div class="detail-row tip-highlight"><strong>Tips:</strong> ${escapeHtml(pose.tip)}</div>
+                    </div>
+                  </div>
+                `
+                  )
+                  .join("");
+
+          return `
+            <article class="seq-card ${dayKey}">
+              <div style="display: flex; flex-direction: column; gap: 14px;">
+                <div class="seq-card-top">
+                  <span class="day-pill">${escapeHtml(dayObj.dayBadge)}</span>
+                  <div class="seq-top-right">
+                    <span class="dur-badge mono-num">~${minApprox} min</span>
+                    <button class="btn-edit-day" onclick="openManager('${escapeHtml(activeBlock.id)}', '${dayKey}')">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                      <span>Personalizza</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="seq-card-title">${escapeHtml(dayObj.title)}</h3>
+                  <p class="seq-card-focus">${escapeHtml(dayObj.focus)}</p>
+                </div>
+
+                <div class="pose-preview-list">${posesHtml}</div>
+              </div>
+
+              <button class="btn-start-seq" ${activePoses.length === 0 ? "disabled" : ""} onclick="startSession('${escapeHtml(activeBlock.id)}', '${dayKey}')">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <span>AVVIA ${dayKey === "torso" ? "TORSO" : "LIMBS"} (${prefs.breathsPerSide} RESPIRI)</span>
+              </button>
+            </article>
+          `;
+        })
+        .join("");
+
+      const history = loadHistory();
+      const histBar = document.getElementById("history-bar");
+      if (history.length > 0) {
+        const last = history[0];
+        histBar.innerHTML = `Ultima sessione: <strong>${escapeHtml(last.label)}</strong> (${last.date}) • Totale completate: <strong>${history.length}</strong>`;
+      } else {
+        histBar.textContent = "Pronto per il tuo primo defaticamento sul tappetino";
+      }
+    }
+
+    function selectHomeBlock(blockId) {
+      prefs.activeBlockId = blockId;
+      savePrefs();
+      renderHome();
     }
 
     function toggleBlockGuide() {
-      const drawer = document.getElementById('block-guide-drawer');
-      if (drawer) drawer.classList.toggle('open');
+      const drawer = document.getElementById("block-guide-drawer");
+      if (drawer) drawer.classList.toggle("open");
     }
 
-    function calcDayDurationLabel(posesList) {
-      const activePoses = posesList.filter(p => p.enabled !== false);
-      if (!activePoses.length) return '0 min';
-      let sideBlocks = 0;
-      activePoses.forEach(p => {
-        sideBlocks += p.bilateral ? 2 : 1;
-      });
-      const singleBreath = prefs.inhaleSec + prefs.exhaleSec;
-      const totalSec = sideBlocks * (prefs.breaths * singleBreath) + sideBlocks * prefs.transitionSec;
-      const mins = Math.floor(totalSec / 60);
-      const secs = totalSec % 60;
-      return secs === 0 ? `~${mins} min` : `~${mins} min ${secs}s`;
-    }
-
-    function renderHomeSequenceCards() {
-      const blk = blocksData[prefs.activeBlockId] || blocksData.base;
-      const grid = document.getElementById('home-seq-cards');
-      if (!grid) return;
-      grid.innerHTML = '';
-
-      ['torso', 'limbs'].forEach(dayKey => {
-        const dayObj = blk[dayKey];
-        const activePoses = dayObj.poses.filter(p => p.enabled !== false);
-        const durLabel = calcDayDurationLabel(dayObj.poses);
-
-        const card = document.createElement('article');
-        card.className = `seq-card ${dayKey}`;
-
-        const posesHtml = activePoses.map((pose, idx) => `
-          <div class="pose-preview-item" id="prev-${dayKey}-${pose.id}">
-            <button class="pose-preview-header" onclick="togglePreviewItem('prev-${dayKey}-${pose.id}')" aria-expanded="false">
-              <div class="pose-preview-left">
-                <span class="pose-idx-badge mono-num">${idx + 1}</span>
-                <div class="pose-preview-names">
-                  <span class="pose-preview-title">${escapeHtml(pose.name)}</span>
-                  ${pose.sanskrit ? `<span class="pose-preview-sanskrit">${escapeHtml(pose.sanskrit)}</span>` : ''}
-                </div>
-              </div>
-              <div class="pose-preview-right">
-                <span class="side-pill">${pose.bilateral ? 'Dx & Sx' : 'Simmetrica'}</span>
-                <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg>
-              </div>
-            </button>
-            <div class="pose-preview-details">
-              <div class="detail-row">
-                <strong>Esecuzione: </strong><span>${escapeHtml(pose.exec)}</span>
-              </div>
-              <div class="detail-row tip-highlight">
-                <strong>Focus &amp; Tips: </strong><span>${escapeHtml(pose.tip)}</span>
-              </div>
-            </div>
-          </div>
-        `).join('');
-
-        card.innerHTML = `
-          <div class="seq-card-top">
-            <span class="day-pill">${escapeHtml(dayObj.dayTag)}</span>
-            <div class="seq-top-right">
-              <span class="dur-badge mono-num">${durLabel}</span>
-              <button class="btn-edit-day" onclick="openManager('${blk.id}', '${dayKey}')" title="Modifica posizioni di questa giornata">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                <span>Personalizza</span>
-              </button>
-            </div>
-          </div>
-
-          <div>
-            <h2 class="seq-card-title">${escapeHtml(dayObj.title)}</h2>
-            <p class="seq-card-focus">${escapeHtml(dayObj.focus)}</p>
-          </div>
-
-          <div class="pose-preview-list">
-            ${activePoses.length ? posesHtml : '<p style="color: var(--md-on-surface-variant); font-size: 0.9rem;">Nessuna posizione attiva. Clicca su Personalizza per aggiungerne.</p>'}
-          </div>
-
-          <button class="btn-start-seq" ${activePoses.length === 0 ? 'disabled' : ''} onclick="startSequence('${blk.id}', '${dayKey}')">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-            <span>AVVIA SEQUENZA ${dayKey === 'torso' ? 'TORSO' : 'LIMBS'}</span>
-          </button>
-        `;
-
-        grid.appendChild(card);
-      });
-    }
-
-    function togglePreviewItem(domId) {
-      const el = document.getElementById(domId);
+    function togglePosePreview(itemId) {
+      const el = document.getElementById(itemId);
       if (!el) return;
-      const expanded = el.classList.toggle('expanded');
-      const btn = el.querySelector('.pose-preview-header');
-      if (btn) btn.setAttribute('aria-expanded', String(expanded));
+      const expanded = el.classList.toggle("expanded");
+      const btn = el.querySelector(".pose-preview-header");
+      if (btn) btn.setAttribute("aria-expanded", expanded ? "true" : "false");
     }
 
-    function renderHistoryBar() {
-      const history = loadHistory();
-      const el = document.getElementById('history-bar');
-      if (!el) return;
-      if (!history.length) {
-        el.textContent = 'Pronto per il tuo primo defaticamento sul tappetino';
-      } else {
-        const last = history[0];
-        el.innerHTML = `<strong>${history.length}</strong> ${history.length === 1 ? 'sessione completata' : 'sessioni completate'} • Ultima: ${escapeHtml(last.label)} (${last.date})`;
+    function initGlobalControls() {
+      const btnAudio = document.getElementById("btn-audio-cycle");
+      if (btnAudio) {
+        btnAudio.addEventListener("click", () => {
+          const modes = ["full", "chime", "mute"];
+          const nextIdx = (modes.indexOf(prefs.audioMode) + 1) % modes.length;
+          prefs.audioMode = modes[nextIdx];
+          savePrefs();
+          updateAudioCycleUI();
+          if (prefs.audioMode !== "mute") AudioEngine.playCue("inhale");
+          showToast(`Audio: ${document.getElementById("audio-cycle-label").textContent}`);
+        });
       }
+
+      document.querySelectorAll("#breath-chips-group .m3-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          prefs.breathsPerSide = Number(chip.dataset.val) || 7;
+          savePrefs();
+          syncBreathChipsUI();
+          renderHome();
+        });
+      });
+
+      updateAudioCycleUI();
+      syncBreathChipsUI();
     }
 
     /* ==========================================================================
-       7. GESTIONE SEQUENZE (SEQUENCE MANAGER CRUD + LIBRERIA)
+       8. GESTORE SEQUENZE (SEQUENCE MANAGER CRUD)
        ========================================================================== */
-    let mgrState = {
-      blockId: 'base',
-      dayKey: 'torso',
+    let managerState = {
+      blockId: "base",
+      dayKey: "torso",
       editingPoseIndex: null
     };
 
-    function openManager(blockId = prefs.activeBlockId, dayKey = 'torso') {
-      mgrState.blockId = blocksData[blockId] ? blockId : 'base';
-      mgrState.dayKey = dayKey;
+    function openManager(blockId, dayKey) {
+      managerState.blockId = blocksData[blockId] ? blockId : prefs.activeBlockId;
+      managerState.dayKey = dayKey || "torso";
+      managerState.editingPoseIndex = null;
       closeSubPanels();
       toggleRenameBlockPanel(false);
-      renderManagerUI();
-      switchView('view-manager');
+      renderManager();
+      switchView("view-manager");
     }
 
     function closeManager() {
-      prefs.activeBlockId = mgrState.blockId;
+      prefs.activeBlockId = managerState.blockId;
       savePrefs();
       renderHome();
-      switchView('view-home');
+      switchView("view-home");
     }
 
-    function onManagerBlockChange(newBlockId) {
-      mgrState.blockId = newBlockId;
+    function renderManager() {
+      const select = document.getElementById("mgr-block-select");
+      const blockIds = Object.keys(blocksData);
+      if (!blocksData[managerState.blockId]) {
+        managerState.blockId = blockIds[0];
+      }
+
+      select.innerHTML = blockIds
+        .map((id) => `<option value="${escapeHtml(id)}" ${id === managerState.blockId ? "selected" : ""}>${escapeHtml(blocksData[id].title)}</option>`)
+        .join("");
+
+      const currentBlock = blocksData[managerState.blockId];
+      const btnReset = document.getElementById("btn-reset-block");
+      const btnDelete = document.getElementById("btn-delete-block");
+      if (currentBlock.builtIn) {
+        btnReset.style.display = "inline-flex";
+        btnDelete.style.display = "none";
+      } else {
+        btnReset.style.display = "none";
+        btnDelete.style.display = "inline-flex";
+      }
+
+      const tabTorso = document.getElementById("mgr-tab-torso");
+      const tabLimbs = document.getElementById("mgr-tab-limbs");
+      tabTorso.className = `day-switch-btn ${managerState.dayKey === "torso" ? "active torso" : ""}`;
+      tabLimbs.className = `day-switch-btn ${managerState.dayKey === "limbs" ? "active limbs" : ""}`;
+
+      const poses = currentBlock[managerState.dayKey].poses || [];
+      const listEl = document.getElementById("mgr-pose-list");
+
+      if (poses.length === 0) {
+        listEl.innerHTML = `<div style="padding: 16px; text-align: center; color: var(--md-on-surface-variant);">Nessuna posizione presente. Aggiungine una dalla libreria o creane una nuova.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = poses
+        .map((p, idx) => {
+          const isEnabled = p.enabled !== false;
+          return `
+            <div class="editor-pose-card ${isEnabled ? "" : "disabled-pose"}">
+              <div class="editor-pose-top">
+                <div class="editor-pose-info">
+                  <span class="pose-idx-badge mono-num" style="background: var(--md-surface-container-highest); color: var(--md-on-surface);">${idx + 1}</span>
+                  <div>
+                    <div style="font-weight: 800; color: var(--md-on-surface);">${escapeHtml(p.name)}</div>
+                    <div style="font-size: 0.78rem; color: var(--md-on-surface-variant);">
+                      ${p.sanskrit ? escapeHtml(p.sanskrit) + " • " : ""}${p.bilateral ? "Destra & Sinistra" : "Simmetrica"}
+                    </div>
+                  </div>
+                </div>
+
+                <div class="editor-controls-row">
+                  <button class="icon-sq-btn" ${idx === 0 ? "disabled" : ""} onclick="movePose(${idx}, -1)" title="Sposta su">↑</button>
+                  <button class="icon-sq-btn" ${idx === poses.length - 1 ? "disabled" : ""} onclick="movePose(${idx}, 1)" title="Sposta giù">↓</button>
+                  <button class="icon-sq-btn ${isEnabled ? "active-toggle" : ""}" onclick="togglePoseEnabled(${idx})">${isEnabled ? "Attiva" : "Esclusa"}</button>
+                  <button class="icon-sq-btn" onclick="openPoseForm(${idx})">Modifica</button>
+                  <button class="icon-sq-btn danger" onclick="deletePose(${idx})">Elimina</button>
+                </div>
+              </div>
+              <div style="font-size: 0.84rem; color: var(--md-on-surface-variant);">${escapeHtml(p.exec)}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function onManagerBlockChange(newId) {
+      managerState.blockId = newId;
       closeSubPanels();
       toggleRenameBlockPanel(false);
-      renderManagerUI();
+      renderManager();
     }
 
     function switchManagerDay(dayKey) {
-      mgrState.dayKey = dayKey;
+      managerState.dayKey = dayKey;
       closeSubPanels();
-      renderManagerUI();
+      renderManager();
     }
 
-    function renderManagerUI() {
-      const sel = document.getElementById('mgr-block-select');
-      if (!sel) return;
-      sel.innerHTML = Object.values(blocksData).map(b =>
-        `<option value="${b.id}" ${b.id === mgrState.blockId ? 'selected' : ''}>${escapeHtml(b.tabLabel)} — ${escapeHtml(b.title)}</option>`
-      ).join('');
+    function duplicateCurrentBlock() {
+      const src = blocksData[managerState.blockId];
+      const newId = "custom_" + Date.now();
+      const copy = JSON.parse(JSON.stringify(src));
+      copy.id = newId;
+      copy.builtIn = false;
+      copy.tabLabel = `${src.tabLabel} (Copia)`;
+      copy.tag = "Custom";
+      copy.title = `${src.title} (Personalizzato)`;
+      blocksData[newId] = copy;
+      managerState.blockId = newId;
+      saveBlocksData();
+      renderManager();
+      showToast("Blocco duplicato! Ora puoi personalizzarlo");
+    }
 
-      const blk = blocksData[mgrState.blockId];
-      document.getElementById('btn-delete-block').style.display = blk.builtIn ? 'none' : 'inline-flex';
-      document.getElementById('btn-reset-block').style.display = blk.builtIn ? 'inline-flex' : 'none';
+    function toggleRenameBlockPanel(forceState) {
+      const panel = document.getElementById("panel-rename-block");
+      const shouldOpen = typeof forceState === "boolean" ? forceState : !panel.classList.contains("open");
+      if (shouldOpen) {
+        closeSubPanels();
+        const blk = blocksData[managerState.blockId];
+        document.getElementById("inp-block-title").value = blk.tabLabel;
+        document.getElementById("inp-block-sub").value = blk.subtitle;
+        panel.classList.add("open");
+      } else {
+        panel.classList.remove("open");
+      }
+    }
 
-      const tBtn = document.getElementById('mgr-tab-torso');
-      const lBtn = document.getElementById('mgr-tab-limbs');
-      tBtn.className = `day-switch-btn ${mgrState.dayKey === 'torso' ? 'active torso' : ''}`;
-      lBtn.className = `day-switch-btn ${mgrState.dayKey === 'limbs' ? 'active limbs' : ''}`;
-
-      const poses = blk[mgrState.dayKey].poses;
-      const listEl = document.getElementById('mgr-pose-list');
-      listEl.innerHTML = '';
-
-      if (!poses.length) {
-        listEl.innerHTML = '<p style="color: var(--md-on-surface-variant); text-align: center; padding: 18px;">Nessuna posizione in questa giornata. Aggiungine una dalla libreria o creane una nuova.</p>';
+    function saveBlockRename() {
+      const newTab = document.getElementById("inp-block-title").value.trim();
+      const newSub = document.getElementById("inp-block-sub").value.trim();
+      if (!newTab) {
+        showToast("Inserisci un nome valido per il blocco");
         return;
       }
+      const blk = blocksData[managerState.blockId];
+      blk.tabLabel = newTab;
+      blk.title = newTab;
+      if (newSub) blk.subtitle = newSub;
+      saveBlocksData();
+      toggleRenameBlockPanel(false);
+      renderManager();
+      showToast("Nome blocco aggiornato");
+    }
 
-      poses.forEach((pose, idx) => {
-        const isEnabled = pose.enabled !== false;
-        const card = document.createElement('div');
-        card.className = `editor-pose-card ${isEnabled ? '' : 'disabled-pose'}`;
-        card.innerHTML = `
-          <div class="editor-pose-top">
-            <div class="editor-pose-info">
-              <span class="pose-idx-badge mono-num" style="background: var(--lavender-container); color: var(--lavender-accent);">${idx + 1}</span>
-              <div>
-                <div style="font-weight: 800; font-size: 1rem; color: var(--md-on-surface);">${escapeHtml(pose.name)}</div>
-                <div style="font-size: 0.82rem; color: var(--md-on-surface-variant);">
-                  ${pose.sanskrit ? `<em>${escapeHtml(pose.sanskrit)}</em> • ` : ''}${pose.bilateral ? 'Bilaterale (Dx & Sx)' : 'Simmetrica'}
-                </div>
-              </div>
-            </div>
+    function resetBuiltInBlock() {
+      const id = managerState.blockId;
+      const defaults = createBuiltInBlocks();
+      if (!defaults[id]) return;
+      openConfirmModal(
+        "Ripristinare il blocco originale?",
+        "Tutte le modifiche alle posizioni di questo blocco torneranno ai valori predefiniti.",
+        () => {
+          blocksData[id] = defaults[id];
+          saveBlocksData();
+          renderManager();
+          showToast("Blocco ripristinato ai valori originali");
+        }
+      );
+    }
 
-            <div class="editor-controls-row">
-              <button class="icon-sq-btn ${isEnabled ? 'active-toggle' : ''}" onclick="togglePoseEnabled(${idx})" title="Attiva o disattiva posizione">
-                ${isEnabled ? 'Attiva' : 'Esclusa'}
-              </button>
-              <button class="icon-sq-btn" ${idx === 0 ? 'disabled' : ''} onclick="movePose(${idx}, -1)" title="Sposta su">↑</button>
-              <button class="icon-sq-btn" ${idx === poses.length - 1 ? 'disabled' : ''} onclick="movePose(${idx}, 1)" title="Sposta giù">↓</button>
-              <button class="icon-sq-btn" onclick="openPoseForm(${idx})">Modifica</button>
-              <button class="icon-sq-btn danger" onclick="removePose(${idx})" title="Rimuovi posizione">✕</button>
-            </div>
-          </div>
-          <div style="font-size: 0.86rem; color: var(--md-on-surface-variant); line-height: 1.45;">
-            <strong style="color: var(--md-on-surface);">Esecuzione:</strong> ${escapeHtml(pose.exec)}<br>
-            <strong style="color: var(--lavender-accent);">Focus &amp; Tips:</strong> ${escapeHtml(pose.tip)}
-          </div>
-        `;
-        listEl.appendChild(card);
-      });
+    function deleteCustomBlock() {
+      const id = managerState.blockId;
+      if (blocksData[id]?.builtIn) return;
+      openConfirmModal(
+        "Eliminare questo blocco personalizzato?",
+        "L'operazione rimuoverà definitivamente il blocco duplicato.",
+        () => {
+          delete blocksData[id];
+          managerState.blockId = "base";
+          saveBlocksData();
+          renderManager();
+          showToast("Blocco eliminato");
+        }
+      );
+    }
+
+    function movePose(idx, dir) {
+      const poses = blocksData[managerState.blockId][managerState.dayKey].poses;
+      const target = idx + dir;
+      if (target < 0 || target >= poses.length) return;
+      [poses[idx], poses[target]] = [poses[target], poses[idx]];
+      saveBlocksData();
+      renderManager();
     }
 
     function togglePoseEnabled(idx) {
-      const poses = blocksData[mgrState.blockId][mgrState.dayKey].poses;
+      const poses = blocksData[managerState.blockId][managerState.dayKey].poses;
       poses[idx].enabled = poses[idx].enabled === false ? true : false;
       saveBlocksData();
-      renderManagerUI();
+      renderManager();
     }
 
-    function movePose(idx, delta) {
-      const poses = blocksData[mgrState.blockId][mgrState.dayKey].poses;
-      const target = idx + delta;
-      if (target < 0 || target >= poses.length) return;
-      const temp = poses[idx];
-      poses[idx] = poses[target];
-      poses[target] = temp;
-      saveBlocksData();
-      renderManagerUI();
-    }
-
-    function removePose(idx) {
-      const poses = blocksData[mgrState.blockId][mgrState.dayKey].poses;
+    function deletePose(idx) {
+      const poses = blocksData[managerState.blockId][managerState.dayKey].poses;
       poses.splice(idx, 1);
       saveBlocksData();
-      renderManagerUI();
-      showToast('Posizione rimossa dalla sequenza');
+      renderManager();
+      showToast("Posizione rimossa");
     }
 
     function closeSubPanels() {
-      const lib = document.getElementById('panel-library');
-      const ed = document.getElementById('panel-pose-editor');
-      if (lib) lib.classList.remove('open');
-      if (ed) ed.classList.remove('open');
+      document.getElementById("panel-library").classList.remove("open");
+      document.getElementById("panel-pose-editor").classList.remove("open");
     }
 
     function openLibraryPanel() {
-      closeSubPanels();
-      const libList = document.getElementById('mgr-library-list');
-      const allBuiltIns = createBuiltInBlocks();
-      const catalog = [];
-      Object.values(allBuiltIns).forEach(b => {
-        b.torso.poses.forEach(p => catalog.push({ ...p, source: `${b.tabLabel} • Torso` }));
-        b.limbs.poses.forEach(p => catalog.push({ ...p, source: `${b.tabLabel} • Limbs` }));
-      });
-
-      libList.innerHTML = catalog.map((item, i) => `
-        <div class="library-item">
-          <div>
-            <div style="font-weight: 700; font-size: 0.94rem;">${escapeHtml(item.name)}</div>
-            <div style="font-size: 0.78rem; color: var(--md-on-surface-variant);">
-              ${escapeHtml(item.source)} • ${item.bilateral ? 'Dx & Sx' : 'Simmetrica'}
+      toggleRenameBlockPanel(false);
+      document.getElementById("panel-pose-editor").classList.remove("open");
+      const lib = getAllLibraryPoses();
+      const listEl = document.getElementById("mgr-library-list");
+      listEl.innerHTML = lib
+        .map(
+          (item, i) => `
+          <div class="library-item">
+            <div style="min-width: 0;">
+              <div style="font-weight: 700; font-size: 0.9rem;">${escapeHtml(item.name)}</div>
+              <div style="font-size: 0.76rem; color: var(--md-on-surface-variant);">${escapeHtml(item.sourceTag)} • ${item.bilateral ? "Dx & Sx" : "Simmetrica"}</div>
             </div>
+            <button class="pill-btn tonal-mint" style="min-height: 36px; padding: 0 12px; font-size: 0.8rem;" onclick="addPoseFromLibrary(${i})">+ Aggiungi</button>
           </div>
-          <button class="pill-btn tonal-mint" style="min-height: 36px;" onclick="addPoseFromCatalog(${i})">+ Aggiungi</button>
-        </div>
-      `).join('');
-
-      window._catalogCache = catalog;
-      document.getElementById('panel-library').classList.add('open');
+        `
+        )
+        .join("");
+      document.getElementById("panel-library").classList.add("open");
     }
 
-    function addPoseFromCatalog(catIdx) {
-      const item = window._catalogCache[catIdx];
-      if (!item) return;
-      const clone = {
-        id: 'pose_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
-        name: item.name,
-        sanskrit: item.sanskrit,
-        bilateral: item.bilateral,
-        svgKey: item.svgKey,
-        enabled: true,
-        exec: item.exec,
-        tip: item.tip
+    function addPoseFromLibrary(libIdx) {
+      const lib = getAllLibraryPoses();
+      const chosen = lib[libIdx];
+      if (!chosen) return;
+      const copy = {
+        ...chosen,
+        id: "pose_" + Date.now() + "_" + Math.floor(Math.random() * 999),
+        enabled: true
       };
-      blocksData[mgrState.blockId][mgrState.dayKey].poses.push(clone);
+      delete copy.sourceTag;
+      blocksData[managerState.blockId][managerState.dayKey].poses.push(copy);
       saveBlocksData();
-      renderManagerUI();
-      showToast(`Aggiunta: ${clone.name}`);
+      renderManager();
+      showToast(`Aggiunta: ${copy.name}`);
     }
 
     function openPoseForm(poseIdx) {
-      closeSubPanels();
-      mgrState.editingPoseIndex = poseIdx;
-      const panel = document.getElementById('panel-pose-editor');
+      toggleRenameBlockPanel(false);
+      document.getElementById("panel-library").classList.remove("open");
+      managerState.editingPoseIndex = poseIdx;
 
-      if (poseIdx === null) {
-        document.getElementById('pose-form-heading').textContent = 'Nuova Posizione Personalizzata';
-        document.getElementById('inp-pose-name').value = '';
-        document.getElementById('inp-pose-sanskrit').value = '';
-        document.getElementById('inp-pose-bilateral').value = 'true';
-        document.getElementById('inp-pose-svg').value = 'cat-cow';
-        document.getElementById('inp-pose-exec').value = '';
-        document.getElementById('inp-pose-tip').value = '';
+      const heading = document.getElementById("pose-form-heading");
+      if (poseIdx !== null && poseIdx !== undefined) {
+        const p = blocksData[managerState.blockId][managerState.dayKey].poses[poseIdx];
+        heading.textContent = "Modifica Posizione";
+        document.getElementById("inp-pose-name").value = p.name || "";
+        document.getElementById("inp-pose-sanskrit").value = p.sanskrit || "";
+        document.getElementById("inp-pose-bilateral").value = p.bilateral ? "true" : "false";
+        document.getElementById("inp-pose-svg").value = p.svgKey || "cat-cow";
+        document.getElementById("inp-pose-exec").value = p.exec || "";
+        document.getElementById("inp-pose-tip").value = p.tip || "";
       } else {
-        const pose = blocksData[mgrState.blockId][mgrState.dayKey].poses[poseIdx];
-        document.getElementById('pose-form-heading').textContent = `Modifica: ${pose.name}`;
-        document.getElementById('inp-pose-name').value = pose.name;
-        document.getElementById('inp-pose-sanskrit').value = pose.sanskrit || '';
-        document.getElementById('inp-pose-bilateral').value = String(Boolean(pose.bilateral));
-        document.getElementById('inp-pose-svg').value = pose.svgKey || 'cat-cow';
-        document.getElementById('inp-pose-exec').value = pose.exec;
-        document.getElementById('inp-pose-tip').value = pose.tip;
+        heading.textContent = "Nuova Posizione Personalizzata";
+        document.getElementById("inp-pose-name").value = "";
+        document.getElementById("inp-pose-sanskrit").value = "";
+        document.getElementById("inp-pose-bilateral").value = "true";
+        document.getElementById("inp-pose-svg").value = "cat-cow";
+        document.getElementById("inp-pose-exec").value = "";
+        document.getElementById("inp-pose-tip").value = "";
       }
 
-      panel.classList.add('open');
+      document.getElementById("panel-pose-editor").classList.add("open");
     }
 
     function savePoseForm() {
-      const name = document.getElementById('inp-pose-name').value.trim();
-      const sanskrit = document.getElementById('inp-pose-sanskrit').value.trim();
-      const bilateral = document.getElementById('inp-pose-bilateral').value === 'true';
-      const svgKey = document.getElementById('inp-pose-svg').value;
-      const exec = document.getElementById('inp-pose-exec').value.trim();
-      const tip = document.getElementById('inp-pose-tip').value.trim();
+      const name = document.getElementById("inp-pose-name").value.trim();
+      const sanskrit = document.getElementById("inp-pose-sanskrit").value.trim();
+      const bilateral = document.getElementById("inp-pose-bilateral").value === "true";
+      const svgKey = document.getElementById("inp-pose-svg").value;
+      const exec = document.getElementById("inp-pose-exec").value.trim();
+      const tip = document.getElementById("inp-pose-tip").value.trim();
 
-      if (!name || !exec || !tip) {
-        showToast('Compila Nome, Esecuzione e Focus & Tips');
+      if (!name || !exec) {
+        showToast("Inserisci almeno nome e descrizione dell'esecuzione");
         return;
       }
 
-      const poses = blocksData[mgrState.blockId][mgrState.dayKey].poses;
-      if (mgrState.editingPoseIndex === null) {
+      const poses = blocksData[managerState.blockId][managerState.dayKey].poses;
+      if (managerState.editingPoseIndex !== null) {
+        const existing = poses[managerState.editingPoseIndex];
+        poses[managerState.editingPoseIndex] = {
+          ...existing,
+          name,
+          sanskrit,
+          bilateral,
+          svgKey,
+          exec,
+          tip: tip || "Respira lentamente: 4 secondi inspiro dal naso, 6 secondi espiro."
+        };
+        showToast("Posizione aggiornata");
+      } else {
         poses.push({
-          id: 'custom_pose_' + Date.now(),
+          id: "custom_pose_" + Date.now(),
           name,
           sanskrit,
           bilateral,
           svgKey,
           enabled: true,
           exec,
-          tip
+          tip: tip || "Respira lentamente: 4 secondi inspiro dal naso, 6 secondi espiro."
         });
-        showToast('Posizione creata e aggiunta');
-      } else {
-        const target = poses[mgrState.editingPoseIndex];
-        poses[mgrState.editingPoseIndex] = { ...target, name, sanskrit, bilateral, svgKey, exec, tip };
-        showToast('Posizione aggiornata');
+        showToast("Nuova posizione creata");
       }
 
       saveBlocksData();
       closeSubPanels();
-      renderManagerUI();
-    }
-
-    function duplicateCurrentBlock() {
-      const src = blocksData[mgrState.blockId];
-      const newId = 'custom_' + Date.now();
-      const copy = JSON.parse(JSON.stringify(src));
-      copy.id = newId;
-      copy.builtIn = false;
-      copy.tabLabel = `${src.tabLabel} (Copia)`;
-      copy.tag = 'Custom';
-      copy.title = `${src.title} — Personalizzato`;
-
-      blocksData[newId] = copy;
-      mgrState.blockId = newId;
-      prefs.activeBlockId = newId;
-      saveBlocksData();
-      savePrefs();
-      renderManagerUI();
-      showToast('Blocco duplicato! Ora puoi personalizzarlo');
-    }
-
-    function toggleRenameBlockPanel(forceState) {
-      const panel = document.getElementById('panel-rename-block');
-      if (!panel) return;
-      const shouldOpen = forceState !== undefined ? forceState : !panel.classList.contains('open');
-      if (shouldOpen) {
-        const blk = blocksData[mgrState.blockId];
-        document.getElementById('inp-block-title').value = blk.tabLabel;
-        document.getElementById('inp-block-sub').value = blk.subtitle;
-        panel.classList.add('open');
-      } else {
-        panel.classList.remove('open');
-      }
-    }
-
-    function saveBlockRename() {
-      const newTab = document.getElementById('inp-block-title').value.trim();
-      const newSub = document.getElementById('inp-block-sub').value.trim();
-      if (!newTab) {
-        showToast('Inserisci un nome valido per il blocco');
-        return;
-      }
-      const blk = blocksData[mgrState.blockId];
-      blk.tabLabel = newTab;
-      blk.title = newTab;
-      if (newSub) blk.subtitle = newSub;
-      saveBlocksData();
-      toggleRenameBlockPanel(false);
-      renderManagerUI();
-      showToast('Nome blocco aggiornato');
-    }
-
-    function deleteCustomBlock() {
-      const blk = blocksData[mgrState.blockId];
-      if (!blk || blk.builtIn) return;
-      openConfirmModal(
-        'Eliminare questo blocco?',
-        `Il blocco personalizzato "${blk.tabLabel}" verrà rimosso definitivamente.`,
-        () => {
-          delete blocksData[mgrState.blockId];
-          mgrState.blockId = 'base';
-          prefs.activeBlockId = 'base';
-          saveBlocksData();
-          savePrefs();
-          renderManagerUI();
-          showToast('Blocco personalizzato eliminato');
-        }
-      );
-    }
-
-    function resetBuiltInBlock() {
-      const blk = blocksData[mgrState.blockId];
-      if (!blk || !blk.builtIn) return;
-      openConfirmModal(
-        'Ripristinare valori predefiniti?',
-        `Tutte le modifiche apportate a "${blk.tabLabel}" verranno riportate allo stato originale.`,
-        () => {
-          const fresh = createBuiltInBlocks()[mgrState.blockId];
-          blocksData[mgrState.blockId] = fresh;
-          saveBlocksData();
-          renderManagerUI();
-          showToast('Blocco ripristinato ai valori predefiniti');
-        }
-      );
+      renderManager();
     }
 
     /* ==========================================================================
-       8. MOTORE DI ESECUZIONE SEQUENZA & PACER RESPIRATORIO
+       9. PLAYER GUIDATO IN PALESTRA (PACER 4S/6S + TRANSIZIONI 8S + VOCE)
        ========================================================================== */
-    let session = {
+    const INHALE_SEC = 4;
+    const EXHALE_SEC = 6;
+    const BREATH_CYCLE_SEC = INHALE_SEC + EXHALE_SEC; // 10s
+    const TRANSITION_SEC = 8;
+
+    let sessionState = {
       active: false,
       paused: false,
-      blockId: 'base',
-      dayKey: 'torso',
+      blockId: "base",
+      dayKey: "torso",
+      sessionLabel: "",
       steps: [],
       stepIndex: 0,
-      targetBreaths: 7,
-      currentBreath: 1,
-      subPhase: 'PREP',
+      mode: "transition", // "transition" | "breath"
       phaseElapsed: 0,
-      phaseDuration: 8,
-      lastFrameTime: 0,
-      rafId: null,
+      currentBreath: 1,
+      targetBreaths: 7,
+      lastVoiceTag: "",
       totalElapsedSec: 0,
-      completedBreathsCount: 0
+      completedBreathsCount: 0,
+      rafId: null,
+      lastTickTime: 0
     };
-
-    function buildSessionSteps(blockId, dayKey) {
-      const blk = blocksData[blockId] || blocksData.base;
-      const activePoses = blk[dayKey].poses.filter(p => p.enabled !== false);
-      const flat = [];
-
-      activePoses.forEach((pose, pIdx) => {
-        const sides = pose.bilateral
-          ? [
-              { key: 'right', badge: 'LATO DESTRO', voiceLabel: 'lato destro' },
-              { key: 'left', badge: 'LATO SINISTRO', voiceLabel: 'lato sinistro' }
-            ]
-          : [{ key: 'sym', badge: 'SIMMETRICA', voiceLabel: '' }];
-
-        sides.forEach((s, sIdx) => {
-          if (sIdx > 0) {
-            flat.push({
-              type: 'TRANSITION',
-              poseName: pose.name,
-              sanskrit: pose.sanskrit || '',
-              badge: 'CAMBIO LATO • 8s',
-              nextBadge: s.badge,
-              svgHtml: getPoseSvg(pose.svgKey, s.key),
-              exec: pose.exec,
-              tip: pose.tip,
-              voiceText: `Cambio lato per ${pose.name}. Passa al ${s.voiceLabel}.`
-            });
-          } else if (pIdx > 0) {
-            flat.push({
-              type: 'TRANSITION',
-              poseName: pose.name,
-              sanskrit: pose.sanskrit || '',
-              badge: 'PROSSIMA POSIZIONE • 8s',
-              nextBadge: s.badge,
-              svgHtml: getPoseSvg(pose.svgKey, s.key),
-              exec: pose.exec,
-              tip: pose.tip,
-              voiceText: `Prossima posizione: ${pose.name}${s.voiceLabel ? ', ' + s.voiceLabel : ''}. ${pose.exec}`
-            });
-          }
-
-          flat.push({
-            type: 'POSE',
-            poseName: pose.name,
-            sanskrit: pose.sanskrit || '',
-            badge: s.badge,
-            svgHtml: getPoseSvg(pose.svgKey, s.key),
-            exec: pose.exec,
-            tip: pose.tip,
-            voiceIntro: `${pose.name}${s.voiceLabel ? ', ' + s.voiceLabel : ''}. ${pose.exec}`
-          });
-        });
-      });
-
-      return flat;
-    }
 
     function applyPlayerAccent(dayKey) {
       const root = document.documentElement;
-      if (dayKey === 'limbs') {
-        root.style.setProperty('--accent', 'var(--limbs-accent)');
-        root.style.setProperty('--on-accent', 'var(--limbs-on-accent)');
-        root.style.setProperty('--accent-container', 'var(--limbs-container)');
-        root.style.setProperty('--on-accent-container', 'var(--limbs-on-container)');
-        root.style.setProperty('--accent-glow', 'var(--limbs-glow)');
+      if (dayKey === "limbs") {
+        root.style.setProperty("--accent", "var(--limbs-accent)");
+        root.style.setProperty("--on-accent", "var(--limbs-on-accent)");
+        root.style.setProperty("--accent-container", "var(--limbs-container)");
+        root.style.setProperty("--on-accent-container", "var(--limbs-on-container)");
+        root.style.setProperty("--accent-glow", "var(--limbs-glow)");
       } else {
-        root.style.setProperty('--accent', 'var(--torso-accent)');
-        root.style.setProperty('--on-accent', 'var(--torso-on-accent)');
-        root.style.setProperty('--accent-container', 'var(--torso-container)');
-        root.style.setProperty('--on-accent-container', 'var(--torso-on-container)');
-        root.style.setProperty('--accent-glow', 'var(--torso-glow)');
+        root.style.setProperty("--accent", "var(--torso-accent)");
+        root.style.setProperty("--on-accent", "var(--torso-on-accent)");
+        root.style.setProperty("--accent-container", "var(--torso-container)");
+        root.style.setProperty("--on-accent-container", "var(--torso-on-container)");
+        root.style.setProperty("--accent-glow", "var(--torso-glow)");
       }
     }
 
-    function startSequence(blockId, dayKey) {
-      SoundEngine.init();
-      VoiceEngine.init();
-
-      const steps = buildSessionSteps(blockId, dayKey);
-      if (!steps.length) {
-        showToast('Nessuna posizione attiva in questa sequenza');
-        return;
-      }
-
+    function startSession(blockId, dayKey) {
       const blk = blocksData[blockId];
-      applyPlayerAccent(dayKey);
-
-      session.active = true;
-      session.paused = false;
-      session.blockId = blockId;
-      session.dayKey = dayKey;
-      session.steps = steps;
-      session.stepIndex = 0;
-      session.totalElapsedSec = 0;
-      session.completedBreathsCount = 0;
-
-      document.getElementById('sess-seq-title').textContent = `${blk.tabLabel} • ${blk[dayKey].title}`;
-      updatePauseButtonUI();
-      updateBreathVoiceButtonUI();
-
-      switchView('view-session');
-      requestWakeLock();
-      renderStepSegments();
-      enterStep(0, true);
-
-      session.lastFrameTime = performance.now();
-      if (session.rafId) cancelAnimationFrame(session.rafId);
-      session.rafId = requestAnimationFrame(tickSession);
-    }
-
-    function enterStep(index, isInitialPrep = false) {
-      if (index >= session.steps.length) {
-        finishSession();
+      if (!blk) return;
+      const dayObj = blk[dayKey];
+      const activePoses = (dayObj.poses || []).filter((p) => p.enabled !== false);
+      if (activePoses.length === 0) {
+        showToast("Nessuna posizione attiva in questa sequenza");
         return;
       }
 
-      session.stepIndex = index;
-      const step = session.steps[index];
-      session.targetBreaths = prefs.breaths;
-      session.currentBreath = 1;
+      const steps = [];
+      activePoses.forEach((pose, poseIdx) => {
+        if (pose.bilateral) {
+          steps.push({
+            poseIdx: poseIdx + 1,
+            totalPoses: activePoses.length,
+            side: "right",
+            sideLabel: "LATO DESTRO",
+            pose
+          });
+          steps.push({
+            poseIdx: poseIdx + 1,
+            totalPoses: activePoses.length,
+            side: "left",
+            sideLabel: "LATO SINISTRO",
+            pose
+          });
+        } else {
+          steps.push({
+            poseIdx: poseIdx + 1,
+            totalPoses: activePoses.length,
+            side: "sym",
+            sideLabel: "SIMMETRICA",
+            pose
+          });
+        }
+      });
 
-      const poseStepsOnly = session.steps.filter(s => s.type === 'POSE');
-      const currentPoseOrder = Math.max(1, session.steps.slice(0, index + 1).filter(s => s.type === 'POSE').length + (step.type === 'TRANSITION' ? 1 : 0));
-      document.getElementById('step-counter-label').textContent = `Posizione ${Math.min(currentPoseOrder, poseStepsOnly.length)}/${poseStepsOnly.length}`;
-      document.getElementById('step-pose-short').textContent = step.poseName;
+      applyPlayerAccent(dayKey);
+      AudioEngine.init();
+      WakeLockManager.request();
 
-      const badgeEl = document.getElementById('active-side-badge');
-      badgeEl.textContent = step.badge;
-      badgeEl.classList.toggle('is-transition', step.type === 'TRANSITION');
+      sessionState = {
+        active: true,
+        paused: false,
+        blockId,
+        dayKey,
+        sessionLabel: `${blk.tabLabel} • ${dayKey === "torso" ? "Giorni Torso" : "Giorni Limbs"}`,
+        steps,
+        stepIndex: 0,
+        mode: "transition",
+        phaseElapsed: 0,
+        currentBreath: 1,
+        targetBreaths: prefs.breathsPerSide,
+        lastVoiceTag: "",
+        totalElapsedSec: 0,
+        completedBreathsCount: 0,
+        rafId: null,
+        lastTickTime: performance.now()
+      };
 
-      document.getElementById('active-pose-name').textContent = step.poseName;
-      document.getElementById('active-pose-sanskrit').textContent = step.sanskrit;
-      document.getElementById('active-svg-container').innerHTML = step.svgHtml;
-      document.getElementById('active-pose-exec').textContent = step.exec;
-      document.getElementById('active-pose-tip').textContent = step.tip;
+      document.getElementById("sess-seq-title").textContent = sessionState.sessionLabel;
+      updatePauseButtonUI();
+      updateVoiceBreathToggleUI();
+      buildStepperSegments();
+      enterStep(0, true);
+      switchView("view-session");
+      startLoop();
+    }
 
-      const transBanner = document.getElementById('transition-banner');
-      const transTitle = document.getElementById('transition-banner-title');
-      const transSub = document.getElementById('transition-banner-sub');
-      updateStepSegmentsUI();
+    function buildStepperSegments() {
+      const track = document.getElementById("step-segments");
+      track.innerHTML = sessionState.steps
+        .map((_, idx) => `<div class="stepper-seg" id="seg-${idx}"><div class="stepper-seg-fill" id="seg-fill-${idx}"></div></div>`)
+        .join("");
+    }
 
-      if (step.type === 'TRANSITION') {
-        session.subPhase = 'TRANSITION';
-        session.phaseElapsed = 0;
-        session.phaseDuration = prefs.transitionSec;
-        document.getElementById('breath-phase-text').textContent = 'PREPARATI';
-        document.getElementById('breath-counter-pill').textContent = `In arrivo: ${step.nextBadge}`;
-        transTitle.textContent = `${step.badge}`;
-        transSub.textContent = `${step.poseName} • ${step.nextBadge}`;
-        transBanner.classList.add('visible');
-        setOrbScale(0.62);
-        SoundEngine.playTransition();
-        VoiceEngine.speak(step.voiceText, false);
-      } else if (isInitialPrep) {
-        session.subPhase = 'PREP';
-        session.phaseElapsed = 0;
-        session.phaseDuration = prefs.transitionSec;
-        document.getElementById('breath-phase-text').textContent = 'PREPARATI';
-        document.getElementById('breath-counter-pill').textContent = 'Posizionati sul tappetino';
-        transTitle.textContent = 'Preparazione iniziale • 8s';
-        transSub.textContent = `${step.poseName} (${step.badge})`;
-        transBanner.classList.add('visible');
-        setOrbScale(0.62);
-        SoundEngine.playTransition();
-        VoiceEngine.speak(`Posizione uno: ${step.voiceIntro}`, false);
+    function enterStep(idx, withTransition = true) {
+      sessionState.stepIndex = idx;
+      sessionState.currentBreath = 1;
+      sessionState.targetBreaths = prefs.breathsPerSide;
+      sessionState.phaseElapsed = 0;
+      sessionState.lastVoiceTag = "";
+      sessionState.mode = withTransition ? "transition" : "breath";
+
+      const step = sessionState.steps[idx];
+      document.getElementById("step-counter-label").textContent = `Posizione ${step.poseIdx}/${step.totalPoses}`;
+      document.getElementById("step-pose-short").textContent = step.pose.name;
+      document.getElementById("active-pose-name").textContent = step.pose.name;
+      document.getElementById("active-pose-sanskrit").textContent = step.pose.sanskrit || "";
+      document.getElementById("active-pose-exec").textContent = step.pose.exec;
+      document.getElementById("active-pose-tip").textContent = step.pose.tip;
+      document.getElementById("active-svg-container").innerHTML = getPoseSvg(step.pose.svgKey, step.side);
+
+      const sideBadge = document.getElementById("active-side-badge");
+      const banner = document.getElementById("transition-banner");
+
+      if (withTransition) {
+        sideBadge.textContent = `PREPARAZIONE • ${step.sideLabel}`;
+        sideBadge.classList.add("is-transition");
+        banner.classList.add("visible");
+        document.getElementById("transition-banner-title").textContent = `Preparazione • ${TRANSITION_SEC}s`;
+        document.getElementById("transition-banner-sub").textContent = `${step.pose.name} (${step.sideLabel})`;
+
+        AudioEngine.playCue("step");
+        const sideSpeech =
+          step.side === "right"
+            ? "Lato destro."
+            : step.side === "left"
+            ? "Cambio lato. Lato sinistro."
+            : "Posizione simmetrica.";
+        AudioEngine.speak(`Prossima posizione: ${step.pose.name}. ${sideSpeech} Prendi posizione.`, false);
       } else {
-        transBanner.classList.remove('visible');
-        startInhalePhase(true);
+        sideBadge.textContent = step.sideLabel;
+        sideBadge.classList.remove("is-transition");
+        banner.classList.remove("visible");
+        triggerBreathStart(1);
       }
+
+      updateStepperUI();
+      updatePlayerVisuals();
     }
 
     function skipTransition() {
-      const transBanner = document.getElementById('transition-banner');
-      if (session.subPhase === 'PREP') {
-        transBanner.classList.remove('visible');
-        startInhalePhase(true);
-      } else if (session.subPhase === 'TRANSITION') {
-        transBanner.classList.remove('visible');
-        enterStep(session.stepIndex + 1, false);
-      }
+      if (!sessionState.active || sessionState.mode !== "transition") return;
+      sessionState.mode = "breath";
+      sessionState.phaseElapsed = 0;
+      sessionState.currentBreath = 1;
+      sessionState.lastVoiceTag = "";
+
+      const step = sessionState.steps[sessionState.stepIndex];
+      const sideBadge = document.getElementById("active-side-badge");
+      sideBadge.textContent = step.sideLabel;
+      sideBadge.classList.remove("is-transition");
+      document.getElementById("transition-banner").classList.remove("visible");
+
+      triggerBreathStart(1);
+      updatePlayerVisuals();
     }
 
-    function startInhalePhase(speakBreath = true) {
-      session.subPhase = 'INHALE';
-      session.phaseElapsed = 0;
-      session.phaseDuration = prefs.inhaleSec;
-      document.getElementById('transition-banner').classList.remove('visible');
-
-      document.getElementById('breath-phase-text').textContent = 'INSPIRA DAL NASO';
-      document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
-
-      SoundEngine.playInhale();
-      if (speakBreath) VoiceEngine.speak('Inspira', true);
+    function triggerBreathStart(breathNum) {
+      sessionState.currentBreath = breathNum;
+      sessionState.phaseElapsed = 0;
+      sessionState.lastVoiceTag = "inhale";
+      AudioEngine.playCue("inhale");
+      AudioEngine.speak("Inspira dal naso", true);
     }
 
-    function startExhalePhase() {
-      session.subPhase = 'EXHALE';
-      session.phaseElapsed = 0;
-      session.phaseDuration = prefs.exhaleSec;
+    function startLoop() {
+      cancelAnimationFrame(sessionState.rafId);
+      sessionState.lastTickTime = performance.now();
 
-      document.getElementById('breath-phase-text').textContent = 'ESPIRA LENTAMENTE';
-      SoundEngine.playExhale();
-      VoiceEngine.speak('Espira', true);
-    }
+      const tick = (now) => {
+        if (!sessionState.active) return;
+        const dt = Math.min(0.25, (now - sessionState.lastTickTime) / 1000);
+        sessionState.lastTickTime = now;
 
-    function tickSession(now) {
-      if (!session.active) return;
-
-      const dt = (now - session.lastFrameTime) / 1000;
-      session.lastFrameTime = now;
-
-      if (!session.paused) {
-        session.phaseElapsed += dt;
-        session.totalElapsedSec += dt;
-
-        const remaining = Math.max(0, session.phaseDuration - session.phaseElapsed);
-        document.getElementById('breath-seconds-text').textContent = Math.ceil(remaining);
-
-        const progress = Math.min(1, session.phaseElapsed / session.phaseDuration);
-        document.getElementById('single-breath-fill').style.width = `${(progress * 100).toFixed(1)}%`;
-
-        if (session.subPhase === 'INHALE') {
-          const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
-          setOrbScale(0.58 + 0.42 * eased);
-        } else if (session.subPhase === 'EXHALE') {
-          const eased = 0.5 - 0.5 * Math.cos(Math.PI * progress);
-          setOrbScale(1.0 - 0.42 * eased);
-        } else {
-          const pulse = 0.62 + 0.04 * Math.sin(session.phaseElapsed * 3);
-          setOrbScale(pulse);
+        if (!sessionState.paused) {
+          advanceSessionTime(dt);
+          updatePlayerVisuals();
         }
 
-        updateRemainingTotalUI();
+        sessionState.rafId = requestAnimationFrame(tick);
+      };
 
-        if (session.phaseElapsed >= session.phaseDuration) {
-          handlePhaseCompletion();
-        }
-      }
-
-      session.rafId = requestAnimationFrame(tickSession);
+      sessionState.rafId = requestAnimationFrame(tick);
     }
 
-    function handlePhaseCompletion() {
-      if (session.subPhase === 'PREP') {
-        startInhalePhase(true);
-      } else if (session.subPhase === 'TRANSITION') {
-        enterStep(session.stepIndex + 1, false);
-      } else if (session.subPhase === 'INHALE') {
-        startExhalePhase();
-      } else if (session.subPhase === 'EXHALE') {
-        session.completedBreathsCount++;
-        if (session.currentBreath < session.targetBreaths) {
-          session.currentBreath++;
-          startInhalePhase(true);
+    function advanceSessionTime(dt) {
+      sessionState.totalElapsedSec += dt;
+      sessionState.phaseElapsed += dt;
+
+      if (sessionState.mode === "transition") {
+        if (sessionState.phaseElapsed >= TRANSITION_SEC) {
+          skipTransition();
+        }
+        return;
+      }
+
+      // Modalità Respiro: 0..4s Inspiro, 4..10s Espiro
+      if (sessionState.phaseElapsed >= INHALE_SEC && sessionState.lastVoiceTag !== "exhale") {
+        sessionState.lastVoiceTag = "exhale";
+        AudioEngine.playCue("exhale");
+        AudioEngine.speak("Espira lentamente", true);
+      }
+
+      if (sessionState.phaseElapsed >= BREATH_CYCLE_SEC) {
+        sessionState.completedBreathsCount += 1;
+        if (sessionState.currentBreath < sessionState.targetBreaths) {
+          triggerBreathStart(sessionState.currentBreath + 1);
         } else {
-          enterStep(session.stepIndex + 1, false);
+          // Fine step corrente -> passa allo step successivo o completa
+          if (sessionState.stepIndex + 1 < sessionState.steps.length) {
+            enterStep(sessionState.stepIndex + 1, true);
+          } else {
+            completeSession();
+          }
         }
       }
     }
 
-    function setOrbScale(scale) {
-      const s = scale.toFixed(4);
-      document.getElementById('pacer-orb').style.transform = `scale(${s})`;
-      document.getElementById('pacer-halo').style.transform = `scale(${(scale * 1.06).toFixed(4)})`;
-    }
-
-    function renderStepSegments() {
-      const container = document.getElementById('step-segments');
-      container.innerHTML = '';
-      session.steps.forEach((st, i) => {
-        if (st.type === 'TRANSITION') return;
-        const seg = document.createElement('div');
-        seg.className = 'stepper-seg';
-        seg.dataset.stepIdx = i;
-        seg.innerHTML = '<div class="stepper-seg-fill"></div>';
-        container.appendChild(seg);
-      });
-    }
-
-    function updateStepSegmentsUI() {
-      const segs = document.querySelectorAll('#step-segments .stepper-seg');
-      segs.forEach(seg => {
-        const idx = Number(seg.dataset.stepIdx);
-        seg.classList.remove('done', 'current');
-        const fill = seg.querySelector('.stepper-seg-fill');
-        if (idx < session.stepIndex) {
-          seg.classList.add('done');
-          fill.style.width = '100%';
-        } else if (idx === session.stepIndex) {
-          seg.classList.add('current');
-          const pct = ((session.currentBreath - 1) / session.targetBreaths) * 100;
-          fill.style.width = `${pct}%`;
+    function updateStepperUI() {
+      sessionState.steps.forEach((_, idx) => {
+        const seg = document.getElementById(`seg-${idx}`);
+        const fill = document.getElementById(`seg-fill-${idx}`);
+        if (!seg || !fill) return;
+        seg.classList.remove("done", "current");
+        if (idx < sessionState.stepIndex) {
+          seg.classList.add("done");
+          fill.style.width = "100%";
+        } else if (idx === sessionState.stepIndex) {
+          seg.classList.add("current");
         } else {
-          fill.style.width = '0%';
+          fill.style.width = "0%";
         }
       });
     }
 
-    function updateRemainingTotalUI() {
-      const singleBreathDur = prefs.inhaleSec + prefs.exhaleSec;
-      let rem = 0;
+    function updatePlayerVisuals() {
+      const orb = document.getElementById("pacer-orb");
+      const halo = document.getElementById("pacer-halo");
+      const phaseLbl = document.getElementById("breath-phase-text");
+      const secLbl = document.getElementById("breath-seconds-text");
+      const barFill = document.getElementById("single-breath-fill");
+      const countPill = document.getElementById("breath-counter-pill");
+      const segFill = document.getElementById(`seg-fill-${sessionState.stepIndex}`);
 
-      const curStep = session.steps[session.stepIndex];
-      if (curStep) {
-        if (session.subPhase === 'PREP' || session.subPhase === 'TRANSITION') {
-          rem += Math.max(0, session.phaseDuration - session.phaseElapsed);
-          if (session.subPhase === 'PREP') rem += session.targetBreaths * singleBreathDur;
-        } else if (session.subPhase === 'INHALE') {
-          rem += Math.max(0, session.phaseDuration - session.phaseElapsed) + prefs.exhaleSec;
-          rem += Math.max(0, session.targetBreaths - session.currentBreath) * singleBreathDur;
-        } else if (session.subPhase === 'EXHALE') {
-          rem += Math.max(0, session.phaseDuration - session.phaseElapsed);
-          rem += Math.max(0, session.targetBreaths - session.currentBreath) * singleBreathDur;
+      if (sessionState.mode === "transition") {
+        const rem = Math.max(1, Math.ceil(TRANSITION_SEC - sessionState.phaseElapsed));
+        const pct = Math.min(100, (sessionState.phaseElapsed / TRANSITION_SEC) * 100);
+        phaseLbl.textContent = "PREPARATI";
+        secLbl.textContent = String(rem);
+        barFill.style.width = `${pct}%`;
+        countPill.textContent = `Avvio tra ${rem}s`;
+        orb.style.transform = "scale(0.62)";
+        halo.style.transform = "scale(0.62)";
+        if (segFill) segFill.style.width = "0%";
+      } else {
+        const t = sessionState.phaseElapsed;
+        const stepTotalSec = sessionState.targetBreaths * BREATH_CYCLE_SEC;
+        const stepDoneSec = (sessionState.currentBreath - 1) * BREATH_CYCLE_SEC + t;
+        if (segFill) {
+          segFill.style.width = `${Math.min(100, (stepDoneSec / stepTotalSec) * 100)}%`;
         }
+
+        if (t < INHALE_SEC) {
+          const prog = t / INHALE_SEC;
+          const eased = 0.5 - 0.5 * Math.cos(Math.PI * prog);
+          const scale = 0.58 + 0.42 * eased;
+          const rem = Math.max(1, Math.ceil(INHALE_SEC - t));
+          phaseLbl.textContent = "INSPIRA";
+          secLbl.textContent = String(rem);
+          orb.style.transform = `scale(${scale.toFixed(3)})`;
+          halo.style.transform = `scale(${scale.toFixed(3)})`;
+        } else {
+          const exT = t - INHALE_SEC;
+          const prog = Math.min(1, exT / EXHALE_SEC);
+          const eased = 0.5 - 0.5 * Math.cos(Math.PI * prog);
+          const scale = 1.0 - 0.42 * eased;
+          const rem = Math.max(1, Math.ceil(EXHALE_SEC - exT));
+          phaseLbl.textContent = "ESPIRA";
+          secLbl.textContent = String(rem);
+          orb.style.transform = `scale(${scale.toFixed(3)})`;
+          halo.style.transform = `scale(${scale.toFixed(3)})`;
+        }
+
+        barFill.style.width = `${Math.min(100, (t / BREATH_CYCLE_SEC) * 100)}%`;
+        countPill.textContent = `Respiro ${sessionState.currentBreath} di ${sessionState.targetBreaths}`;
       }
 
-      for (let i = session.stepIndex + 1; i < session.steps.length; i++) {
-        const st = session.steps[i];
-        rem += st.type === 'TRANSITION' ? prefs.transitionSec : prefs.breaths * singleBreathDur;
+      // Calcolo tempo rimanente totale della sessione
+      let remSec = 0;
+      if (sessionState.mode === "transition") {
+        remSec += Math.max(0, TRANSITION_SEC - sessionState.phaseElapsed);
+        remSec += sessionState.targetBreaths * BREATH_CYCLE_SEC;
+      } else {
+        const curStepTotal = sessionState.targetBreaths * BREATH_CYCLE_SEC;
+        const curStepDone = (sessionState.currentBreath - 1) * BREATH_CYCLE_SEC + sessionState.phaseElapsed;
+        remSec += Math.max(0, curStepTotal - curStepDone);
       }
-
-      const mins = Math.floor(rem / 60);
-      const secs = Math.ceil(rem % 60);
-      const formatted = `${String(mins).padStart(2, '0')}:${secs === 60 ? '00' : String(secs).padStart(2, '0')}`;
-      document.getElementById('sess-remaining-total').textContent = `Tempo restante: ~${formatted}`;
-      updateStepSegmentsUI();
+      for (let i = sessionState.stepIndex + 1; i < sessionState.steps.length; i++) {
+        remSec += TRANSITION_SEC + prefs.breathsPerSide * BREATH_CYCLE_SEC;
+      }
+      document.getElementById("sess-remaining-total").textContent = `~${formatTime(remSec)}`;
     }
 
     function togglePause() {
-      session.paused = !session.paused;
-      if (session.paused) {
-        VoiceEngine.stop();
-        showToast('Sessione in pausa');
-      } else {
-        session.lastFrameTime = performance.now();
-        requestWakeLock();
-        showToast('Sessione ripresa');
-      }
+      if (!sessionState.active) return;
+      sessionState.paused = !sessionState.paused;
+      sessionState.lastTickTime = performance.now();
       updatePauseButtonUI();
+      if (sessionState.paused && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
     }
 
     function updatePauseButtonUI() {
-      const label = document.getElementById('label-pause-resume');
-      const icon = document.getElementById('icon-pause');
-      if (session.paused) {
-        label.textContent = 'Riprendi';
-        icon.innerHTML = '<polygon points="6 4 20 12 6 20 6 4"/>';
+      const lbl = document.getElementById("label-pause-resume");
+      const icon = document.getElementById("icon-pause");
+      if (sessionState.paused) {
+        lbl.textContent = "Riprendi";
+        icon.innerHTML = `<polygon points="5 3 19 12 5 21 5 3"/>`;
       } else {
-        label.textContent = 'Pausa';
-        icon.innerHTML = '<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>';
+        lbl.textContent = "Pausa";
+        icon.innerHTML = `<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>`;
       }
     }
 
     function prevStep() {
-      VoiceEngine.stop();
-      if (session.stepIndex > 0) {
-        let target = session.stepIndex - 1;
-        if (session.steps[target] && session.steps[target].type === 'TRANSITION' && target > 0) {
-          target--;
-        }
-        enterStep(target, target === 0);
+      if (!sessionState.active) return;
+      if (sessionState.stepIndex > 0) {
+        enterStep(sessionState.stepIndex - 1, true);
       } else {
         enterStep(0, true);
       }
     }
 
     function nextStep() {
-      VoiceEngine.stop();
-      enterStep(session.stepIndex + 1, false);
+      if (!sessionState.active) return;
+      if (sessionState.stepIndex + 1 < sessionState.steps.length) {
+        enterStep(sessionState.stepIndex + 1, true);
+      } else {
+        completeSession();
+      }
     }
 
     function addExtraBreath() {
-      const curStep = session.steps[session.stepIndex];
-      if (!curStep || curStep.type !== 'POSE') {
-        showToast('Disponibile durante la posizione');
-        return;
-      }
-      if (session.targetBreaths >= 15) {
-        showToast('Massimo 15 respiri raggiunto');
-        return;
-      }
-      session.targetBreaths++;
-      document.getElementById('breath-counter-pill').textContent = `Respiro ${session.currentBreath} di ${session.targetBreaths}`;
-      showToast(`+1 respiro aggiunto (${session.targetBreaths} totali)`);
+      if (!sessionState.active) return;
+      sessionState.targetBreaths += 1;
+      showToast(`+1 respiro aggiunto (totale: ${sessionState.targetBreaths})`);
+      updatePlayerVisuals();
     }
 
     function toggleBreathVoiceCue() {
       prefs.voiceBreathCues = !prefs.voiceBreathCues;
       savePrefs();
-      updateBreathVoiceButtonUI();
-      showToast(prefs.voiceBreathCues ? 'Voce "Inspira / Espira" attivata' : 'Solo campana sul respiro');
+      updateVoiceBreathToggleUI();
+      showToast(prefs.voiceBreathCues ? "Voce Inspira/Espira attivata" : "Voce Inspira/Espira disattivata");
     }
 
-    function updateBreathVoiceButtonUI() {
-      const btn = document.getElementById('btn-toggle-voice-breath');
-      const lbl = document.getElementById('label-voice-breath');
+    function updateVoiceBreathToggleUI() {
+      const btn = document.getElementById("btn-toggle-voice-breath");
+      const lbl = document.getElementById("label-voice-breath");
       if (!btn || !lbl) return;
-      if (prefs.audioMode !== 'voice_tones') {
-        btn.classList.remove('active-state');
-        lbl.textContent = 'Voce Disattivata';
-        return;
-      }
-      btn.classList.toggle('active-state', prefs.voiceBreathCues);
-      lbl.textContent = prefs.voiceBreathCues ? 'Voce Respiro: ON' : 'Voce Respiro: OFF';
+      btn.classList.toggle("active-state", prefs.voiceBreathCues);
+      lbl.textContent = prefs.voiceBreathCues ? "Voce Respiro: ON" : "Voce Respiro: OFF";
     }
 
-    function requestExitSession() {
-      if (!session.paused) togglePause();
-      document.getElementById('exit-modal').classList.add('open');
+    function completeSession() {
+      sessionState.active = false;
+      cancelAnimationFrame(sessionState.rafId);
+      WakeLockManager.release();
+
+      AudioEngine.playCue("complete");
+      AudioEngine.speak("Defaticamento completato. Ottimo lavoro.", false);
+
+      const durFormatted = formatTime(sessionState.totalElapsedSec);
+      const breaths = Math.max(1, sessionState.completedBreathsCount);
+      document.getElementById("stat-total-time").textContent = durFormatted;
+      document.getElementById("stat-total-breaths").textContent = String(breaths);
+      document.getElementById("complete-summary-text").textContent =
+        `Hai completato "${sessionState.sessionLabel}". Il sistema nervoso è ora in modalità recupero.`;
+
+      const todayStr = new Date().toLocaleDateString("it-IT", { day: "2-digit", month: "short" });
+      saveHistory({
+        label: sessionState.sessionLabel,
+        date: todayStr,
+        duration: durFormatted
+      });
+
+      switchView("view-complete");
     }
 
-    function closeExitModal() {
-      document.getElementById('exit-modal').classList.remove('open');
-    }
-
-    function confirmExitSession() {
-      closeExitModal();
-      stopSessionCleanup();
-      switchView('view-home');
-    }
-
-    function finishSession() {
-      const totalSec = Math.round(session.totalElapsedSec);
-      const breathsDone = session.completedBreathsCount;
-      const blk = blocksData[session.blockId];
-      const dayTitle = blk[session.dayKey].title;
-
-      stopSessionCleanup();
-      SoundEngine.playComplete();
-      VoiceEngine.speak('Defaticamento completato. Ottimo lavoro di recupero.', false);
-
-      const mins = Math.floor(totalSec / 60);
-      const secs = totalSec % 60;
-      document.getElementById('stat-total-time').textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-      document.getElementById('stat-total-breaths').textContent = breathsDone;
-      document.getElementById('complete-summary-text').textContent =
-        `Hai completato ${blk.tabLabel} — ${dayTitle}. Il sistema nervoso è ora in modalità recupero.`;
-
-      recordCompletedSession(`${blk.tabLabel} • ${session.dayKey === 'torso' ? 'Torso' : 'Limbs'}`, totalSec, breathsDone);
-      switchView('view-complete');
-    }
-
-    function selectFeedback(btn, label) {
-      document.querySelectorAll('.feedback-pills .pill-btn').forEach(b => b.classList.remove('tonal-mint'));
-      btn.classList.add('tonal-mint');
-      showToast(`Feedback salvato: ${label}`);
-    }
-
-    function stopSessionCleanup() {
-      session.active = false;
-      session.paused = false;
-      if (session.rafId) {
-        cancelAnimationFrame(session.rafId);
-        session.rafId = null;
-      }
-      VoiceEngine.stop();
-      releaseWakeLock();
+    function selectFeedback(btnEl, msg) {
+      document.querySelectorAll(".feedback-pills .pill-btn").forEach((b) => b.classList.remove("tonal-mint"));
+      btnEl.classList.add("tonal-mint");
+      showToast(`Feedback registrato: ${msg}`);
     }
 
     function returnHome() {
       renderHome();
-      switchView('view-home');
-    }
-
-    function switchView(viewId) {
-      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
-      const target = document.getElementById(viewId);
-      if (target) target.classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      switchView("view-home");
     }
 
     /* ==========================================================================
-       9. CONTROLLI GLOBALI (CHIPS, AUDIO CYCLE, RIPPLE)
+       10. DIALOGS CONFERMA USCITA & AZIONI
        ========================================================================== */
-    function initGlobalControls() {
-      // Filter Chips Respiri (6, 7, 8)
-      const chips = document.querySelectorAll('#breath-chips-group .m3-chip');
-      chips.forEach(chip => {
-        const sel = chip.dataset.val === String(prefs.breaths);
-        chip.classList.toggle('selected', sel);
-        chip.setAttribute('aria-checked', String(sel));
-
-        chip.addEventListener('click', () => {
-          chips.forEach(c => {
-            c.classList.remove('selected');
-            c.setAttribute('aria-checked', 'false');
-          });
-          chip.classList.add('selected');
-          chip.setAttribute('aria-checked', 'true');
-          prefs.breaths = Number(chip.dataset.val);
-          savePrefs();
-          renderHomeSequenceCards();
-        });
-      });
-
-      // Ciclo rapido modalità audio
-      const audioBtn = document.getElementById('btn-audio-cycle');
-      if (audioBtn) {
-        audioBtn.addEventListener('click', () => {
-          const order = ['voice_tones', 'tones', 'silent'];
-          const nextIdx = (order.indexOf(prefs.audioMode) + 1) % order.length;
-          prefs.audioMode = order[nextIdx];
-          savePrefs();
-          syncAudioCycleButton();
-          if (prefs.audioMode !== 'silent') SoundEngine.playInhale();
-          const names = { voice_tones: 'Voce + Campana', tones: 'Solo Campana', silent: 'Muto' };
-          showToast(`Audio: ${names[prefs.audioMode]}`);
-        });
+    function requestExitSession() {
+      if (!sessionState.paused) {
+        sessionState.paused = true;
+        updatePauseButtonUI();
       }
-
-      // Ripple Material Design
-      document.addEventListener('pointerdown', (e) => {
-        const btn = e.target.closest('button');
-        if (!btn || btn.disabled) return;
-        const rect = btn.getBoundingClientRect();
-        const size = Math.max(rect.width, rect.height);
-        const ripple = document.createElement('span');
-        ripple.className = 'm3-ripple';
-        ripple.style.width = ripple.style.height = `${size}px`;
-        ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
-        ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
-        btn.appendChild(ripple);
-        ripple.addEventListener('animationend', () => ripple.remove());
-      });
+      document.getElementById("exit-modal").classList.add("open");
     }
 
-    function syncAudioCycleButton() {
-      const lbl = document.getElementById('audio-cycle-label');
-      const icon = document.getElementById('audio-cycle-icon');
-      if (!lbl || !icon) return;
-      if (prefs.audioMode === 'silent') {
-        lbl.textContent = 'Muto';
-        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
-      } else if (prefs.audioMode === 'tones') {
-        lbl.textContent = 'Solo Campana';
-        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
-      } else {
-        lbl.textContent = 'Voce + Campana';
-        icon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';
-      }
+    function closeExitModal() {
+      document.getElementById("exit-modal").classList.remove("open");
     }
 
+    function confirmExitSession() {
+      closeExitModal();
+      sessionState.active = false;
+      cancelAnimationFrame(sessionState.rafId);
+      WakeLockManager.release();
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      renderHome();
+      switchView("view-home");
+    }
+
+    let pendingConfirmCallback = null;
     function openConfirmModal(title, desc, onConfirm) {
-      document.getElementById('confirm-modal-title').textContent = title;
-      document.getElementById('confirm-modal-desc').textContent = desc;
-      const okBtn = document.getElementById('btn-confirm-modal-ok');
-      okBtn.onclick = () => {
-        closeConfirmModal();
-        onConfirm();
-      };
-      document.getElementById('confirm-action-modal').classList.add('open');
+      document.getElementById("confirm-modal-title").textContent = title;
+      document.getElementById("confirm-modal-desc").textContent = desc;
+      pendingConfirmCallback = onConfirm;
+      document.getElementById("confirm-action-modal").classList.add("open");
     }
 
     function closeConfirmModal() {
-      document.getElementById('confirm-action-modal').classList.remove('open');
+      document.getElementById("confirm-action-modal").classList.remove("open");
+      pendingConfirmCallback = null;
     }
 
-    let toastTimeout = null;
-    function showToast(msg) {
-      const toast = document.getElementById('toast');
-      if (!toast) return;
-      toast.textContent = msg;
-      toast.classList.add('show');
-      if (toastTimeout) clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => toast.classList.remove('show'), 2500);
-    }
+    document.getElementById("btn-confirm-modal-ok").addEventListener("click", () => {
+      if (typeof pendingConfirmCallback === "function") {
+        pendingConfirmCallback();
+      }
+      closeConfirmModal();
+    });
 
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    window.addEventListener('DOMContentLoaded', () => {
+    /* ==========================================================================
+       11. BOOTSTRAP APPLICAZIONE
+       ========================================================================== */
+    window.addEventListener("DOMContentLoaded", () => {
       initGlobalControls();
       renderHome();
-      VoiceEngine.init();
     });
   </script>
 </body>
