@@ -3,50 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="theme-color" content="#111413">
+  <meta name="theme-color" content="#111214">
   <title>Hatha Recovery Pro • Torso Limbs V2</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     /* ==========================================================================
-       MATERIAL DESIGN 3 • DARK PALETTE AAA & DESIGN TOKENS
+       DIETER RAMS & DONALD NORMAN • INDUSTRIAL DESIGN SYSTEM (MATTE GRAPHITE)
+       1. Less, but better: superfici opache, bordi a filo 1px, zero bagliori.
+       2. Signifiers & Affordances: tasti con bisello superiore e corsa fisica.
+       3. Functional Color Coding: Arancio Segnale Braun + Verde/Ottone calibrati.
        ========================================================================== */
     :root {
-      --md-surface: #111413;
-      --md-surface-container-low: #171B19;
-      --md-surface-container: #1C211F;
-      --md-surface-container-high: #242A27;
-      --md-surface-container-highest: #2E3632;
+      /* Superfici Grafite Anodizzata */
+      --bg-canvas: #111214;
+      --bg-housing: #17191C;
+      --bg-module: #1E2024;
+      --bg-keycap: #25282D;
+      --bg-keycap-hover: #2D3138;
 
-      --md-on-surface: #F1F5F3;
-      --md-on-surface-variant: #B8C4BE;
-      --md-outline: #38413D;
-      --md-outline-strong: #53605A;
+      /* Griglia Architettonica */
+      --border-hairline: #2B2E34;
+      --border-strong: #3E434C;
+      --bevel-light: rgba(255, 255, 255, 0.07);
 
-      /* Accento Torso (Verde Salvia / Menta) */
-      --torso-accent: #7CD6B3;
-      --torso-on-accent: #003827;
-      --torso-container: #143B2E;
-      --torso-on-container: #A4F2D1;
-      --torso-glow: rgba(124, 214, 179, 0.24);
+      /* Gerarchia Tipografica */
+      --text-primary: #F3F4F6;
+      --text-secondary: #9CA3AF;
+      --text-muted: #6B7280;
 
-      /* Accento Limbs (Ambra Calda) */
-      --limbs-accent: #E6C285;
-      --limbs-on-accent: #3F2E08;
-      --limbs-container: #423314;
-      --limbs-on-container: #FFE0AA;
-      --limbs-glow: rgba(230, 194, 133, 0.24);
+      /* Accento Primario Braun Signal Orange */
+      --signal-orange: #F25C2A;
+      --on-signal-orange: #111214;
+      --signal-orange-dim: rgba(242, 92, 42, 0.14);
 
-      /* Accento Lavanda / Transizioni */
-      --lavender-accent: #C7BFFF;
-      --lavender-container: #312B59;
-      --lavender-on-container: #E5DEFF;
+      /* Codice Semantico Torso (Verde Minerale Calibrato) */
+      --torso-accent: #38B296;
+      --torso-on-accent: #0B1915;
+      --torso-container: rgba(56, 178, 150, 0.14);
+      --torso-on-container: #6EE7C8;
+      --torso-glow: rgba(56, 178, 150, 0.12);
 
-      /* Stati Errore / Pericolo */
-      --danger-container: #4D1F24;
-      --danger-on-container: #FFDAD9;
-      --danger-border: #8C3B43;
+      /* Codice Semantico Limbs (Ottone Strumentale) */
+      --limbs-accent: #E0A44C;
+      --limbs-on-accent: #1A1409;
+      --limbs-container: rgba(224, 164, 76, 0.14);
+      --limbs-on-container: #F6CA83;
+      --limbs-glow: rgba(224, 164, 76, 0.12);
+
+      /* Stati & Avvisi */
+      --info-accent: #93A5BE;
+      --info-container: rgba(147, 165, 190, 0.12);
+      --danger-container: rgba(224, 82, 82, 0.16);
+      --danger-on-container: #FCA5A5;
+      --danger-border: rgba(224, 82, 82, 0.45);
 
       /* Accento Dinamico del Player */
       --accent: var(--torso-accent);
@@ -55,18 +66,15 @@
       --on-accent-container: var(--torso-on-container);
       --accent-glow: var(--torso-glow);
 
-      /* Raggi & Ombre */
-      --radius-md: 12px;
-      --radius-lg: 18px;
-      --radius-xl: 26px;
+      /* Geometria Industriale */
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
       --radius-pill: 9999px;
-
-      --shadow-1: 0 4px 14px rgba(0, 0, 0, 0.32);
-      --shadow-2: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
 
     /* ==========================================================================
-       RESET & TIPOGRAFIA AD ALTA LEGGIBILITÀ
+       RESET & TIPOGRAFIA SVIZZERA
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -77,10 +85,10 @@
 
     html, body {
       min-height: 100%;
-      background-color: var(--md-surface);
-      color: var(--md-on-surface);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 16px;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
       line-height: 1.5;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
@@ -98,72 +106,60 @@
       background: none;
       color: inherit;
       position: relative;
-      overflow: hidden;
-      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.14s ease, opacity 0.18s ease;
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease, color 0.14s ease;
     }
 
+    /* Affordance Tattile (Norman): risposta meccanica netta alla pressione */
     button:active:not(:disabled) {
-      transform: scale(0.985);
+      transform: translateY(1px);
     }
 
     button:disabled {
-      opacity: 0.45;
+      opacity: 0.38;
       cursor: not-allowed;
     }
 
-    /* Ripple Material Design */
     .m3-ripple {
-      position: absolute;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.16);
-      transform: scale(0);
-      animation: rippleAnim 0.55s cubic-bezier(0.2, 0, 0, 1);
-      pointer-events: none;
-    }
-
-    @keyframes rippleAnim {
-      to {
-        transform: scale(2.6);
-        opacity: 0;
-      }
+      display: none;
     }
 
     /* ==========================================================================
-       LAYOUT GENERALE & VISTE
+       STRUTTURA MODULARE & VISTE
        ========================================================================== */
     .app-shell {
       width: 100%;
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
-      padding: 14px 16px 40px;
+      padding: 16px 16px 48px;
       min-height: 100vh;
     }
 
     .view {
       display: none;
       flex-direction: column;
-      gap: 18px;
-      animation: viewFadeIn 0.24s cubic-bezier(0.2, 0, 0, 1);
+      gap: 16px;
+      animation: panelAppear 0.18s ease-out;
     }
 
     .view.active {
       display: flex;
     }
 
-    @keyframes viewFadeIn {
-      from { opacity: 0; transform: translateY(6px); }
+    @keyframes panelAppear {
+      from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
     /* ==========================================================================
-       COMPONENTI RIUTILIZZABILI (PILLS, CHIPS, APP BAR)
+       INTESTAZIONE STRUMENTALE & TASTI FISICI
        ========================================================================== */
     .top-app-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 4px 0 6px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
     }
 
     .brand-block {
@@ -173,12 +169,13 @@
     }
 
     .brand-icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      background: var(--torso-container);
-      border: 1px solid var(--torso-accent);
-      color: var(--torso-accent);
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background: var(--bg-module);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
+      color: var(--signal-orange);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -186,37 +183,42 @@
     }
 
     .brand-title {
-      font-size: 1.2rem;
-      font-weight: 800;
+      font-size: 1.08rem;
+      font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.2;
-      color: var(--md-on-surface);
+      color: var(--text-primary);
     }
 
     .brand-subtitle {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--md-on-surface-variant);
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--text-secondary);
+      margin-top: 2px;
     }
 
+    /* Tasto Industriale con bisello superiore */
     .pill-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 42px;
-      padding: 0 16px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface);
-      font-size: 0.86rem;
-      font-weight: 700;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-keycap);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
     }
 
     .pill-btn:hover:not(:disabled) {
-      background: var(--md-surface-container-highest);
-      border-color: var(--md-outline-strong);
+      background: var(--bg-keycap-hover);
+      border-color: #525864;
     }
 
     .pill-btn.tonal-mint {
@@ -226,76 +228,107 @@
     }
 
     .pill-btn.tonal-lavender {
-      background: var(--lavender-container);
-      border-color: var(--lavender-accent);
-      color: var(--lavender-on-container);
+      background: var(--bg-module);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    /* Signifier Numerato (Modello Concettuale Norman) */
+    .step-index-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .section-eyebrow {
-      font-size: 0.76rem;
-      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--md-on-surface-variant);
-    }
-
-    /* ==========================================================================
-       VIEW 1: HOME PAGE (BLOCCHI, CHIPS RESPIRI, CARD SEQUENZE)
-       ========================================================================== */
-    .block-tabs-row {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      scrollbar-width: none;
-    }
-
-    .block-tabs-row::-webkit-scrollbar {
-      display: none;
-    }
-
-    .block-tab-btn {
+      color: var(--text-secondary);
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      min-height: 46px;
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.9rem;
-      font-weight: 700;
+    }
+
+    .step-num-tag {
+      color: var(--signal-orange);
+      font-weight: 800;
+    }
+
+    /* ==========================================================================
+       VIEW 1: HOME PAGE (SELETTORE BLOCCHI, RITMO & MODULI SCHEDA)
+       ========================================================================== */
+    .block-tabs-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 6px;
+      background: var(--bg-housing);
+      padding: 4px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .block-tab-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 6px 12px;
+      border-radius: var(--radius-md);
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
       white-space: nowrap;
-      flex-shrink: 0;
+    }
+
+    .block-tab-btn:hover:not(.active) {
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.03);
     }
 
     .block-tab-btn.active {
-      background: var(--torso-container);
-      border-color: var(--torso-accent);
-      color: var(--torso-on-container);
-      box-shadow: 0 4px 14px rgba(124, 214, 179, 0.16);
+      background: var(--bg-keycap);
+      border-color: var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
+      color: var(--text-primary);
+    }
+
+    .block-tab-btn.active::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--signal-orange);
+      flex-shrink: 0;
     }
 
     .block-tab-tag {
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.08);
-      color: inherit;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
     }
 
-    /* Banner Informativo Blocco + Regola Respiro */
+    /* Pannello Specifiche Tecniche Blocco */
     .block-overview-card {
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
-      padding: 18px;
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 14px;
-      box-shadow: var(--shadow-1);
     }
 
     .block-overview-head {
@@ -307,27 +340,27 @@
     }
 
     .block-title-main {
-      font-size: 1.18rem;
-      font-weight: 800;
-      color: var(--md-on-surface);
-      line-height: 1.25;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
     }
 
     .block-subtitle-main {
-      font-size: 0.9rem;
-      color: var(--md-on-surface-variant);
-      margin-top: 4px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
     }
 
     .block-guide-drawer {
       display: none;
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-left: 4px solid var(--lavender-accent);
-      border-radius: var(--radius-lg);
-      padding: 14px 16px;
-      font-size: 0.9rem;
-      color: var(--md-on-surface-variant);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--signal-orange);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
     }
 
     .block-guide-drawer.open {
@@ -336,7 +369,7 @@
 
     .block-guide-drawer ul {
       margin-top: 8px;
-      padding-left: 18px;
+      padding-left: 16px;
       display: flex;
       flex-direction: column;
       gap: 6px;
@@ -349,45 +382,63 @@
       gap: 12px;
       flex-wrap: wrap;
       padding-top: 12px;
-      border-top: 1px solid var(--md-outline);
+      border-top: 1px solid var(--border-hairline);
     }
 
     .breath-rule-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-secondary);
     }
 
+    /* Selettore Segmented Control per Respiri */
     .m3-chips-group {
-      display: flex;
+      display: inline-flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 4px;
+      background: var(--bg-canvas);
+      padding: 3px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-hairline);
     }
 
     .m3-chip {
-      min-height: 40px;
-      padding: 0 14px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.84rem;
-      font-weight: 700;
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 6px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
 
-    .m3-chip.selected {
-      background: var(--lavender-container);
-      border-color: var(--lavender-accent);
-      color: var(--lavender-on-container);
+    .m3-chip:hover:not(.selected) {
+      color: var(--text-primary);
     }
 
-    /* Grid Card Torso & Limbs */
+    .m3-chip.selected {
+      background: var(--bg-keycap);
+      border-color: var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
+      color: var(--text-primary);
+    }
+
+    .m3-chip.selected::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--signal-orange);
+    }
+
+    /* Griglia Moduli Torso & Limbs */
     .seq-cards-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -401,23 +452,22 @@
     }
 
     .seq-card {
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
-      padding: 20px;
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 16px;
-      box-shadow: var(--shadow-1);
     }
 
     .seq-card.torso {
-      border-top: 4px solid var(--torso-accent);
+      border-top: 3px solid var(--torso-accent);
     }
 
     .seq-card.limbs {
-      border-top: 4px solid var(--limbs-accent);
+      border-top: 3px solid var(--limbs-accent);
     }
 
     .seq-card-top {
@@ -429,89 +479,94 @@
     }
 
     .day-pill {
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 4px 9px;
+      border-radius: var(--radius-sm);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
+      border: 1px solid transparent;
     }
 
     .seq-card.torso .day-pill {
       background: var(--torso-container);
+      border-color: rgba(56, 178, 150, 0.35);
       color: var(--torso-on-container);
     }
 
     .seq-card.limbs .day-pill {
       background: var(--limbs-container);
+      border-color: rgba(224, 164, 76, 0.35);
       color: var(--limbs-on-container);
     }
 
     .seq-top-right {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .dur-badge {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
-      background: var(--md-surface-container-high);
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--md-outline);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-canvas);
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
     }
 
     .btn-edit-day {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      min-height: 34px;
-      padding: 0 11px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface);
-      font-size: 0.78rem;
-      font-weight: 700;
+      min-height: 30px;
+      padding: 0 9px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-keycap);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+      font-size: 0.75rem;
+      font-weight: 600;
     }
 
     .btn-edit-day:hover {
-      border-color: var(--md-outline-strong);
-      background: var(--md-surface-container-highest);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
     }
 
     .seq-card-title {
-      font-size: 1.24rem;
-      font-weight: 800;
-      color: var(--md-on-surface);
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.015em;
       line-height: 1.25;
     }
 
     .seq-card-focus {
-      font-size: 0.9rem;
-      color: var(--md-on-surface-variant);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
       margin-top: 4px;
     }
 
-    /* Lista Posizioni Espandibili nella Card */
+    /* Lista Posizioni Espandibili con Bordi Architettonici */
     .pose-preview-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-canvas);
     }
 
-    .pose-preview-item {
-      background: var(--md-surface-container-low);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
+    .pose-preview-item + .pose-preview-item {
+      border-top: 1px solid var(--border-hairline);
     }
 
     .pose-preview-header {
       width: 100%;
-      padding: 12px 14px;
+      padding: 11px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -520,7 +575,7 @@
     }
 
     .pose-preview-header:hover {
-      background: rgba(255, 255, 255, 0.03);
+      background: rgba(255, 255, 255, 0.025);
     }
 
     .pose-preview-left {
@@ -531,24 +586,24 @@
     }
 
     .pose-idx-badge {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      border-radius: var(--radius-sm);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.82rem;
-      font-weight: 800;
+      font-size: 0.76rem;
+      font-weight: 700;
       flex-shrink: 0;
+      background: var(--bg-module);
+      border: 1px solid var(--border-hairline);
     }
 
     .seq-card.torso .pose-idx-badge {
-      background: var(--torso-container);
       color: var(--torso-accent);
     }
 
     .seq-card.limbs .pose-idx-badge {
-      background: var(--limbs-container);
       color: var(--limbs-accent);
     }
 
@@ -559,16 +614,16 @@
     }
 
     .pose-preview-title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--md-on-surface);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
       line-height: 1.3;
     }
 
     .pose-preview-sanskrit {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-style: italic;
-      color: var(--md-on-surface-variant);
+      color: var(--text-muted);
     }
 
     .pose-preview-right {
@@ -579,34 +634,35 @@
     }
 
     .side-pill {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      color: var(--md-on-surface-variant);
-      border: 1px solid var(--md-outline);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-module);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-hairline);
     }
 
     .chevron-icon {
-      color: var(--md-on-surface-variant);
-      transition: transform 0.2s ease;
+      color: var(--text-muted);
+      transition: transform 0.18s ease;
     }
 
     .pose-preview-item.expanded .chevron-icon {
       transform: rotate(180deg);
+      color: var(--text-primary);
     }
 
     .pose-preview-details {
       display: none;
-      padding: 0 14px 14px;
-      border-top: 1px solid var(--md-outline);
-      margin-top: 2px;
-      padding-top: 10px;
+      padding: 10px 12px 12px;
+      background: var(--bg-housing);
+      border-top: 1px solid var(--border-hairline);
       flex-direction: column;
       gap: 8px;
-      font-size: 0.88rem;
-      color: var(--md-on-surface-variant);
+      font-size: 0.83rem;
+      color: var(--text-secondary);
     }
 
     .pose-preview-item.expanded .pose-preview-details {
@@ -614,35 +670,410 @@
     }
 
     .detail-row strong {
-      color: var(--md-on-surface);
+      color: var(--text-primary);
+      font-weight: 600;
     }
 
     .detail-row.tip-highlight strong {
-      color: var(--lavender-accent);
+      color: var(--signal-orange);
     }
 
+    .preview-svg-box {
+      width: 100%;
+      height: 104px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 8px;
+      overflow: hidden;
+    }
+
+    .preview-svg-box svg {
+      width: 100%;
+      height: 100%;
+      max-height: 96px;
+    }
+
+    /* ==========================================================================
+       ANIMAZIONI VETTORIALI KINEMATICHE (DEMO LOOP & SINCRONIA RESPIRO 4S/6S)
+       ========================================================================== */
+    .svg-posture-box svg,
+    .preview-svg-box svg {
+      overflow: visible;
+    }
+
+    /* Transizioni fluide durante le fasi reali del respiro (Inspira 4s / Espira 6s) */
+    .svg-mode-breath [class*="anim-"] {
+      transition: transform 3.2s cubic-bezier(0.4, 0, 0.2, 1), opacity 2.6s ease;
+    }
+
+    .svg-mode-breath.is-exhale [class*="anim-"] {
+      transition: transform 4.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 3.6s ease;
+    }
+
+    .is-paused [class*="anim-"] {
+      animation-play-state: paused !important;
+      transition: none !important;
+    }
+
+    /* 1. Gatto-Mucca lento (Flessione / Estensione spinale) */
+    .svg-mode-demo .anim-cow-spine {
+      animation: cowSpineDemo 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-cat-spine {
+      animation: catSpineDemo 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-catcow-head {
+      animation: catCowHeadDemo 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-catcow-arrow {
+      animation: floatArrowY 2.2s ease-in-out infinite alternate;
+    }
+
+    .svg-mode-breath.is-inhale .anim-cow-spine { opacity: 1; }
+    .svg-mode-breath.is-inhale .anim-cat-spine { opacity: 0.22; }
+    .svg-mode-breath.is-inhale .anim-catcow-head { transform: rotate(-16deg); }
+
+    .svg-mode-breath.is-exhale .anim-cow-spine { opacity: 0.22; }
+    .svg-mode-breath.is-exhale .anim-cat-spine { opacity: 1; }
+    .svg-mode-breath.is-exhale .anim-catcow-head { transform: rotate(22deg); }
+
+    @keyframes cowSpineDemo {
+      0%, 20% { opacity: 1; }
+      80%, 100% { opacity: 0.22; }
+    }
+    @keyframes catSpineDemo {
+      0%, 20% { opacity: 0.22; }
+      80%, 100% { opacity: 1; }
+    }
+    @keyframes catCowHeadDemo {
+      0%, 15% { transform: rotate(-16deg); }
+      85%, 100% { transform: rotate(22deg); }
+    }
+
+    /* 2. Cobra con spinta controllata */
+    .svg-mode-demo .anim-cobra-lift {
+      animation: cobraDemo 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-cobra-lift { transform: rotate(-5deg); }
+    .svg-mode-breath.is-exhale .anim-cobra-lift { transform: rotate(12deg); }
+
+    @keyframes cobraDemo {
+      0%, 15% { transform: rotate(13deg); }
+      85%, 100% { transform: rotate(-5deg); }
+    }
+
+    /* 3. Infilare l'ago (Scivolamento braccio sotto spalla) */
+    .svg-mode-demo .anim-thread-slide-r {
+      animation: threadSlideR 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-thread-slide-l {
+      animation: threadSlideL 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-thread-slide-r { transform: translate(0px, 0px); }
+    .svg-mode-breath.is-exhale .anim-thread-slide-r { transform: translate(12px, 2px); }
+    .svg-mode-breath.is-inhale .anim-thread-slide-l { transform: translate(0px, 0px); }
+    .svg-mode-breath.is-exhale .anim-thread-slide-l { transform: translate(-12px, 2px); }
+
+    @keyframes threadSlideR {
+      0%, 15% { transform: translate(0px, 0px); }
+      85%, 100% { transform: translate(13px, 2px); }
+    }
+    @keyframes threadSlideL {
+      0%, 15% { transform: translate(0px, 0px); }
+      85%, 100% { transform: translate(-13px, 2px); }
+    }
+
+    /* 4. Torsione con apertura alta (Rotazione toracica 2 fasi) */
+    .svg-mode-demo .anim-thread-high-r {
+      animation: threadHighR 4.6s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-thread-high-l {
+      animation: threadHighL 4.6s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-thread-high-r { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-thread-high-r { transform: rotate(105deg); }
+    .svg-mode-breath.is-inhale .anim-thread-high-l { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-thread-high-l { transform: rotate(-105deg); }
+
+    @keyframes threadHighR {
+      0%, 15% { transform: rotate(105deg); }
+      85%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes threadHighL {
+      0%, 15% { transform: rotate(-105deg); }
+      85%, 100% { transform: rotate(0deg); }
+    }
+
+    /* 5. Bambino laterale & 6. Bambino allungato su polpastrelli */
+    .svg-mode-demo .anim-side-reach-r {
+      animation: sideReachR 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-side-reach-l {
+      animation: sideReachL 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-side-reach-r { transform: rotate(6deg) translateX(3px); }
+    .svg-mode-breath.is-exhale .anim-side-reach-r { transform: rotate(0deg) translateX(0px); }
+    .svg-mode-breath.is-inhale .anim-side-reach-l { transform: rotate(-6deg) translateX(-3px); }
+    .svg-mode-breath.is-exhale .anim-side-reach-l { transform: rotate(0deg) translateX(0px); }
+
+    @keyframes sideReachR {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(7deg) translateX(3px); }
+    }
+    @keyframes sideReachL {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(-7deg) translateX(-3px); }
+    }
+
+    .svg-mode-demo .anim-sternum-sink {
+      animation: sternumSink 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-sternum-sink { transform: translateY(0px); }
+    .svg-mode-breath.is-exhale .anim-sternum-sink { transform: translateY(5px); }
+
+    @keyframes sternumSink {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(5px); }
+    }
+
+    /* 7. Farfalla supina & 8. Mezzo Piccione */
+    .svg-mode-demo .anim-bfly-top {
+      animation: bflyTop 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-bfly-bot {
+      animation: bflyBot 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-bfly-top { transform: rotate(4deg); }
+    .svg-mode-breath.is-exhale .anim-bfly-top { transform: rotate(-6deg); }
+    .svg-mode-breath.is-inhale .anim-bfly-bot { transform: rotate(-4deg); }
+    .svg-mode-breath.is-exhale .anim-bfly-bot { transform: rotate(6deg); }
+
+    @keyframes bflyTop {
+      0% { transform: rotate(4deg); }
+      100% { transform: rotate(-6deg); }
+    }
+    @keyframes bflyBot {
+      0% { transform: rotate(-4deg); }
+      100% { transform: rotate(6deg); }
+    }
+
+    .svg-mode-demo .anim-pigeon-hinge-r {
+      animation: pigeonHingeR 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-pigeon-hinge-l {
+      animation: pigeonHingeL 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-pigeon-hinge-r { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-pigeon-hinge-r { transform: rotate(-22deg); }
+    .svg-mode-breath.is-inhale .anim-pigeon-hinge-l { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-pigeon-hinge-l { transform: rotate(22deg); }
+
+    @keyframes pigeonHingeR {
+      0%, 15% { transform: rotate(0deg); }
+      85%, 100% { transform: rotate(-24deg); }
+    }
+    @keyframes pigeonHingeL {
+      0%, 15% { transform: rotate(0deg); }
+      85%, 100% { transform: rotate(24deg); }
+    }
+
+    /* 9. Torsione supina & 10. Torsione supina con gamba estesa */
+    .svg-mode-demo .anim-twist-leg-r {
+      animation: twistLegR 4.2s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-twist-leg-l {
+      animation: twistLegL 4.2s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-twist-leg-r { transform: rotate(-6deg); }
+    .svg-mode-breath.is-exhale .anim-twist-leg-r { transform: rotate(10deg); }
+    .svg-mode-breath.is-inhale .anim-twist-leg-l { transform: rotate(6deg); }
+    .svg-mode-breath.is-exhale .anim-twist-leg-l { transform: rotate(-10deg); }
+
+    @keyframes twistLegR {
+      0% { transform: rotate(-7deg); }
+      100% { transform: rotate(10deg); }
+    }
+    @keyframes twistLegL {
+      0% { transform: rotate(7deg); }
+      100% { transform: rotate(-10deg); }
+    }
+
+    .svg-mode-demo .anim-twist-ext-r {
+      animation: twistExtR 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-twist-ext-l {
+      animation: twistExtL 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-twist-ext-r { transform: rotate(-14deg) scaleX(0.84); }
+    .svg-mode-breath.is-exhale .anim-twist-ext-r { transform: rotate(4deg) scaleX(1.04); }
+    .svg-mode-breath.is-inhale .anim-twist-ext-l { transform: rotate(14deg) scaleX(0.84); }
+    .svg-mode-breath.is-exhale .anim-twist-ext-l { transform: rotate(-4deg) scaleX(1.04); }
+
+    @keyframes twistExtR {
+      0%, 15% { transform: rotate(-14deg) scaleX(0.82); }
+      85%, 100% { transform: rotate(4deg) scaleX(1.04); }
+    }
+    @keyframes twistExtL {
+      0%, 15% { transform: rotate(14deg) scaleX(0.82); }
+      85%, 100% { transform: rotate(-4deg) scaleX(1.04); }
+    }
+
+    /* 11. Broken Wing & 12. Broken Wing con leva */
+    .svg-mode-demo .anim-pec-open-r {
+      animation: pecOpenR 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-pec-open-l {
+      animation: pecOpenL 4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-pec-open-r { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-pec-open-r { transform: rotate(9deg); }
+    .svg-mode-breath.is-inhale .anim-pec-open-l { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-pec-open-l { transform: rotate(-9deg); }
+
+    @keyframes pecOpenR {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(10deg); }
+    }
+    @keyframes pecOpenL {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(-10deg); }
+    }
+
+    /* 13. Uttanasana mani intrecciate & 14. Parivrtta Uttanasana */
+    .svg-mode-demo .anim-uttana-torso {
+      animation: uttanaTorso 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-clasp-arms {
+      animation: claspArms 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-uttana-torso { transform: rotate(-8deg); }
+    .svg-mode-breath.is-exhale .anim-uttana-torso { transform: rotate(6deg); }
+    .svg-mode-breath.is-inhale .anim-clasp-arms { transform: rotate(-12deg); }
+    .svg-mode-breath.is-exhale .anim-clasp-arms { transform: rotate(16deg); }
+
+    @keyframes uttanaTorso {
+      0%, 15% { transform: rotate(-8deg); }
+      85%, 100% { transform: rotate(6deg); }
+    }
+    @keyframes claspArms {
+      0%, 15% { transform: rotate(-12deg); }
+      85%, 100% { transform: rotate(18deg); }
+    }
+
+    .svg-mode-demo .anim-parivrtta-r {
+      animation: parivrttaR 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-parivrtta-l {
+      animation: parivrttaL 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-parivrtta-r { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-parivrtta-r { transform: rotate(-52deg); }
+    .svg-mode-breath.is-inhale .anim-parivrtta-l { transform: rotate(0deg); }
+    .svg-mode-breath.is-exhale .anim-parivrtta-l { transform: rotate(52deg); }
+
+    @keyframes parivrttaR {
+      0%, 15% { transform: rotate(-55deg); }
+      85%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes parivrttaL {
+      0%, 15% { transform: rotate(55deg); }
+      85%, 100% { transform: rotate(0deg); }
+    }
+
+    /* 15. Affondo basso & 16. Prasarita & 17. Cross Pose */
+    .svg-mode-demo .anim-lunge-r {
+      animation: lungeR 4.2s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-lunge-l {
+      animation: lungeL 4.2s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-lunge-r { transform: translateX(6px) rotate(-6deg); }
+    .svg-mode-breath.is-exhale .anim-lunge-r { transform: translateX(0px) rotate(0deg); }
+    .svg-mode-breath.is-inhale .anim-lunge-l { transform: translateX(-6px) rotate(6deg); }
+    .svg-mode-breath.is-exhale .anim-lunge-l { transform: translateX(0px) rotate(0deg); }
+
+    @keyframes lungeR {
+      0% { transform: translateX(0px) rotate(0deg); }
+      100% { transform: translateX(7px) rotate(-7deg); }
+    }
+    @keyframes lungeL {
+      0% { transform: translateX(0px) rotate(0deg); }
+      100% { transform: translateX(-7px) rotate(7deg); }
+    }
+
+    .svg-mode-demo .anim-prasarita-fold {
+      animation: prasaritaFold 4.2s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-prasarita-fold { transform: translateY(0px); }
+    .svg-mode-breath.is-exhale .anim-prasarita-fold { transform: translateY(7px); }
+
+    @keyframes prasaritaFold {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(7px); }
+    }
+
+    .svg-mode-demo .anim-cross-r {
+      animation: crossR 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-demo .anim-cross-l {
+      animation: crossL 4.4s ease-in-out infinite alternate;
+    }
+    .svg-mode-breath.is-inhale .anim-cross-r { transform: rotate(6deg); }
+    .svg-mode-breath.is-exhale .anim-cross-r { transform: rotate(-4deg); }
+    .svg-mode-breath.is-inhale .anim-cross-l { transform: rotate(-6deg); }
+    .svg-mode-breath.is-exhale .anim-cross-l { transform: rotate(4deg); }
+
+    @keyframes crossR {
+      0%, 15% { transform: rotate(-5deg); }
+      85%, 100% { transform: rotate(7deg); }
+    }
+    @keyframes crossL {
+      0%, 15% { transform: rotate(5deg); }
+      85%, 100% { transform: rotate(-7deg); }
+    }
+
+    /* Indicatori direzionali pulsanti */
+    .anim-cue-pulse {
+      animation: cuePulse 2s ease-in-out infinite alternate;
+    }
+    @keyframes cuePulse {
+      0% { opacity: 0.35; }
+      100% { opacity: 1; }
+    }
+    @keyframes floatArrowY {
+      0% { transform: translateY(-2px); }
+      100% { transform: translateY(3px); }
+    }
+
+    /* Pulsante Primario di Avvio (Affordance Chiara) */
     .btn-start-seq {
       width: 100%;
-      min-height: 54px;
-      border-radius: var(--radius-pill);
-      font-size: 0.96rem;
-      font-weight: 800;
-      letter-spacing: 0.03em;
+      min-height: 48px;
+      border-radius: var(--radius-md);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      box-shadow: var(--shadow-1);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
     }
 
     .seq-card.torso .btn-start-seq {
       background: var(--torso-accent);
       color: var(--torso-on-accent);
+      border: 1px solid #4AD1B2;
     }
 
     .seq-card.limbs .btn-start-seq {
       background: var(--limbs-accent);
       color: var(--limbs-on-accent);
+      border: 1px solid #F2BA66;
     }
 
     .home-footer-bar {
@@ -651,29 +1082,29 @@
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
-      padding: 14px 16px;
+      padding: 12px 16px;
     }
 
     .history-status-text {
-      font-size: 0.86rem;
-      color: var(--md-on-surface-variant);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
     }
 
     .history-status-text strong {
-      color: var(--torso-accent);
+      color: var(--text-primary);
     }
 
     /* ==========================================================================
        VIEW 2: GESTORE SEQUENZE (SEQUENCE MANAGER CRUD)
        ========================================================================== */
     .manager-panel {
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
-      padding: 18px;
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -681,18 +1112,18 @@
 
     .m3-select, .m3-input, .m3-textarea {
       width: 100%;
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-strong);
       border-radius: var(--radius-md);
-      color: var(--md-on-surface);
+      color: var(--text-primary);
       font-family: inherit;
-      font-size: 0.94rem;
-      padding: 12px 14px;
+      font-size: 0.9rem;
+      padding: 10px 12px;
       outline: none;
     }
 
     .m3-select:focus, .m3-input:focus, .m3-textarea:focus {
-      border-color: var(--lavender-accent);
+      border-color: var(--signal-orange);
     }
 
     .m3-textarea {
@@ -709,17 +1140,21 @@
     .day-switch-tabs {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 6px;
+      background: var(--bg-canvas);
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-hairline);
     }
 
     .day-switch-btn {
-      min-height: 46px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      font-weight: 800;
-      font-size: 0.9rem;
-      color: var(--md-on-surface-variant);
+      min-height: 40px;
+      border-radius: 6px;
+      background: transparent;
+      border: 1px solid transparent;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
     }
 
     .day-switch-btn.active.torso {
@@ -737,21 +1172,21 @@
     .editor-pose-list {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
     .editor-pose-card {
-      background: var(--md-surface-container-low);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      padding: 14px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
     .editor-pose-card.disabled-pose {
-      opacity: 0.52;
+      opacity: 0.45;
     }
 
     .editor-pose-top {
@@ -771,18 +1206,22 @@
     .editor-controls-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 5px;
     }
 
     .icon-sq-btn {
-      min-height: 34px;
-      padding: 0 10px;
-      border-radius: var(--radius-md);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--md-on-surface);
+      min-height: 32px;
+      padding: 0 9px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-keycap);
+      border: 1px solid var(--border-hairline);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .icon-sq-btn:hover:not(:disabled) {
+      border-color: var(--border-strong);
     }
 
     .icon-sq-btn.active-toggle {
@@ -799,10 +1238,11 @@
 
     .sub-drawer-panel {
       display: none;
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--lavender-accent);
-      border-radius: var(--radius-lg);
-      padding: 16px;
+      background: var(--bg-module);
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--signal-orange);
+      border-radius: var(--radius-md);
+      padding: 14px;
       flex-direction: column;
       gap: 12px;
     }
@@ -816,7 +1256,7 @@
       overflow-y: auto;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
     }
 
     .library-item {
@@ -824,10 +1264,10 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
-      padding: 10px 12px;
+      padding: 9px 12px;
     }
 
     .form-grid-2 {
@@ -844,14 +1284,14 @@
 
     .field-label {
       display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-secondary);
       margin-bottom: 4px;
     }
 
     /* ==========================================================================
-       VIEW 3: PLAYER GUIDATO IN PALESTRA (COMPATTO MOBILE • ZERO SCROLL)
+       VIEW 3: PLAYER GUIDATO (STRUMENTO DI PRECISIONE • ZERO SCROLL MOBILE)
        ========================================================================== */
     #view-session {
       gap: 10px;
@@ -861,16 +1301,15 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(17, 20, 19, 0.95);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      margin: -14px -16px 0;
-      padding: 8px 14px 10px;
-      border-bottom: 1px solid var(--md-outline);
+      background: rgba(17, 18, 20, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      margin: -16px -16px 0;
+      padding: 10px 14px 10px;
+      border-bottom: 1px solid var(--border-hairline);
       display: flex;
       flex-direction: column;
-      gap: 7px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      gap: 8px;
     }
 
     .player-top-bar {
@@ -889,8 +1328,9 @@
     }
 
     .player-seq-tag {
-      font-size: 0.75rem;
-      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--accent);
@@ -902,8 +1342,8 @@
     }
 
     .player-rem-time {
-      font-size: 0.78rem;
-      color: var(--md-on-surface-variant);
+      font-size: 0.76rem;
+      color: var(--text-secondary);
       white-space: nowrap;
     }
 
@@ -912,12 +1352,12 @@
       align-items: center;
       gap: 5px;
       padding: 4px 8px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      font-size: 0.7rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
+      border-radius: var(--radius-sm);
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--text-secondary);
       white-space: nowrap;
     }
 
@@ -925,12 +1365,11 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: var(--md-outline-strong);
+      background: var(--text-muted);
     }
 
     .wake-chip.active .wake-dot {
       background: var(--torso-accent);
-      box-shadow: 0 0 8px var(--torso-accent);
     }
 
     @media (max-width: 420px) {
@@ -952,22 +1391,22 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--md-on-surface-variant);
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--text-secondary);
     }
 
     .stepper-track {
       display: flex;
-      gap: 5px;
+      gap: 4px;
       width: 100%;
     }
 
     .stepper-seg {
       flex: 1;
-      height: 5px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
+      height: 4px;
+      border-radius: 2px;
+      background: var(--bg-module);
       overflow: hidden;
     }
 
@@ -976,8 +1415,8 @@
     }
 
     .stepper-seg.current {
-      background: var(--accent-container);
-      border: 1px solid var(--accent);
+      background: var(--bg-keycap);
+      outline: 1px solid var(--border-strong);
     }
 
     .stepper-seg-fill {
@@ -987,6 +1426,7 @@
       transition: width 0.25s linear;
     }
 
+    /* Consolle Trasporto Tattile (Mapping Spaziale Sinistra / Centro / Destra) */
     .player-controls-bar {
       display: grid;
       grid-template-columns: 1fr 1.45fr 1fr;
@@ -997,29 +1437,31 @@
     .m3-ctrl-btn {
       min-height: 44px;
       padding: 6px 8px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface);
-      font-size: 0.84rem;
-      font-weight: 700;
+      border-radius: var(--radius-md);
+      background: var(--bg-keycap);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--bevel-light);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 5px;
+      gap: 6px;
     }
 
     .m3-ctrl-btn:hover {
-      background: var(--md-surface-container-highest);
+      background: var(--bg-keycap-hover);
     }
 
     .m3-ctrl-btn.primary {
-      background: var(--accent);
-      color: var(--on-accent);
-      border-color: var(--accent);
-      font-size: 0.92rem;
+      background: var(--signal-orange);
+      color: var(--on-signal-orange);
+      border-color: #FF7A4D;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      font-size: 0.88rem;
       font-weight: 800;
-      box-shadow: 0 3px 12px var(--accent-glow);
+      letter-spacing: 0.02em;
     }
 
     .player-secondary-bar {
@@ -1030,14 +1472,14 @@
     }
 
     .m3-sub-pill {
-      min-height: 36px;
+      min-height: 34px;
       padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      color: var(--md-on-surface-variant);
-      font-size: 0.78rem;
-      font-weight: 700;
+      border-radius: var(--radius-md);
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1045,23 +1487,22 @@
     }
 
     .m3-sub-pill.active-state {
-      background: var(--accent-container);
-      border-color: var(--accent);
-      color: var(--on-accent-container);
+      background: var(--bg-module);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
     }
 
-    /* Banner Transizione 8s compatto */
+    /* Banner Transizione 8s */
     .transition-banner {
       display: none;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      background: var(--lavender-container);
-      border: 1px solid var(--lavender-accent);
-      color: var(--lavender-on-container);
-      border-radius: var(--radius-lg);
+      background: var(--signal-orange-dim);
+      border: 1px solid rgba(242, 92, 42, 0.45);
+      color: var(--text-primary);
+      border-radius: var(--radius-md);
       padding: 8px 12px;
-      box-shadow: var(--shadow-1);
     }
 
     .transition-banner.visible {
@@ -1076,15 +1517,17 @@
     }
 
     .transition-banner-title {
-      font-size: 0.76rem;
-      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
+      color: var(--signal-orange);
     }
 
     .transition-banner-sub {
       font-size: 0.8rem;
-      opacity: 0.92;
+      color: var(--text-secondary);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -1094,26 +1537,27 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      min-height: 36px;
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--lavender-accent);
-      color: #1D1536;
-      font-size: 0.8rem;
-      font-weight: 800;
+      min-height: 34px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-keycap);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 0.76rem;
+      font-weight: 700;
       flex-shrink: 0;
     }
 
+    /* Modulo Principale Posizione + Quadrante Respiratorio Calibrato */
     .player-stage-card {
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
-      padding: 14px 14px 16px;
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 14px;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 12px;
-      box-shadow: var(--shadow-2);
     }
 
     .pose-head-center {
@@ -1129,19 +1573,20 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .active-side-pill {
+      font-family: 'JetBrains Mono', monospace;
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.07em;
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       background: var(--accent-container);
       color: var(--on-accent-container);
@@ -1149,26 +1594,26 @@
     }
 
     .active-side-pill.is-transition {
-      background: var(--lavender-container);
-      color: var(--lavender-on-container);
-      border-color: var(--lavender-accent);
+      background: var(--signal-orange-dim);
+      color: #FF9E7D;
+      border-color: var(--signal-orange);
     }
 
     .player-pose-name {
-      font-size: 1.24rem;
-      font-weight: 800;
-      color: var(--md-on-surface);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
       line-height: 1.2;
       letter-spacing: -0.02em;
     }
 
     .player-pose-sanskrit {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-style: italic;
-      color: var(--md-on-surface-variant);
+      color: var(--text-muted);
     }
 
-    /* Layout Affiancato Mobile-First: Pacer Respiratorio + Illustrazione SVG */
+    /* Griglia Affiancata Zero-Scroll su Mobile */
     .pacer-visual-split {
       width: 100%;
       display: grid;
@@ -1194,31 +1639,32 @@
       justify-content: center;
     }
 
-    .pacer-guide-ring {
+    /* Quadrante Braun a 10 tacche (4 Inspiro / 6 Espiro) */
+    .braun-dial-svg {
       position: absolute;
       inset: 0;
-      border-radius: 50%;
-      border: 2px dashed var(--md-outline);
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
     }
 
     .pacer-ambient-halo {
       position: absolute;
-      width: 126px;
-      height: 126px;
+      width: 112px;
+      height: 112px;
       border-radius: 50%;
-      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 72%);
+      background: var(--accent-glow);
       transform: scale(0.58);
       will-change: transform;
     }
 
     .pacer-core-orb {
       position: relative;
-      width: 118px;
-      height: 118px;
+      width: 104px;
+      height: 104px;
       border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, var(--md-surface-container-highest), var(--md-surface));
-      border: 2.5px solid var(--accent);
-      box-shadow: 0 0 20px var(--accent-glow);
+      background: var(--bg-canvas);
+      border: 2px solid var(--accent);
       transform: scale(0.58);
       will-change: transform;
     }
@@ -1236,30 +1682,29 @@
     }
 
     .pacer-phase-label {
-      font-size: 0.66rem;
-      font-weight: 800;
-      letter-spacing: 0.05em;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       line-height: 1.15;
       color: var(--accent);
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
     }
 
     .pacer-countdown {
-      font-size: 2rem;
+      font-size: 1.95rem;
       font-weight: 800;
       line-height: 1.05;
-      color: var(--md-on-surface);
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+      color: var(--text-primary);
     }
 
     .breath-bar-track {
       width: 100%;
       max-width: 132px;
-      height: 5px;
-      border-radius: var(--radius-pill);
-      background: var(--md-surface);
-      border: 1px solid var(--md-outline);
+      height: 4px;
+      border-radius: 2px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
       overflow: hidden;
     }
 
@@ -1281,9 +1726,9 @@
       width: 100%;
       flex: 1;
       min-height: 112px;
-      background: var(--md-surface);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1299,13 +1744,13 @@
     .breath-count-pill {
       width: 100%;
       text-align: center;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      color: var(--md-on-surface);
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
+      color: var(--text-primary);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
       padding: 5px 10px;
-      border-radius: var(--radius-pill);
+      border-radius: var(--radius-sm);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -1313,112 +1758,118 @@
 
     @media (min-width: 640px) {
       .player-stage-card {
-        padding: 20px 22px;
+        padding: 18px 20px;
         gap: 16px;
       }
       .player-pose-name {
-        font-size: 1.48rem;
+        font-size: 1.4rem;
       }
       .pacer-visual-split {
-        grid-template-columns: 200px 1fr;
+        grid-template-columns: 196px 1fr;
         gap: 16px;
       }
       .pacer-circle-box {
-        width: 184px;
-        height: 184px;
+        width: 180px;
+        height: 180px;
       }
       .pacer-ambient-halo {
-        width: 176px;
-        height: 176px;
+        width: 152px;
+        height: 152px;
       }
       .pacer-core-orb {
-        width: 166px;
-        height: 166px;
+        width: 142px;
+        height: 142px;
       }
       .pacer-phase-label {
-        font-size: 0.8rem;
+        font-size: 0.76rem;
       }
       .pacer-countdown {
-        font-size: 2.5rem;
+        font-size: 2.4rem;
       }
       .breath-bar-track {
-        max-width: 184px;
+        max-width: 180px;
       }
       .svg-posture-box svg {
         max-height: 156px;
       }
       .breath-count-pill {
-        font-size: 0.9rem;
-        padding: 7px 14px;
+        font-size: 0.86rem;
+        padding: 6px 12px;
       }
     }
 
     .posture-cards-pair {
       width: 100%;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 720px) {
+      .posture-cards-pair {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     .instruction-box {
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      padding: 13px 15px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
 
     .instruction-box.tip-variant {
-      border-left: 4px solid var(--lavender-accent);
+      border-left: 3px solid var(--signal-orange);
     }
 
     .instruction-box-label {
-      font-size: 0.74rem;
-      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.07em;
       color: var(--accent);
     }
 
     .instruction-box.tip-variant .instruction-box-label {
-      color: var(--lavender-accent);
+      color: var(--signal-orange);
     }
 
     .instruction-box-text {
-      font-size: 0.94rem;
-      color: var(--md-on-surface);
+      font-size: 0.88rem;
+      color: var(--text-primary);
       line-height: 1.5;
     }
 
     .instruction-box.tip-variant .instruction-box-text {
-      color: var(--md-on-surface-variant);
+      color: var(--text-secondary);
     }
 
     /* ==========================================================================
        VIEW 4: COMPLETION SCREEN
        ========================================================================== */
     .complete-card {
-      background: var(--md-surface-container);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
+      background: var(--bg-housing);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
       padding: 28px 20px;
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 18px;
-      box-shadow: var(--shadow-2);
     }
 
     .complete-badge-circle {
-      width: 72px;
-      height: 72px;
-      border-radius: var(--radius-pill);
+      width: 64px;
+      height: 64px;
+      border-radius: var(--radius-md);
       background: var(--accent-container);
-      color: var(--on-accent-container);
-      border: 2px solid var(--accent);
+      color: var(--accent);
+      border: 1px solid var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1427,22 +1878,22 @@
     .complete-stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
       width: 100%;
     }
 
     .complete-stat-tile {
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-lg);
-      padding: 16px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 14px;
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
 
     .complete-stat-number {
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: 800;
       color: var(--accent);
     }
@@ -1460,7 +1911,7 @@
     .m3-dialog-scrim {
       position: fixed;
       inset: 0;
-      background: rgba(10, 12, 11, 0.84);
+      background: rgba(10, 11, 13, 0.84);
       backdrop-filter: blur(4px);
       display: none;
       align-items: center;
@@ -1474,12 +1925,12 @@
     }
 
     .m3-dialog-surface {
-      background: var(--md-surface-container-high);
-      border: 1px solid var(--md-outline);
-      border-radius: var(--radius-xl);
-      padding: 24px;
+      background: var(--bg-housing);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 22px;
       width: 100%;
-      max-width: 390px;
+      max-width: 380px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -1489,8 +1940,8 @@
     .m3-dialog-actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 6px;
+      gap: 8px;
+      margin-top: 4px;
     }
 
     .m3-snackbar {
@@ -1498,17 +1949,17 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(90px);
-      background: var(--md-surface-container-highest);
-      color: var(--md-on-surface);
-      border: 1px solid var(--md-outline-strong);
-      padding: 12px 20px;
-      border-radius: var(--radius-pill);
-      font-size: 0.88rem;
-      font-weight: 700;
-      box-shadow: var(--shadow-2);
+      background: var(--bg-keycap);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--signal-orange);
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.82rem;
+      font-weight: 600;
       opacity: 0;
       pointer-events: none;
-      transition: transform 0.24s cubic-bezier(0.2, 0, 0, 1), opacity 0.24s ease;
+      transition: transform 0.2s ease, opacity 0.2s ease;
       z-index: 100;
       max-width: 92vw;
       white-space: nowrap;
@@ -1525,13 +1976,13 @@
 <body>
   <div class="app-shell">
     <!-- ======================================================================
-         VISTA 1: HOME PAGE (SELEZIONE BLOCCHI, RESPIRI & SEQUENZE)
+         VISTA 1: HOME PAGE (ARCHITETTURA A 3 PASSAGGI • NORMAN CONCEPTUAL MODEL)
          ====================================================================== -->
     <section id="view-home" class="view active">
       <header class="top-app-bar">
         <div class="brand-block">
           <div class="brand-icon-box" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="5" r="2.2"/>
               <path d="M5 19c2.5-3 4.5-4.5 7-4.5s4.5 1.5 7 4.5"/>
               <path d="M8 11.5c1.5-1.5 3-2 4-2s2.5.5 4 2"/>
@@ -1544,7 +1995,7 @@
         </div>
 
         <button class="pill-btn" id="btn-audio-cycle" title="Cambia modalità guida audio">
-          <svg id="audio-cycle-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <svg id="audio-cycle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
@@ -1553,22 +2004,24 @@
         </button>
       </header>
 
-      <!-- Tabs Blocchi Allenamento -->
+      <!-- STEP 01: Selettore Blocco di Progressione -->
       <div>
-        <div class="section-eyebrow" style="margin-bottom: 8px;">Seleziona Blocco di Progressione</div>
+        <div class="step-index-header">
+          <div class="section-eyebrow"><span class="step-num-tag">01</span> Livello di Progressione</div>
+        </div>
         <div class="block-tabs-row" id="block-tabs-container" role="tablist" aria-label="Blocchi di defaticamento"></div>
       </div>
 
-      <!-- Riepilogo Blocco & Configurazione Respiri -->
+      <!-- STEP 02: Specifiche Blocco & Calibrazione Respiri -->
       <div class="block-overview-card">
         <div class="block-overview-head">
           <div style="flex: 1; min-width: 220px;">
             <h2 class="block-title-main" id="active-block-title">Base — Defaticamento Essenziale</h2>
             <p class="block-subtitle-main" id="active-block-subtitle">Decompressione articolare e rilassamento del sistema nervoso subito dopo i pesi.</p>
           </div>
-          <button class="pill-btn tonal-lavender" style="min-height: 38px; padding: 0 14px;" onclick="toggleBlockGuide()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-            <span>Linee Guida &amp; Tips</span>
+          <button class="pill-btn tonal-lavender" style="min-height: 36px; padding: 0 12px;" onclick="toggleBlockGuide()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <span>Regole &amp; Tips</span>
           </button>
         </div>
 
@@ -1576,26 +2029,30 @@
 
         <div class="breath-bar-panel">
           <div class="breath-rule-badge">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--torso-accent)" stroke-width="2.2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
-            <span>Ritmo: <strong style="color: var(--md-on-surface);">4s Inspiro / 6s Espiro</strong></span>
+            <span class="section-eyebrow"><span class="step-num-tag">02</span> Ritmo 4s / 6s</span>
           </div>
 
           <div class="m3-chips-group" id="breath-chips-group" role="radiogroup" aria-label="Numero di respiri per posizione">
-            <button class="m3-chip" data-val="6" role="radio" aria-checked="false">6 respiri (Rapido)</button>
-            <button class="m3-chip selected" data-val="7" role="radio" aria-checked="true">7 respiri (Consigliato)</button>
-            <button class="m3-chip" data-val="8" role="radio" aria-checked="false">8 respiri (Profondo)</button>
+            <button class="m3-chip" data-val="6" role="radio" aria-checked="false">6 respiri • Rapido</button>
+            <button class="m3-chip selected" data-val="7" role="radio" aria-checked="true">7 respiri • Standard</button>
+            <button class="m3-chip" data-val="8" role="radio" aria-checked="false">8 respiri • Profondo</button>
           </div>
         </div>
       </div>
 
-      <!-- Cards Giorni Torso & Limbs -->
-      <div class="seq-cards-grid" id="home-seq-cards"></div>
+      <!-- STEP 03: Moduli Giornata Torso & Limbs -->
+      <div>
+        <div class="step-index-header">
+          <div class="section-eyebrow"><span class="step-num-tag">03</span> Avvia Sequenza Giornaliera</div>
+        </div>
+        <div class="seq-cards-grid" id="home-seq-cards"></div>
+      </div>
 
-      <!-- Footer Home con Gestione Sequenze & Storico -->
+      <!-- Barra Stato & Gestione Sequenze -->
       <footer class="home-footer-bar">
         <div class="history-status-text" id="history-bar">Pronto per il tuo primo defaticamento sul tappetino</div>
         <button class="pill-btn" onclick="openManager(prefs.activeBlockId, 'torso')">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
           <span>Gestisci Sequenze</span>
         </button>
       </footer>
@@ -1702,7 +2159,7 @@
                 <option value="cat-cow">Gatto-Mucca (Colonna)</option>
                 <option value="cobra">Cobra (Estensione Toracica)</option>
                 <option value="thread-needle">Infilare l'ago (Scapole)</option>
-                <option value="thread-needle-high">Torsione del filo con apertura alta</option>
+                <option value="thread-needle-high">Torsione con apertura alta</option>
                 <option value="side-child">Bambino laterale (Dorsali)</option>
                 <option value="extended-child">Bambino allungato su polpastrelli</option>
                 <option value="supine-butterfly">Farfalla supina (Adduttori)</option>
@@ -1742,11 +2199,11 @@
          VISTA 3: PLAYER GUIDATO COMPLETO PER LA PALESTRA (ZERO SCROLL MOBILE)
          ====================================================================== -->
     <section id="view-session" class="view" aria-live="polite">
-      <!-- DOCK SUPERIORE STICKY: Top Bar + Avanzamento + Controlli Rapidi -->
+      <!-- DOCK SUPERIORE STICKY: Top Bar + Avanzamento + Consolle Trasporto -->
       <div class="player-sticky-dock">
         <header class="player-top-bar">
           <div class="player-title-inline">
-            <span class="player-seq-tag" id="sess-seq-title">Blocco Base • Giorni Torso</span>
+            <span class="player-seq-tag" id="sess-seq-title">Base • Giorni Torso</span>
             <span class="player-rem-time mono-num" id="sess-remaining-total">~06:30</span>
           </div>
           <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
@@ -1754,7 +2211,7 @@
               <span class="wake-dot"></span>
               <span id="wake-text">Schermo Attivo</span>
             </span>
-            <button class="pill-btn" style="min-height: 32px; padding: 0 11px; font-size: 0.8rem;" onclick="requestExitSession()">Chiudi</button>
+            <button class="pill-btn" style="min-height: 30px; padding: 0 10px; font-size: 0.78rem;" onclick="requestExitSession()">Chiudi</button>
           </div>
         </header>
 
@@ -1766,33 +2223,33 @@
           <div class="stepper-track" id="step-segments"></div>
         </div>
 
-        <!-- Controlli Principali in Alto -->
+        <!-- Consolle Trasporto in Alto -->
         <div class="player-controls-bar">
           <button class="m3-ctrl-btn" onclick="prevStep()" aria-label="Posizione precedente">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
             <span>Indietro</span>
           </button>
 
           <button class="m3-ctrl-btn primary" id="btn-pause-resume" onclick="togglePause()">
-            <svg id="icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
             <span id="label-pause-resume">Pausa</span>
           </button>
 
           <button class="m3-ctrl-btn" onclick="nextStep()" aria-label="Posizione successiva">
             <span>Avanti</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
           </button>
         </div>
 
         <!-- Controlli Secondari Rapidi: +1 Respiro & Voce -->
         <div class="player-secondary-bar">
           <button class="m3-sub-pill" onclick="addExtraBreath()">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             <span>+1 Respiro (+10s)</span>
           </button>
 
           <button class="m3-sub-pill active-state" id="btn-toggle-voice-breath" onclick="toggleBreathVoiceCue()">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
             <span id="label-voice-breath">Voce Respiro: ON</span>
           </button>
         </div>
@@ -1806,11 +2263,11 @@
         </div>
         <button class="btn-skip-wait" id="btn-skip-wait" onclick="skipTransition()">
           <span>Salta attesa</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
         </button>
       </div>
 
-      <!-- Stage Centrale: Intestazione + Griglia Affiancata (Pacer + SVG) + Esecuzione/Tips -->
+      <!-- Stage Centrale: Intestazione + Quadrante Calibrato & Illustrazione + Note Tecniche -->
       <div class="player-stage-card">
         <div class="pose-head-center">
           <div class="pose-head-badges">
@@ -1823,7 +2280,24 @@
         <div class="pacer-visual-split">
           <div class="pacer-col">
             <div class="pacer-circle-box">
-              <div class="pacer-guide-ring"></div>
+              <!-- Quadrante Braun a 10 Tacche (4s Inspiro arancio + 6s Espiro grigio) -->
+              <svg class="braun-dial-svg" viewBox="0 0 140 140" aria-hidden="true">
+                <circle cx="70" cy="70" r="65" fill="none" stroke="#2B2E34" stroke-width="1.5"/>
+                <g stroke-width="2.2" stroke-linecap="round">
+                  <!-- Tacche 0..3 (4s Inspiro) -->
+                  <line x1="70" y1="4" x2="70" y2="10" stroke="var(--signal-orange)" transform="rotate(0 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="var(--signal-orange)" transform="rotate(36 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="var(--signal-orange)" transform="rotate(72 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="var(--signal-orange)" transform="rotate(108 70 70)"/>
+                  <!-- Tacche 4..9 (6s Espiro) -->
+                  <line x1="70" y1="4" x2="70" y2="10" stroke="#525864" transform="rotate(144 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="#525864" transform="rotate(180 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="#525864" transform="rotate(216 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="#525864" transform="rotate(252 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="#525864" transform="rotate(288 70 70)"/>
+                  <line x1="70" y1="4" x2="70" y2="9" stroke="#525864" transform="rotate(324 70 70)"/>
+                </g>
+              </svg>
               <div class="pacer-ambient-halo" id="pacer-halo"></div>
               <div class="pacer-core-orb" id="pacer-orb"></div>
               <div class="pacer-readout">
@@ -1838,7 +2312,7 @@
           </div>
 
           <div class="visual-col">
-            <div class="svg-posture-box" id="active-svg-container" aria-hidden="true"></div>
+            <div class="svg-posture-box svg-mode-demo" id="active-svg-container" aria-hidden="true"></div>
             <div class="breath-count-pill mono-num" id="breath-counter-pill">
               Prendi posizione
             </div>
@@ -1847,12 +2321,12 @@
 
         <div class="posture-cards-pair">
           <div class="instruction-box">
-            <span class="instruction-box-label">Esecuzione</span>
+            <span class="instruction-box-label">01 • Esecuzione Tecnica</span>
             <p class="instruction-box-text" id="active-pose-exec"></p>
           </div>
 
           <div class="instruction-box tip-variant">
-            <span class="instruction-box-label">Focus &amp; Consigli</span>
+            <span class="instruction-box-label">02 • Focus &amp; Consigli</span>
             <p class="instruction-box-text" id="active-pose-tip"></p>
           </div>
         </div>
@@ -1930,282 +2404,357 @@
 
   <script>
     /* ==========================================================================
-       1. ILLUSTRAZIONI VETTORIALI SVG (17 POSIZIONI + VARIANTI DESTRA/SINISTRA)
+       1. ILLUSTRAZIONI VETTORIALI ANIMABILI (17 POSIZIONI + VARIANTI DX/SX)
        ========================================================================== */
     const SVG_LIBRARY = {
       'cat-cow': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M68 100 L68 62 M40 100 L68 100 M168 100 L168 62" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M68 62 Q118 82 168 62" stroke="#53605A" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
-          <path d="M68 62 Q118 32 168 62" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="186" cy="58" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <path d="M118 24 L118 14 M114 18 L118 14 L122 18" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+          <path class="anim-cow-spine" d="M68 62 Q118 88 168 62" stroke="#9CA3AF" stroke-width="4" stroke-dasharray="4 3" stroke-linecap="round"/>
+          <path class="anim-cat-spine" d="M68 62 Q118 28 168 62" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          <g class="anim-catcow-head" style="transform-origin: 168px 62px;">
+            <circle cx="187" cy="57" r="9.5" stroke="#F3F4F6" stroke-width="3"/>
+          </g>
+          <g class="anim-catcow-arrow">
+            <path d="M118 22 L118 12 M114 16 L118 12 L122 16" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M118 90 L118 98 M114 94 L118 98 L122 94" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <text x="58" y="22" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">INSPIRA: INARCA • ESPIRA: ARROTONDA</text>
         </svg>`
       },
       'cobra': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
-          <path d="M40 98 L120 98" stroke="#B8C4BE" stroke-width="5" stroke-linecap="round"/>
-          <path d="M120 98 Q154 96 172 52" stroke="var(--accent)" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M162 66 L154 84 L154 100" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="177" cy="36" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <path d="M192 48 L192 62 M188 58 L192 62 L196 58" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
-          <text x="82" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">SPALLE BASSE • PETTO APERTO</text>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
+          <path d="M36 98 L118 98" stroke="#B8C4BE" stroke-width="5" stroke-linecap="round"/>
+          <g class="anim-cobra-lift" style="transform-origin: 118px 98px;">
+            <path d="M118 98 Q154 96 172 52" stroke="var(--accent)" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M162 66 L154 84 L154 100" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="177" cy="36" r="9.5" stroke="#F3F4F6" stroke-width="3"/>
+            <path class="anim-cue-pulse" d="M193 46 L193 62 M189 58 L193 62 L197 58" stroke="var(--signal-orange)" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+          <text x="84" y="26" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">SPALLE BASSE • PETTO APERTO</text>
         </svg>`
       },
       'thread-needle': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M45 100 L72 100 L72 56" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M72 56 L146 94" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M140 84 L156 64 L164 100" stroke="#53605A" stroke-width="3.5" stroke-linecap="round"/>
-          <path d="M146 94 L196 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="146" cy="94" r="9" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
-          <circle cx="164" cy="91" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="120" y="24" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">SPALLA DESTRA A TERRA</text>
+          <g class="anim-thread-slide-r">
+            <path d="M72 56 L142 94" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <path d="M136 84 L152 64 L160 100" stroke="#6B7280" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M142 94 L190 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="142" cy="94" r="8.5" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
+            <circle cx="160" cy="91" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <path class="anim-cue-pulse" d="M174 86 L204 86 M199 82 L204 86 L199 90" stroke="var(--signal-orange)" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="120" y="22" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">SPALLA DESTRA A TERRA</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M195 100 L168 100 L168 56" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M168 56 L94 94" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M100 84 L84 64 L76 100" stroke="#53605A" stroke-width="3.5" stroke-linecap="round"/>
-          <path d="M94 94 L44 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="94" cy="94" r="9" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
-          <circle cx="76" cy="91" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="120" y="24" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">SPALLA SINISTRA A TERRA</text>
+          <g class="anim-thread-slide-l">
+            <path d="M168 56 L98 94" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <path d="M104 84 L88 64 L80 100" stroke="#6B7280" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M98 94 L50 98" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="98" cy="94" r="8.5" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
+            <circle cx="80" cy="91" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <path class="anim-cue-pulse" d="M66 86 L36 86 M41 82 L36 86 L41 90" stroke="var(--signal-orange)" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="120" y="22" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">SPALLA SINISTRA A TERRA</text>
         </svg>`
       },
       'thread-needle-high': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M45 100 L72 100 L72 58" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M72 58 L144 82" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M144 82 L192 96" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M138 76 L160 22" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M150 28 L160 20 L166 32" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="156" cy="82" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="86" y="26" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">APERTURA TORACICA ALTA</text>
+          <path d="M72 58 L144 82" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+          <path d="M144 82 L188 96" stroke="#6B7280" stroke-width="3.8" stroke-linecap="round"/>
+          <path class="anim-cue-pulse" d="M168 28 A52 52 0 0 1 192 84" stroke="var(--signal-orange)" stroke-width="2" stroke-dasharray="4 3"/>
+          <g class="anim-thread-high-r" style="transform-origin: 138px 76px;">
+            <path d="M138 76 L160 22" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="160" cy="22" r="4" fill="var(--accent)"/>
+          </g>
+          <circle cx="156" cy="82" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          <text x="84" y="24" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">INFILA &amp; APRI IN ALTO</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M195 100 L168 100 L168 58" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M168 58 L96 82" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M96 82 L48 96" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M102 76 L80 22" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M90 28 L80 20 L74 32" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="84" cy="82" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="154" y="26" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">APERTURA TORACICA ALTA</text>
+          <path d="M168 58 L96 82" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+          <path d="M96 82 L52 96" stroke="#6B7280" stroke-width="3.8" stroke-linecap="round"/>
+          <path class="anim-cue-pulse" d="M72 28 A52 52 0 0 0 48 84" stroke="var(--signal-orange)" stroke-width="2" stroke-dasharray="4 3"/>
+          <g class="anim-thread-high-l" style="transform-origin: 102px 76px;">
+            <path d="M102 76 L80 22" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="80" cy="22" r="4" fill="var(--accent)"/>
+          </g>
+          <circle cx="84" cy="82" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          <text x="156" y="24" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">INFILA &amp; APRI IN ALTO</text>
         </svg>`
       },
       'side-child': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
           <ellipse cx="110" cy="94" rx="22" ry="13" stroke="#B8C4BE" stroke-width="3.5"/>
-          <path d="M110 82 Q118 55 148 38" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M94 86 Q96 46 136 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
-          <path d="M138 42 L176 22 M154 46 L188 34" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="156" cy="33" r="8" stroke="#F1F5F3" stroke-width="2.5"/>
-          <text x="54" y="46" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">ALLUNGA FIANCO SX</text>
+          <g class="anim-side-reach-r" style="transform-origin: 110px 82px;">
+            <path d="M110 82 Q118 55 148 38" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <path class="anim-cue-pulse" d="M94 86 Q96 46 136 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+            <path d="M138 42 L176 22 M154 46 L188 34" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="156" cy="33" r="8" stroke="#F3F4F6" stroke-width="2.5"/>
+          </g>
+          <text x="54" y="42" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">ALLUNGA FIANCO SX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
           <ellipse cx="130" cy="94" rx="22" ry="13" stroke="#B8C4BE" stroke-width="3.5"/>
-          <path d="M130 82 Q122 55 92 38" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M146 86 Q144 46 104 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
-          <path d="M102 42 L64 22 M86 46 L52 34" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="84" cy="33" r="8" stroke="#F1F5F3" stroke-width="2.5"/>
-          <text x="186" y="46" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">ALLUNGA FIANCO DX</text>
+          <g class="anim-side-reach-l" style="transform-origin: 130px 82px;">
+            <path d="M130 82 Q122 55 92 38" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <path class="anim-cue-pulse" d="M146 86 Q144 46 104 24" stroke="var(--accent)" stroke-width="3.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+            <path d="M102 42 L64 22 M86 46 L52 34" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="84" cy="33" r="8" stroke="#F3F4F6" stroke-width="2.5"/>
+          </g>
+          <text x="186" y="42" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">ALLUNGA FIANCO DX</text>
         </svg>`
       },
       'extended-child': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M42 100 L74 100 L64 76 Z" stroke="#B8C4BE" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M68 78 Q106 88 136 92" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <path d="M136 92 L194 78 L198 100" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="148" cy="91" r="8.5" stroke="#F1F5F3" stroke-width="2.8"/>
-          <path d="M112 66 L112 80 M108 76 L112 80 L116 76" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
-          <text x="148" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">POLPASTRELLI ATTIVI • STERNO GIÙ</text>
+          <g class="anim-sternum-sink">
+            <path d="M68 78 Q106 88 136 92" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <path d="M136 92 L194 78 L198 100" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="148" cy="91" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <path class="anim-cue-pulse" d="M112 60 L112 76 M108 72 L112 76 L116 72" stroke="var(--signal-orange)" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="26" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">POLPASTRELLI • STERNO GIÙ</text>
         </svg>`
       },
       'supine-butterfly': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="52" cy="60" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="64" y1="60" x2="122" y2="60" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
+          <circle cx="52" cy="60" r="10" stroke="#F3F4F6" stroke-width="3"/>
+          <line x1="64" y1="60" x2="122" y2="60" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
           <path d="M76 54 L112 36 M76 66 L112 84" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
-          <path d="M122 56 L154 26 L186 58 M122 64 L154 94 L186 62" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M154 36 L154 16 M154 84 L154 104" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+          <g class="anim-bfly-top" style="transform-origin: 122px 56px;">
+            <path d="M122 56 L154 26 L186 58" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g class="anim-bfly-bot" style="transform-origin: 122px 64px;">
+            <path d="M122 64 L154 94 L186 62" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <path class="anim-cue-pulse" d="M154 22 L154 10 M154 98 L154 110" stroke="var(--signal-orange)" stroke-width="2.2" stroke-linecap="round"/>
         </svg>`
       },
       'half-pigeon': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <line x1="122" y1="96" x2="202" y2="100" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
           <path d="M122 96 L88 86 L108 100" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M122 94 L106 54" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M108 66 L94 100" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
-          <circle cx="102" cy="38" r="9.5" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="156" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">ANCA DX AVANTI • BACINO ALLINEATO</text>
+          <g class="anim-pigeon-hinge-r" style="transform-origin: 122px 94px;">
+            <path d="M122 94 L106 54" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M108 66 L94 100" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="102" cy="38" r="9.5" stroke="#F3F4F6" stroke-width="3"/>
+          </g>
+          <text x="156" y="26" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">ANCA DX AVANTI • BACINO NEUTRO</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="102" x2="215" y2="102" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="102" x2="215" y2="102" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <line x1="118" y1="96" x2="38" y2="100" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
           <path d="M118 96 L152 86 L132 100" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M118 94 L134 54" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M132 66 L146 100" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
-          <circle cx="138" cy="38" r="9.5" stroke="#F1F5F3" stroke-width="3"/>
-          <text x="84" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">ANCA SX AVANTI • BACINO ALLINEATO</text>
+          <g class="anim-pigeon-hinge-l" style="transform-origin: 118px 94px;">
+            <path d="M118 94 L134 54" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M132 66 L146 100" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="138" cy="38" r="9.5" stroke="#F3F4F6" stroke-width="3"/>
+          </g>
+          <text x="84" y="26" fill="var(--accent)" font-size="9" font-weight="800" text-anchor="middle">ANCA SX AVANTI • BACINO NEUTRO</text>
         </svg>`
       },
       'supine-twist': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="54" cy="60" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="66" y1="60" x2="128" y2="60" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="54" cy="60" r="10" stroke="#F3F4F6" stroke-width="3"/>
+          <line x1="66" y1="60" x2="128" y2="60" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
           <line x1="80" y1="60" x2="80" y2="20" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="128" y1="58" x2="198" y2="58" stroke="#53605A" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M128 62 L152 92 L182 88" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-          <text x="155" y="28" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">SPALLE A TERRA</text>
+          <circle class="anim-cue-pulse" cx="80" cy="20" r="6" stroke="var(--signal-orange)" stroke-width="2"/>
+          <line x1="128" y1="58" x2="198" y2="58" stroke="#6B7280" stroke-width="4.5" stroke-linecap="round"/>
+          <g class="anim-twist-leg-r" style="transform-origin: 128px 62px;">
+            <path d="M128 62 L152 92 L182 88" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="155" y="24" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">SPALLE A TERRA</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="54" cy="60" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="66" y1="60" x2="128" y2="60" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="54" cy="60" r="10" stroke="#F3F4F6" stroke-width="3"/>
+          <line x1="66" y1="60" x2="128" y2="60" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
           <line x1="80" y1="60" x2="80" y2="100" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="128" y1="62" x2="198" y2="62" stroke="#53605A" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M128 58 L152 28 L182 32" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
-          <text x="155" y="102" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">SPALLE A TERRA</text>
+          <circle class="anim-cue-pulse" cx="80" cy="100" r="6" stroke="var(--signal-orange)" stroke-width="2"/>
+          <line x1="128" y1="62" x2="198" y2="62" stroke="#6B7280" stroke-width="4.5" stroke-linecap="round"/>
+          <g class="anim-twist-leg-l" style="transform-origin: 128px 58px;">
+            <path d="M128 58 L152 28 L182 32" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="155" y="104" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">SPALLE A TERRA</text>
         </svg>`
       },
       'supine-twist-extended': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="54" cy="54" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="66" y1="54" x2="128" y2="54" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="54" cy="54" r="10" stroke="#F3F4F6" stroke-width="3"/>
+          <line x1="66" y1="54" x2="128" y2="54" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
           <line x1="80" y1="54" x2="80" y2="18" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="128" y1="52" x2="202" y2="52" stroke="#53605A" stroke-width="4.5" stroke-linecap="round"/>
-          <line x1="128" y1="56" x2="168" y2="104" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="160" y="26" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">GAMBA DX ESTESA</text>
+          <line x1="128" y1="52" x2="202" y2="52" stroke="#6B7280" stroke-width="4.5" stroke-linecap="round"/>
+          <g class="anim-twist-ext-r" style="transform-origin: 128px 56px;">
+            <line x1="128" y1="56" x2="174" y2="104" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <text x="160" y="24" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">ESTENDI GAMBA DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="54" cy="66" r="10" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="66" y1="66" x2="128" y2="66" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="54" cy="66" r="10" stroke="#F3F4F6" stroke-width="3"/>
+          <line x1="66" y1="66" x2="128" y2="66" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
           <line x1="80" y1="66" x2="80" y2="102" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="128" y1="68" x2="202" y2="68" stroke="#53605A" stroke-width="4.5" stroke-linecap="round"/>
-          <line x1="128" y1="64" x2="168" y2="16" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="160" y="102" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">GAMBA SX ESTESA</text>
+          <line x1="128" y1="68" x2="202" y2="68" stroke="#6B7280" stroke-width="4.5" stroke-linecap="round"/>
+          <g class="anim-twist-ext-l" style="transform-origin: 128px 64px;">
+            <line x1="128" y1="64" x2="174" y2="16" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <text x="160" y="104" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">ESTENDI GAMBA SX</text>
         </svg>`
       },
       'broken-wing': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="120" cy="24" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="120" y1="35" x2="120" y2="82" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <line x1="115" y1="82" x2="112" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="125" y1="82" x2="132" y2="108" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
           <line x1="120" y1="42" x2="54" y2="42" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
           <circle cx="104" cy="42" r="11" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
-          <text x="64" y="24" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">PETTO &amp; BRACCIO DX</text>
+          <g class="anim-pec-open-r" style="transform-origin: 104px 42px;">
+            <circle cx="120" cy="24" r="9" stroke="#F3F4F6" stroke-width="3"/>
+            <line x1="120" y1="35" x2="120" y2="82" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <line x1="115" y1="82" x2="112" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <line x1="125" y1="82" x2="132" y2="108" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <text x="64" y="22" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">APRI PETTO &amp; BRACCIO DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="120" cy="24" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="120" y1="35" x2="120" y2="82" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <line x1="115" y1="82" x2="108" y2="108" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <line x1="125" y1="82" x2="128" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
           <line x1="120" y1="42" x2="186" y2="42" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
           <circle cx="136" cy="42" r="11" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2"/>
-          <text x="176" y="24" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">PETTO &amp; BRACCIO SX</text>
+          <g class="anim-pec-open-l" style="transform-origin: 136px 42px;">
+            <circle cx="120" cy="24" r="9" stroke="#F3F4F6" stroke-width="3"/>
+            <line x1="120" y1="35" x2="120" y2="82" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <line x1="115" y1="82" x2="108" y2="108" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <line x1="125" y1="82" x2="128" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <text x="176" y="22" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">APRI PETTO &amp; BRACCIO SX</text>
         </svg>`
       },
       'broken-wing-lever': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="120" cy="24" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="120" y1="35" x2="120" y2="80" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <line x1="115" y1="80" x2="112" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M125 80 L146 92 L134 106" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
           <line x1="120" y1="42" x2="52" y2="34" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="64" y="22" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">LEVA PIEDE • PETTO DX</text>
+          <g class="anim-pec-open-r" style="transform-origin: 108px 42px;">
+            <circle cx="120" cy="24" r="9" stroke="#F3F4F6" stroke-width="3"/>
+            <line x1="120" y1="35" x2="120" y2="80" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <line x1="115" y1="80" x2="112" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <path d="M125 80 L148 92 L134 106" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="64" y="20" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">LEVA PIEDE • PETTO DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="120" cy="24" r="9" stroke="#F1F5F3" stroke-width="3"/>
-          <line x1="120" y1="35" x2="120" y2="80" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <line x1="125" y1="80" x2="128" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M115 80 L94 92 L106 106" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
           <line x1="120" y1="42" x2="188" y2="34" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="176" y="22" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">LEVA PIEDE • PETTO SX</text>
+          <g class="anim-pec-open-l" style="transform-origin: 132px 42px;">
+            <circle cx="120" cy="24" r="9" stroke="#F3F4F6" stroke-width="3"/>
+            <line x1="120" y1="35" x2="120" y2="80" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <line x1="125" y1="80" x2="128" y2="110" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <path d="M115 80 L92 92 L106 106" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="176" y="20" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">LEVA PIEDE • PETTO SX</text>
         </svg>`
       },
       'uttanasana-clasp': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M108 104 L104 56" stroke="#B8C4BE" stroke-width="5" stroke-linecap="round"/>
-          <path d="M104 56 Q128 54 132 82" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <circle cx="132" cy="94" r="8.5" stroke="#F1F5F3" stroke-width="2.8"/>
-          <path d="M116 58 L142 26" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round"/>
-          <circle cx="144" cy="24" r="5" fill="var(--accent)"/>
-          <text x="64" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">APERTURA SPALLE</text>
+          <g class="anim-uttana-torso" style="transform-origin: 104px 56px;">
+            <path d="M104 56 Q128 54 132 82" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <circle cx="132" cy="94" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+            <g class="anim-clasp-arms" style="transform-origin: 116px 58px;">
+              <path d="M116 58 L142 26" stroke="var(--accent)" stroke-width="4.8" stroke-linecap="round"/>
+              <circle cx="144" cy="24" r="4.5" fill="var(--accent)"/>
+            </g>
+          </g>
+          <text x="64" y="28" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">APERTURA SPALLE</text>
         </svg>`
       },
       'parivrtta-uttanasana': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M106 104 L112 60 M134 104 L128 60" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
           <line x1="120" y1="60" x2="120" y2="104" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
-          <line x1="120" y1="60" x2="120" y2="18" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="120" cy="60" r="10" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2.5"/>
-          <text x="174" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">BRACCIO DX ALTO</text>
+          <path class="anim-cue-pulse" d="M84 44 A42 42 0 0 1 120 18" stroke="var(--signal-orange)" stroke-width="2" stroke-dasharray="4 3"/>
+          <g class="anim-parivrtta-r" style="transform-origin: 120px 60px;">
+            <line x1="120" y1="60" x2="120" y2="18" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="120" cy="18" r="4" fill="var(--accent)"/>
+          </g>
+          <circle cx="120" cy="60" r="9.5" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2.5"/>
+          <text x="174" y="28" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">APRI BRACCIO DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M106 104 L112 60 M134 104 L128 60" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round"/>
           <line x1="120" y1="60" x2="120" y2="104" stroke="#B8C4BE" stroke-width="3.5" stroke-linecap="round"/>
-          <line x1="120" y1="60" x2="120" y2="18" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="120" cy="60" r="10" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2.5"/>
-          <text x="66" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">BRACCIO SX ALTO</text>
+          <path class="anim-cue-pulse" d="M156 44 A42 42 0 0 0 120 18" stroke="var(--signal-orange)" stroke-width="2" stroke-dasharray="4 3"/>
+          <g class="anim-parivrtta-l" style="transform-origin: 120px 60px;">
+            <line x1="120" y1="60" x2="120" y2="18" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="120" cy="18" r="4" fill="var(--accent)"/>
+          </g>
+          <circle cx="120" cy="60" r="9.5" fill="var(--accent-container)" stroke="var(--accent)" stroke-width="2.5"/>
+          <text x="66" y="28" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">APRI BRACCIO SX</text>
         </svg>`
       },
       'low-lunge': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="104" x2="215" y2="104" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
-          <path d="M126 78 L166 78 L166 102" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="25" y1="104" x2="215" y2="104" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M126 78 L86 102 L52 102" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M126 78 L120 42" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M122 52 L144 22" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/>
-          <circle cx="118" cy="28" r="9" stroke="#F1F5F3" stroke-width="2.8"/>
-          <text x="66" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">GAMBA DX AVANTI</text>
+          <g class="anim-lunge-r" style="transform-origin: 126px 78px;">
+            <path d="M126 78 L166 78 L166 102" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M126 78 L120 42" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M122 52 L144 22" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="118" cy="28" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <text x="66" y="28" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">AFFONDO &amp; APERTURA DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="104" x2="215" y2="104" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
-          <path d="M114 78 L74 78 L74 102" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="25" y1="104" x2="215" y2="104" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M114 78 L154 102 L188 102" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M114 78 L120 42" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M118 52 L96 22" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/>
-          <circle cx="122" cy="28" r="9" stroke="#F1F5F3" stroke-width="2.8"/>
-          <text x="174" y="34" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">GAMBA SX AVANTI</text>
+          <g class="anim-lunge-l" style="transform-origin: 114px 78px;">
+            <path d="M114 78 L74 78 L74 102" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M114 78 L120 42" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M118 52 L96 22" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="122" cy="28" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <text x="174" y="28" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">AFFONDO &amp; APERTURA SX</text>
         </svg>`
       },
       'prasarita': {
         sym: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M68 104 L120 44 L172 104" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <line x1="120" y1="44" x2="120" y2="78" stroke="#F1F5F3" stroke-width="5" stroke-linecap="round"/>
-          <circle cx="120" cy="89" r="8" stroke="#F1F5F3" stroke-width="2.8"/>
-          <text x="120" y="24" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">BACINO NEUTRO • ADDUTTORI</text>
+          <g class="anim-prasarita-fold">
+            <line x1="120" y1="44" x2="120" y2="76" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="120" cy="87" r="8" stroke="#F3F4F6" stroke-width="2.8"/>
+          </g>
+          <text x="120" y="22" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">BACINO NEUTRO • ADDUTTORI</text>
         </svg>`
       },
       'cross-pose': {
         right: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M98 104 L112 58 L138 104" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M112 58 L142 36" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <circle cx="152" cy="28" r="8.5" stroke="#F1F5F3" stroke-width="2.8"/>
-          <path d="M128 46 L104 72" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M128 46 L168 20" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="64" y="28" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">CROSS POSE • LATO DX</text>
+          <g class="anim-cross-r" style="transform-origin: 112px 58px;">
+            <path d="M112 58 L142 36" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <circle cx="152" cy="28" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+            <path d="M128 46 L104 72" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <path d="M128 46 L168 20" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <text x="64" y="26" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">CROSS POSE • LATO DX</text>
         </svg>`,
         left: `<svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <line x1="25" y1="106" x2="215" y2="106" stroke="#38413D" stroke-width="2" stroke-linecap="round"/>
+          <line x1="25" y1="106" x2="215" y2="106" stroke="#2B2E34" stroke-width="2" stroke-linecap="round"/>
           <path d="M142 104 L128 58 L102 104" stroke="#B8C4BE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M128 58 L98 36" stroke="#F1F5F3" stroke-width="5.5" stroke-linecap="round"/>
-          <circle cx="88" cy="28" r="8.5" stroke="#F1F5F3" stroke-width="2.8"/>
-          <path d="M112 46 L136 72" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
-          <path d="M112 46 L72 20" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
-          <text x="176" y="28" fill="var(--accent)" font-size="10" font-weight="800" text-anchor="middle">CROSS POSE • LATO SX</text>
+          <g class="anim-cross-l" style="transform-origin: 128px 58px;">
+            <path d="M128 58 L98 36" stroke="#F3F4F6" stroke-width="5.5" stroke-linecap="round"/>
+            <circle cx="88" cy="28" r="8.5" stroke="#F3F4F6" stroke-width="2.8"/>
+            <path d="M112 46 L136 72" stroke="#B8C4BE" stroke-width="4" stroke-linecap="round"/>
+            <path d="M112 46 L72 20" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <text x="176" y="26" fill="var(--accent)" font-size="9.5" font-weight="800" text-anchor="middle">CROSS POSE • LATO SX</text>
         </svg>`
       }
     };
@@ -2343,7 +2892,7 @@
               },
               {
                 id: "adv-t2",
-                name: "Torsione del filo con apertura alta",
+                name: "Torsione con apertura alta",
                 sanskrit: "Parsva Balasana variata",
                 bilateral: true,
                 svgKey: "thread-needle-high",
@@ -2846,6 +3395,7 @@
                       </div>
                     </button>
                     <div class="pose-preview-details">
+                      <div class="preview-svg-box svg-mode-demo" aria-hidden="true">${getPoseSvg(pose.svgKey, pose.bilateral ? "right" : "sym")}</div>
                       <div class="detail-row"><strong>Esecuzione:</strong> ${escapeHtml(pose.exec)}</div>
                       <div class="detail-row tip-highlight"><strong>Tips:</strong> ${escapeHtml(pose.tip)}</div>
                     </div>
@@ -3404,8 +3954,10 @@
 
       const sideBadge = document.getElementById("active-side-badge");
       const banner = document.getElementById("transition-banner");
+      const svgBox = document.getElementById("active-svg-container");
 
       if (withTransition) {
+        svgBox.className = "svg-posture-box svg-mode-demo";
         sideBadge.textContent = `PREPARAZIONE • ${step.sideLabel}`;
         sideBadge.classList.add("is-transition");
         banner.classList.add("visible");
@@ -3421,6 +3973,7 @@
             : "Posizione simmetrica.";
         AudioEngine.speak(`Prossima posizione: ${step.pose.name}. ${sideSpeech} Prendi posizione.`, false);
       } else {
+        svgBox.className = "svg-posture-box svg-mode-breath is-inhale";
         sideBadge.textContent = step.sideLabel;
         sideBadge.classList.remove("is-transition");
         banner.classList.remove("visible");
@@ -3443,6 +3996,7 @@
       sideBadge.textContent = step.sideLabel;
       sideBadge.classList.remove("is-transition");
       document.getElementById("transition-banner").classList.remove("visible");
+      document.getElementById("active-svg-container").className = "svg-posture-box svg-mode-breath is-inhale";
 
       triggerBreathStart(1);
       updatePlayerVisuals();
@@ -3452,6 +4006,11 @@
       sessionState.currentBreath = breathNum;
       sessionState.phaseElapsed = 0;
       sessionState.lastVoiceTag = "inhale";
+      const svgBox = document.getElementById("active-svg-container");
+      if (svgBox) {
+        svgBox.classList.remove("is-exhale");
+        svgBox.classList.add("is-inhale");
+      }
       AudioEngine.playCue("inhale");
       AudioEngine.speak("Inspira dal naso", true);
     }
@@ -3490,6 +4049,11 @@
       // Modalità Respiro: 0..4s Inspiro, 4..10s Espiro
       if (sessionState.phaseElapsed >= INHALE_SEC && sessionState.lastVoiceTag !== "exhale") {
         sessionState.lastVoiceTag = "exhale";
+        const svgBox = document.getElementById("active-svg-container");
+        if (svgBox) {
+          svgBox.classList.remove("is-inhale");
+          svgBox.classList.add("is-exhale");
+        }
         AudioEngine.playCue("exhale");
         AudioEngine.speak("Espira lentamente", true);
       }
@@ -3598,6 +4162,8 @@
       if (!sessionState.active) return;
       sessionState.paused = !sessionState.paused;
       sessionState.lastTickTime = performance.now();
+      const svgBox = document.getElementById("active-svg-container");
+      if (svgBox) svgBox.classList.toggle("is-paused", sessionState.paused);
       updatePauseButtonUI();
       if (sessionState.paused && "speechSynthesis" in window) {
         window.speechSynthesis.cancel();
